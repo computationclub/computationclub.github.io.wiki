@@ -1,5 +1,4 @@
-These notes are raw and straight from the meeting. If you’d like to tidy them
-up, make a PR :D
+These notes are raw and straight from the meeting.
 
 ## Preamble
 
