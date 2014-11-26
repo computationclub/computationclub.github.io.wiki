@@ -50,7 +50,7 @@ These notes are raw and straight from the meeting.
 
 - Increase frequency of meetups?
 - 3 weeks for the next 2, then talk about it again
-- James’ rake command to avoid the GUI
+- [James’ rake command](https://github.com/floehopper/nand2tetris/blob/master/Rakefile) to avoid the GUI
 - Chris: look into other ideas of how to design an ALU
 - James’ real life version with Arduino
 - Could we buy these chips off the shelf and build the real thing?
