@@ -1,5 +1,3 @@
-# 25 Nov 2014
-
 These notes are raw and straight from the meeting. If you’d like to tidy them
 up, make a PR :D
 
