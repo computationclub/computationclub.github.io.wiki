@@ -1,4 +1,4 @@
-These notes are raw and straight from the meeting.
+Notes from [London Computation Club's](http://london.computation.club) second NAND2TETRIS meeting from Mon 24th Nov, covering chapter 2
 
 ## Preamble
 
