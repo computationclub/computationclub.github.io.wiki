@@ -44,7 +44,7 @@
 
 ![Chris draws Program Counter](http://f.cl.ly/items/081O3F1Q2Y0C062p343S/chris.jpg)
 
-## Any of other business
+## Any other business
 
 January’s meetup will likely be at Geckoboard’s office rather than Go Freerange. Date TBC.
 
