@@ -41,3 +41,5 @@
 - Does PC need `load` and `reset`?
 
 ![Chris draws Program Counter](http://f.cl.ly/items/081O3F1Q2Y0C062p343S/chris.jpg)
+
+![Everyone](http://f.cl.ly/items/1s3U2z3o0b1Z470k0b40/everyone.jpg)
