@@ -26,4 +26,7 @@
 
 - James M’s glorious rake task
 - Turns out you do have to declare `out` twice in the HDL
-- TextMate beats Jamie’s Vim on this round :trollface: 
+- TextMate beats Jamie’s Vim on this round :trollface:
+- For addressing, we refer back to our n-way (de)muxes from chapter 1
+- We use the 3 most significant bits in our RAM64 to select the Ram8 then we pass on to the Ram8 we find
+  - Comparable with paging
