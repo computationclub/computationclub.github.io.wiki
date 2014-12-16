@@ -28,5 +28,7 @@
 - Turns out you do have to declare `out` twice in the HDL
 - TextMate beats Jamie’s Vim on this round :trollface:
 - For addressing, we refer back to our n-way (de)muxes from chapter 1
-- We use the 3 most significant bits in our RAM64 to select the Ram8 then we pass on to the Ram8 we find
+- We use the 3 most significant address bits in our RAM64 to select the RAM8 then we pass the rest
   - Comparable with paging
+  - Tree-like approach as smaller chunks of the address are sent down branches
+- RAM16K isn’t as big a jump in size as the previous ones, tripped us up
