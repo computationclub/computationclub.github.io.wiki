@@ -1,7 +1,5 @@
 ![A latch](http://f.cl.ly/items/320d1j2d0q431N2D0e1d/image.jpg)
 
-![Leo diagraming addressing](http://f.cl.ly/items/3600361g3a0s3T0S2z2s/leo.jpg)
-
 ## Preamble
 
 - Welcome Sam
@@ -23,6 +21,8 @@
 - Addressing is introduced without too much foreshadowing of how it’ll be used later on
 - Multiplexers are about *where* something goes our load pins are about *when*
 - A brief conversation about the meaning of `k` in 3.2.3
+
+![Leo diagraming addressing](http://f.cl.ly/items/3600361g3a0s3T0S2z2s/leo.jpg)
 
 ## Build
 
