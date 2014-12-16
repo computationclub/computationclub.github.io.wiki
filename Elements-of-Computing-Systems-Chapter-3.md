@@ -43,3 +43,7 @@
 ![Leo draws addressing](http://f.cl.ly/items/2D0F0U0x1f3U1a3M1d3v/leo.jpg)
 
 ![Chris draws Program Counter](http://f.cl.ly/items/081O3F1Q2Y0C062p343S/chris.jpg)
+
+## Any of other business
+
+Turns out enough people have ordered copies of the book through the referral code that we have enough to buy a hard copy for the club.
