@@ -1,5 +1,7 @@
 ![A latch](http://f.cl.ly/items/320d1j2d0q431N2D0e1d/image.jpg)
 
+![Leo diagraming addressing](http://f.cl.ly/items/3600361g3a0s3T0S2z2s/leo.jpg)
+
 ## Preamble
 
 - Welcome Sam
