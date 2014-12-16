@@ -1,5 +1,7 @@
 ![A latch](http://f.cl.ly/items/320d1j2d0q431N2D0e1d/image.jpg)
 
+## Preamble
+
 - Welcome Sam
 - Quick overview of the chapter
 - DFF: primitive and possible implementations
@@ -19,3 +21,8 @@
 - Addressing is introduced without too much foreshadowing of how it’ll be used later on
 - Multiplexers are about *where* something goes our load pins are about *when*
 - A brief conversation about the meaning of `k` in 3.2.3
+
+## Build
+
+- James M’s glorious rake task
+- Turns out you do have to declare `out` twice
