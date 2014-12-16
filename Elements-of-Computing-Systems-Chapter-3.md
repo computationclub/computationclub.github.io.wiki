@@ -37,3 +37,5 @@
 - In x86 we read a *word* of 32 bits then take a byte out of that
   - The minimum addressable size is 32 bits
   - Boundary alignments are important for performance (to explore)
+
+![Chris does the Program Counter diagram](http://f.cl.ly/items/081O3F1Q2Y0C062p343S/chris.jpg)
