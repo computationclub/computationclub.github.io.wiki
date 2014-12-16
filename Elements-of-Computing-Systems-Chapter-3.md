@@ -46,4 +46,6 @@
 
 ## Any of other business
 
+January’s meetup will likely be at Geckoboard’s office rather than Go Freerange. Date TBC.
+
 Turns out enough people have ordered copies of the book through the referral code that we have enough to buy a hard copy for the club.
