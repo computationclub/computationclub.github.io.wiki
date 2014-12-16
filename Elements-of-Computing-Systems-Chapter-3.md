@@ -32,3 +32,6 @@
   - Comparable with paging
   - Tree-like approach as smaller chunks of the address are sent down branches
 - RAM16K isn’t as big a jump in size as the previous ones, tripped us up
+- In x86 we read a *word* of 32 bits then take a byte out of that
+  - The minimum addressable size is 32 bits
+  - Boundary alignments are important for performance (to explore)
