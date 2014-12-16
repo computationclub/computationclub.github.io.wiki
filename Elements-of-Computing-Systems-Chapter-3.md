@@ -22,7 +22,7 @@
 - Multiplexers are about *where* something goes our load pins are about *when*
 - A brief conversation about the meaning of `k` in 3.2.3
 
-![Leo diagraming addressing](http://f.cl.ly/items/3600361g3a0s3T0S2z2s/leo.jpg)
+![Leo draws addressing](http://f.cl.ly/items/2D0F0U0x1f3U1a3M1d3v/leo.jpg)
 
 ## Build
 
@@ -38,4 +38,4 @@
   - The minimum addressable size is 32 bits
   - Boundary alignments are important for performance (to explore)
 
-![Chris does the Program Counter diagram](http://f.cl.ly/items/081O3F1Q2Y0C062p343S/chris.jpg)
+![Chris draws Program Counter](http://f.cl.ly/items/081O3F1Q2Y0C062p343S/chris.jpg)
