@@ -25,4 +25,5 @@
 ## Build
 
 - James M’s glorious rake task
-- Turns out you do have to declare `out` twice
+- Turns out you do have to declare `out` twice in the HDL
+- TextMate beats Jamie’s Vim on this round :trollface: 
