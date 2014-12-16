@@ -1,0 +1,21 @@
+![A latch](http://f.cl.ly/items/320d1j2d0q431N2D0e1d/image.jpg)
+
+- Welcome Sam
+- Quick overview of the chapter
+- DFF: primitive and possible implementations
+- How do computer clocks actually work?
+  - Capacitors and filters (Chris L)
+  - Crystal with resonant frequency (James M)
+- A cycle is from the beginning of a tick to the end of the tock
+- How does the simulator’s clock work (Appendix A.7)
+  - During a tick the inputs are read, on tock the outputs are set
+- Tuning a clock cycle such that all part of the circuit can be reached
+- Chips produce junk between ticks
+- A DFF is effectively like a delay line
+- The “invalid design” with fan-in 2 in Figure 3.1 is really a short circuit
+  - The Mux both isolates the circuit and allows our behaviour
+- Does a Latch relate to flip-flops?
+  - Wikipedia page is fairly revealing
+- Addressing is introduced without too much foreshadowing of how it’ll be used later on
+- Multiplexers are about *where* something goes our load pins are about *when*
+- A brief conversation about the meaning of `k` in 3.2.3
