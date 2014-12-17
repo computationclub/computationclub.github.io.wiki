@@ -7,7 +7,7 @@
 - DFF: primitive and possible implementations
 - How do computer clocks actually work?
   - Capacitors and filters (Chris L)
-  - Crystal with resonant frequency (James M)
+  - [Crystal with resonant frequency](http://en.wikipedia.org/wiki/Crystal_oscillator) (James M)
 - A cycle is from the beginning of a tick to the end of the tock
 - How does the simulator’s clock work (Appendix A.7)
   - During a tick the inputs are read, on tock the outputs are set
