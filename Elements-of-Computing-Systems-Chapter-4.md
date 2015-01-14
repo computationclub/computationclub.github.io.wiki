@@ -1,4 +1,4 @@
-12 of us met to discuss chapter 4 of Elements of Computing Systems on Tue 13th Jan 2015.
+12 of us met to discuss chapter 4 of Elements of Computing Systems on Tue 13th Jan 2015, with Chris L. and others bringing a suitably eclectic selection of snacks including mince pies.
 
 This was the very last meeting in Go Free Range HQ 2.0 which has been host to all of the previous 25 meetings of London Computation Club (in our admittedly revisionist history). This made it seem fitting that we began with a thank you to James Mead and Go Free Range for all they've done to make us feel welcome.
 
@@ -31,9 +31,11 @@ We took the same approach of writing increasingly detailed pseudo code in commen
 
 We made two clear mis-steps that we had to correct. The first of which was remembering to dereference the screen counter twice in order to write to the screen memory and the second was around ensuring we spotted when we needed to loop back to the beginning of the screen. Having debugged these issues we had [this code](https://github.com/computationclub/nand2tetris/commit/df291edf74340c97ba50b33ee064a877e4d26047)
 
-At this point, after plenty of fiddling with the CPU Emulator, we found our program only seemed to turn a single pixel at the top left hand side of the screen on and off. After lots of attempts to debug this including running the program and seeing all the addresses corresponding to the screen being set to -1 (black) we were suspicious there was a problem with the Emulator itself. We tested this by running the program that James had written ahead of the meeting and found this was broken in the same way increasing our suspicion. Some of us were clearly loathed to leave GFR HQ 2.0 for the last time and a number of us persisted for the best part of an hour trying to resolve this before finally giving up.
+At this point, after plenty of fiddling with the CPU Emulator, we found our program only seemed to turn a single pixel at the top left hand side of the screen on and off. After lots of attempts to debug this including running the program and seeing all the addresses corresponding to the screen being set to -1 (black) we were suspicious there was a problem with the Emulator itself. We tested this by running the program that James had written ahead of the meeting and found this was broken in the same way increasing our suspicion. Some of us were clearly loathed to leave GFR HQ 2.0 for the last time and a number of people persisted for the best part of an hour trying to resolve this before finally giving up.
 
 After we'd all headed home James [reinstalled Java and found this fixed it](https://twitter.com/floehopper/status/555117183618273281). He also posted [this video as proof](http://videos.jamesmead.org/cdf4bb0b/720p.mp4). W00t!
+
+All in all a thoroughly enjoyable meeting, despite the sadness of leaving GFR.
 
 Next stop chapter 5.
 
