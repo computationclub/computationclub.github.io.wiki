@@ -27,7 +27,7 @@ We were happy with our understanding of the chapter and so moved on to the proje
 
 We looked at implementing multiplication in HACK and agreed on a repeated addition strategy. Firstly we used pseudo-code in comments to outline our approach. We then filled in the details and it was pleasantly surprising (for me) and very satisfying when we reached our first [working version](https://github.com/computationclub/nand2tetris/commit/509ba5f800a63f1a2e82b082262463afc67c1c71).
 
-We noted that HACK has no support for programs finishing and you are expected to put the program into an infinite loop in order to signal that you have stopped (the tests assume check output after a finite number of steps).
+We noted that HACK has no support for programs finishing and you are expected to put the program into an infinite loop in order to signal that you have stopped (the tests assume check output after a fixed number of steps).
 
 We optimised the program slightly by setting a register to R0 at the end of the loop and avoiding resetting it [thus moving two of the instructions outside the loop](https://github.com/computationclub/nand2tetris/commit/2aa76057f53b1460ad1f47888032c2929614951b).
 
