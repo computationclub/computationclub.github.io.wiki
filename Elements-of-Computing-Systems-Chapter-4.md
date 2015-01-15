@@ -1,8 +1,12 @@
 12 of us met to discuss chapter 4 of Elements of Computing Systems on Tue 13th Jan 2015, with Chris L. and others bringing a suitably eclectic selection of snacks including mince pies.
 
+## Preamble
+
 This was the very last meeting in Go Free Range HQ 2.0 which has been host to all of the previous 25 meetings of London Computation Club (in our admittedly revisionist history). This made it seem fitting that we began with a thank you to James Mead and Go Free Range for all they've done to make us feel welcome.
 
 Then followed the difficult task of selecting a venue for our next meeting. A number of people very kindly offered their offices as potential locations all of which looked like possibilities. We agreed to accept Leo's offer of Geckoboard's offices on the basis that it sounded like a great spot and didn't have the attendant security complications that many of the suggestions had and so, pending Leo's confirmation that this is definitely possible, our next meeting will be at Geckoboard.
+
+## Review of the chapter
 
 Having got the preliminaries out of the way we reviewed Chapter 4.
 
@@ -14,6 +18,8 @@ There was some discussion of why the memory address space had been split into tw
 2) this means that both address spaces start from 0 simplifying decisions about where can be written too
 
 Also the book said that this was a "von Neumann platform", which didn't match our understanding where a[von Neumann architecture](http://en.wikipedia.org/wiki/Von_Neumann_architecture) is one in which the program is in a single read/write space with data whereas a [Harvard architecture](http://en.wikipedia.org/wiki/Harvard_architecture) would have two separate spaces.
+
+## Projects
 
 We were happy with our understanding of the chapter and so moved on to the projects with James M. valiantly taking the keyboard and translating our various thoughts into code.
 
