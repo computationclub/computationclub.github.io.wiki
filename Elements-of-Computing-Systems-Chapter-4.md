@@ -41,12 +41,11 @@ We made two clear mis-steps that we had to correct. The first of which was remem
 
 At this point, after plenty of fiddling with the CPU Emulator, we found our program only seemed to turn a single pixel at the top left hand side of the screen on and off. After lots of attempts to debug this including running the program and seeing all the addresses corresponding to the screen being set to -1 (black) we were suspicious there was a problem with the Emulator itself. We tested this by running the program that James had written ahead of the meeting and found this was broken in the same way increasing our suspicion. Some of us were clearly loathed to leave GFR HQ 2.0 for the last time and a number of people persisted for the best part of an hour trying to resolve this before finally giving up.
 
-After we'd all headed home James [reinstalled Java and found this fixed it](https://twitter.com/floehopper/status/555117183618273281). He also posted [this video as proof](http://videos.jamesmead.org/cdf4bb0b/720p.mp4). W00t!
+After we'd all headed home James [reinstalled Java and found this fixed it](https://twitter.com/floehopper/status/555117183618273281). He also posted [this video as proof](http://jamesmead.org/projects/nand2tetris-fill). W00t!
 
 All in all a thoroughly enjoyable meeting, despite the sadness of leaving GFR.
 
 Next stop chapter 5.
-
 
 
 
