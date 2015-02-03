@@ -35,3 +35,5 @@ We caused the test to hang by not implementing Keyboard in our Memory.
 Turns out we’ve been getting the indexing the wrong way around all this time.
 
 The Memory test has to be performed in the simulator because it requires us to interact (pressing keyboard and visually verifying screen).
+
+We got Memory working but ran out of time and spent a little while deciding how to proceed. The group preferred meeting again sooner to tackle the rest of the exercise with it fresh in our heads.
