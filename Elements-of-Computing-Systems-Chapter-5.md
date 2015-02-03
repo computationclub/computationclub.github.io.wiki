@@ -1,6 +1,6 @@
 ## Preamble
 
-Welcome Drew, Vaidas.
+Welcome [Drew](https://github.com/nelstrom) & [Vaidas](https://github.com/codepreneur).
 
 Vaidas managed to buy Understanding Computation. A great purchase
 
