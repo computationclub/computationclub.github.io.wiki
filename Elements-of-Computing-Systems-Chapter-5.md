@@ -1,3 +1,5 @@
+![The gang](http://cl.ly/ZbJT/computation-club-chap-5.jpg)
+
 ## Preamble
 
 Welcome [Drew](https://github.com/nelstrom) & [Vaidas](https://github.com/codepreneur).
