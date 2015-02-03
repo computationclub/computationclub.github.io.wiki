@@ -17,3 +17,19 @@ Memory mapping: what preceeded it?
 What do we have to do in this chapter? To what extent will we have to think about fetch/execute?
 
 `decode` is a roundrect. What does this indicate?
+
+## Exercises
+
+Drew gets a crash course in HDL.
+
+We took a look at our implementation of RAM16K for reference.
+
+Another question of which is the most significant bit.
+
+Had a brief conversation about tick/tock and whether they’re seen at all from outside.
+
+We caused the test to hang by not implementing Keyboard in our Memory.
+
+Turns out we’ve been getting the indexing the wrong way around all this time.
+
+The Memory test has to be performed in the simulator because it requires us to interact (pressing keyboard and visually verifying screen).
