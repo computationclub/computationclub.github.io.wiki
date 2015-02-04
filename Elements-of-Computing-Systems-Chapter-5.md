@@ -39,3 +39,7 @@ The Memory test has to be performed in the simulator because it requires us to i
 We got Memory working but ran out of time and spent a little while deciding how to proceed. The group preferred meeting again sooner to tackle the rest of the exercise with it fresh in our heads. Possibly next Tuesday?
 
 ![The whiteboard](http://cl.ly/Zbka/computation-club-chap-5-2.jpg)
+
+## Thanks
+
+Thanks to Leo for hosting us at Geckoboard's offices and thanks to Geckoboard, Jamie and Drew for providing refreshments and snacks.
