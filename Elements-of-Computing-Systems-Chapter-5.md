@@ -10,7 +10,7 @@ Chapter 4 and Von Neumann architectures throws the reader in at the deep end. We
 
 Is it a Von Neumann architecture or a Harvard architecture? In the book’s architecture the program data is stored in ROM and data is stored in RAM. Whereas it seems in Von Neumann the data and program reside in the same memory.
 
-Page 97/98 explains the difference between a general purpose and dedicated co mputer. They choose to use ROM and RAM rather than just RAM in order to have a single cycle fetch/execute logic.
+Page 97/98 explains the difference between a general purpose and dedicated computer. They choose to use ROM and RAM rather than just RAM in order to have a single cycle fetch/execute logic.
 
 Looking ahead: will Tetris be implemented in ROM. Or will our OS load it from somewhere else?
 
