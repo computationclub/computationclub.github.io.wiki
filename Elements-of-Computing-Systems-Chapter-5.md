@@ -36,9 +36,15 @@ Turns out we’ve been getting the indexing the wrong way around all this time.
 
 The Memory test has to be performed in the simulator because it requires us to interact (pressing keyboard and visually verifying screen).
 
-We got Memory working but ran out of time and spent a little while deciding how to proceed. The group preferred meeting again sooner to tackle the rest of the exercise with it fresh in our heads. Possibly next Tuesday?
-
 ![The whiteboard](http://cl.ly/Zbka/computation-club-chap-5-2.jpg)
+
+## What next?
+
+We got Memory working but ran out of time and spent a little while deciding how to proceed. The group preferred meeting again sooner to tackle the rest of the exercise with it fresh in our heads.
+
+With this in mind we plan to have a [bonus Computation Club meeting on Tuesday 10th Feb](http://lanyrd.com/2015/computationclub/) at Geckoboard for those who wish to work through the rest of the exercises from chapter 5 together.
+
+Then normal service will resume on [Tuesday 24th Feb when we will look at Chapter 6](http://lanyrd.com/2015/london-computation-club-nand2tetris-meeting-6/).
 
 ## Thanks
 
