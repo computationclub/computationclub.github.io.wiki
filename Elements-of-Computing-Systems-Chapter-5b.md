@@ -2,7 +2,7 @@
 
 We welcomed back Tom and James who missed our previous meeting ([[Elements of Computing Systems Chapter 5]]) and briefly recapped what progress we had made. We briefly discussed the issues we'd had last week, keen to avoid making the same mistakes again, especially focussing on improving our debugging ability (as so much time was spent being unsure of whether there was a bug in the simulator or in our code).
 
-After a quick run-through of our completed [Memory|https://github.com/computationclub/nand2tetris/commit/b5e2c2c2b1bb1cd8a16abeba4a1bf6e36f3e0819], we started to tackle the rest of the Computer.
+After a quick run-through of our completed [Memory](https://github.com/computationclub/nand2tetris/commit/b5e2c2c2b1bb1cd8a16abeba4a1bf6e36f3e0819), we started to tackle the rest of the Computer.
 
 ## Exercises
 
