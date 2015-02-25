@@ -10,11 +10,17 @@ We began by discussing our plan of attack for the CPU: debating whether to start
 
 We then used the tests provided with the project to guide us closer to the solution, implementing functionality in the sequence it was used in the [test script](https://github.com/computationclub/nand2tetris/blob/master/projects/05/CPU.tst).
 
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-02-10/whiteboard.jpg)
+
 There was some frustration as we hit test failures and were guilty of using trial and error to proceed but there was a call for clearer understanding before we simply raced ahead. By methodically using test failures and implementing only the functionality to make that test pass, we tried to avoid introducing too much complexity at once.
 
 At 8:29 pm (after our most difficult exercise yet), we managed to make all tests pass for the CPU: https://github.com/computationclub/nand2tetris/commit/f0b8420efd5e24951259a1ce7c439eaeeb559142
 
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-02-10/all-tests-passing.jpg)
+
 As we won't be revisiting this material again in the next meeting, we decided to push on to glue together the final piece: the `Computer` itself as it largely just wires together existing chips. Thankfully, mere minutes later, we had our `Computer`: https://github.com/computationclub/nand2tetris/commit/9930339b786c0dfc76f05e635b2fa201dd68902c What's more, we saw it draw a little rectangle on screen and felt triumph in our collective hearts.
+
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-02-10/simulator.jpg)
 
 We discussed the possibility of refactoring our solution by extracting the decoding and jump logic into separate chips which might produce more readable code (forcing us to name the various `instruction` pins) but this was relegated to extracurricular homework as we'll be moving onto the next chapter in our next meeting.
 
