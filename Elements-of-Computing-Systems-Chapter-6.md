@@ -29,7 +29,7 @@ class Parser
 end
 ```
 
-Tom mentioned that this actually raises a warning when running Ruby with warnings enabled. As a workaround, you actually have to use `private` like so:
+Tom mentioned that this actually raises a warning when running Ruby with warnings enabled (`warning: private attribute?`). As a workaround, you actually have to use `private` like so:
 
 ```ruby
 class Parser
