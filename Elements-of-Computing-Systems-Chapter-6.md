@@ -19,6 +19,25 @@ Tom walked us through his [`hack-assembler` project](https://github.com/computat
 11. [`SymbolTable` implementation](https://github.com/computationclub/hack-assembler/commit/3643b1b7a1da7fa34e453024f0f632e6e3c74b33)
 12. [Full two-pass assembler implementation](https://github.com/computationclub/hack-assembler/commit/a0cbde8acfce6bf4706f5b6e964c35ac7ab474d6)
 
+During the exercises, there was an interesting aside: we added a private `attr_reader` to the `Parser` like so:
+
+```ruby
+class Parser
+  private
+ 
+  attr_reader :lines
+end
+```
+
+Tom mentioned that this actually raises a warning when running Ruby with warnings enabled. As a workaround, you actually have to use `private` like so:
+
+```ruby
+class Parser
+  attr_reader :lines
+  private :lines
+end
+```
+
 We managed to complete all the exercises and only ran over by a few minutes. For comparison, Tom then ran through his different solutions to the exercises and the varying performance of each. He has since posted [more information about the different approaches](https://groups.google.com/d/msgid/london-computation-club/BA8528B7-1250-4C42-88BE-2641737FEBAC%40codon.com) to the mailing list but curiously the fastest implementation remains the one we wrote together.
 
 We agreed to meet again in three weeks to discuss Chapter 7 with Leo and Geckoboard graciously offering to host once more.
