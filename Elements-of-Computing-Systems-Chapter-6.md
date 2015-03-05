@@ -1,3 +1,5 @@
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-02-24/group.jpg)
+
 ## Preamble
 
 After the hard-won success of [[last meeting|Elements of Computing Systems Chapter 5b]], we recapped the progress we'd made with our finished `Computer` and briefly mentioned a [pull request to extract a `Decoder` chip](https://github.com/computationclub/nand2tetris/pull/2) before cracking on with Chapter 6. As there were some frustrations last meeting, we discussed whether splitting into smaller teams would avoid some of the tension in the group. As there were only around seven of us, we decided to try the problems together but be mindful of past issues. We particularly stressed the importance of each agreeing whether to write the simplest possible thing to make progress (deferring refactoring to the end) or to refactor as we go. We opted for the former approach and ploughed on with Chapter 6.
