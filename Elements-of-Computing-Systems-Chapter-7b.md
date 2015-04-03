@@ -26,7 +26,7 @@ We settled on the 'general purpose register' and a few minutes later we had a [w
 
 > [Tom Stuart](https://twitter.com/tomstuart): But think of all the extra gates!
 
-Elated by our success, much banter ensued which referenced the technical transcription of [Peer to Peer](http://peertopeer.io/) episodes, [writing a small novela in commit messages](http://lists.lrug.org/pipermail/chat-lrug.org/2014-October/010564.html) and "living for 'git diff noise'". Don't ask.
+Elated by our success, much banter ensued which referenced the technical transcription of [Peer to Peer](http://peertopeer.io/) episodes, [writing a small novella in commit messages](http://lists.lrug.org/pipermail/chat-lrug.org/2014-October/010564.html) and "living for 'git diff noise'". Don't ask.
 
 We steadily continued through ['argument'](https://github.com/computationclub/vm-translator/commit/1c9775c3bbd173cc5f46dd59d3c16ed683c6ee49), ['this'](https://github.com/computationclub/vm-translator/commit/7a678f57d107600ca5fb97c6ecf108c7faf08dda) and ['that'](https://github.com/computationclub/vm-translator/commit/8e4caa1ae2274f3248f2e0119a7d64f78881f010) realising that they were just carbon copies of 'pop local n'. Things got more interesting with the 'temp' memory segment. We noted that this differed in the amount of dereferencing required. We added a special case for ['temp'](https://github.com/computationclub/vm-translator/blob/bad5cb9ca67eb5c65a42f4955b3a0d787e04b714/lib/code_writer.rb#L102-L105) with the intention of refactoring in subsequent commits.
 
