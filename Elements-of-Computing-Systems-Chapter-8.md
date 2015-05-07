@@ -4,7 +4,7 @@ Murray and Paul kindly brought refreshments and snacks (I think we have a kitty 
 
 There was some talk of looking at some of the side projects that people have been putting together between meetings, for example Chris's [javascript HDL](https://github.com/tuzz/hdl.js), but most people were keen to get on with implementing the exercises because we'd have a complete VM translator if we could implement `label`, `goto`, `if-goto`, `function`, `return` and `call`.
 
-The specs that Tom wrote for the VM translator depend on Ruby 2.2 so there was a slight delay while Leo installed Ruby 2.2.2 locally (and was introduced to ruby-install and chruby along the way).
+The specs that Tom wrote for the VM translator depend on Ruby 2.2 so there was a slight delay while Leo installed Ruby 2.2.2 locally (and was introduced to [ruby-install](https://github.com/postmodern/ruby-install) and [chruby](https://github.com/postmodern/chruby) along the way).
 
 ## Exercises
 
