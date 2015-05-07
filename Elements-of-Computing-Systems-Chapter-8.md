@@ -21,7 +21,10 @@ We tried to steer clear of too much refactoring during the meeting, to try to fo
 
 We then moved onto `function`, `call` and `return` which are a little more involved in that between the three of them they take responsibility for recording the current frame on the stack and moving to a new one, and then back again at the end of the function. We spent sometime making sure we all understood exactly how the stack changed in these operations and found page 165's pseudo code for these helpful and also [Tom's step by step guide to the calling convention](https://gist.github.com/tomstuart/fb81c71a3c472c62d03c).
 
-We found implementing these more challenging, and still find ourselves regularly being caught about by whether we have correctly dereferenced values or not.
+We found implementing these more challenging, and still find ourselves both regularly being caught about by whether we have correctly dereferenced values or not and also running before we could walk but we got these working in [this series of commits](https://github.com/computationclub/vm-translator/compare/220f863...10c4b82).
 
+This didn't complete the project for chapter 8 because we still needed to handle multiple files but it seemed like a reasonable place to stop and we thought we might start the following meeting by completing this.
+
+Thanks to Leo for his infinite patience channeling the group via vim.
 
 
