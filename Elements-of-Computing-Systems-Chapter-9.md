@@ -17,4 +17,4 @@ As Chapter 9's project is to write any program of our choice in Jack, we instead
 
 ## Thanks
 
-Thanks to Leo and Geckoboard for hosting and thanks again to Tom for his work on the `vm-translator` test suite.
+Thanks to Leo for typing once again and to Geckoboard for hosting. Thanks again to Tom for his work on the `vm-translator` test suite which was invaluable during the exercises.
