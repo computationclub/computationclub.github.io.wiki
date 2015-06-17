@@ -10,4 +10,4 @@ We left with the `Tokenizer` complete but with the `CompilationEngine` unstarted
 
 # Thanks
 
-Thanks to Leo and Geckoboard for hosting.
+Thanks to Leo for his Vim mastery and to Geckoboard for hosting.
