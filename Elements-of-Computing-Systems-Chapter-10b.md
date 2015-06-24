@@ -1,6 +1,6 @@
 # Preamble
 
-As did not finish Chapter 10's project during the [[last meeting|Elements of Computing Systems Chapter 10]], we called this "emergency" meeting to complete the implementation of the Jack compiler.
+As we did not finish Chapter 10's project during the [[last meeting|Elements of Computing Systems Chapter 10]], we called this "emergency" meeting to complete the implementation of the Jack compiler.
  
 # Exercises
 
