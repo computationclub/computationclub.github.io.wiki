@@ -1,8 +1,8 @@
 ## Exercises
 
-We began the meeting by picking off where we were [[last time|Elements of Computing Systems Chapter 11]], completing the `SymbolTable` implementation and using it to decorate our XML output with the context necessary for eventual VM code output.
+We began the meeting by picking off where we were [[last time|Elements of Computing Systems Chapter 11]]: completing the `SymbolTable` implementation and using it to decorate our XML output with the context necessary for eventual VM code output.
 
-We decided to use a test to drive out the missing `start_subroutine` method on our `SymbolTable`: eschewing the book's advice to use two hash tables and instead opting for some state mutation:
+We decided to use [a test](https://github.com/computationclub/jack-compiler/blob/781233a57be404f5d20b1974866a5d4492c3f306/spec/unit/symbol_table_spec.rb#L6-L20) to drive out the missing `start_subroutine` method on our `SymbolTable`: eschewing the book's advice to use two hash tables and instead opting for some [good, old-fashioned state mutation](https://github.com/computationclub/jack-compiler/blob/781233a57be404f5d20b1974866a5d4492c3f306/lib/symbol_table.rb#L18):
 
 * [Implement `SymbolTable#start_subroutine`](https://github.com/computationclub/jack-compiler/commit/781233a57be404f5d20b1974866a5d4492c3f306);
 
