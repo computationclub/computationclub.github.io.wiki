@@ -24,7 +24,7 @@ We then began a new Compilation Engine, combining our existing `Tokenizer` and `
 
 There were quite a few entertaining asides this meeting:
 
-* Tom showed how Ruby's [`Enumerable#count`](http://ruby-doc.org/core-2.2.2/Enumerable.html#method-i-count) can take an item as an argument for specific counting occurrences;
+* Tom showed how Ruby's [`Enumerable#count`](http://ruby-doc.org/core-2.2.2/Enumerable.html#method-i-count) can take an item as an argument for counting specific occurrences;
 
 * Paul relished using Ruby's rather odd heredoc syntax in a method call:
 
