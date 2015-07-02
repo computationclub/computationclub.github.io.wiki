@@ -45,4 +45,4 @@ EOF
 
 ## Thanks
 
-Thanks to Leo and Geckoboard for typing and hosting respectively.
+Thanks to Leo & Paul and Geckoboard for typing and hosting respectively.
