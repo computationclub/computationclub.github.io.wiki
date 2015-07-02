@@ -1,3 +1,5 @@
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-06-30/paul.jpg)
+
 ## Exercises
 
 We began the meeting by picking off where we were [[last time|Elements of Computing Systems Chapter 11]]: completing the `SymbolTable` implementation and using it to decorate our XML output with the context necessary for eventual VM code output.
