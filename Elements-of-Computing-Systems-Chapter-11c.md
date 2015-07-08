@@ -60,9 +60,9 @@ Having spent three meetings on this chapter, we discussed whether there was any 
 
 Though there was some dismay at abandoning the exercise, we agreed to push onto Chapter 12 in our next meeting but encouraged others to forge ahead in their own time. There was talk again of perhaps implementing a Jack parser using tooling such as [Parslet](http://kschiess.github.io/parslet/) or [Treetop](http://treetop.rubyforge.org/) or even transforming our XML output into VM code.
 
-## Asides
-
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-07-07/mudge.jpg)
+
+## Asides
 
 * When first implementing the `Number` class, we tried using a [`Struct`](http://ruby-doc.org/core-2.2.0/Struct.html) with no values but this raises an `ArgumentError`. Tom mentioned that he'd hit this problem in [his book](http://computationbook.com/) but that someone had written to tell him that it is possible to create "nullary" Structs by passing `nil` instead:
 
