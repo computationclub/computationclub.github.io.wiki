@@ -24,11 +24,11 @@ We debated whether to build a parse tree data structure and then use that to emi
 
 We began by attempting to parse expressions containing only numbers, e.g. `1` by creating separate classes, all with an `emit` method that orchestrate our existing `VMWriter` to produce the correct VM code:
 
-* [Add Expression Parser that parses numbers](https://github.com/computationclub/jack-compiler/commit/5cbd19b6087bbdb3ac55a7295c21255616183875).
+* [Add Expression Parser that parses numbers](https://github.com/computationclub/jack-compiler/commit/5cbd19b6087bbdb3ac55a7295c21255616183875)
 
 With that base case done, we now passed the `SymbolTable` to `emit` to handle variables such as `a`:
 
-* [Parse variables](https://github.com/computationclub/jack-compiler/commit/f149a7adfbce9c26655589ae6f0f4da874d32665).
+* [Parse variables](https://github.com/computationclub/jack-compiler/commit/f149a7adfbce9c26655589ae6f0f4da874d32665)
 
 Following the `codeWrite(exp)` pseudocode from the book, we implemented binary expressions such as `1 + 2` by doing the following:
 
@@ -36,23 +36,23 @@ Following the `codeWrite(exp)` pseudocode from the book, we implemented binary e
 2. Emit the right-hand expression;
 3. Emit the operation.
 
-* [Parse binary expressions](https://github.com/computationclub/jack-compiler/commit/2a5de46fca7f02418ce5b9fd828b85e913a6e568).
+* [Parse binary expressions](https://github.com/computationclub/jack-compiler/commit/2a5de46fca7f02418ce5b9fd828b85e913a6e568)
 
 Then to check the binary expression handling could work with nested expressions, we added support for parentheses so we could parse things like `1 + (2 + 3)`:
 
-* [Parse expressions with parentheses](https://github.com/computationclub/jack-compiler/commit/19ab95f98d6974c4fdd4a1a4307954151be727e8).
+* [Parse expressions with parentheses](https://github.com/computationclub/jack-compiler/commit/19ab95f98d6974c4fdd4a1a4307954151be727e8)
 
 Then unary operations such as `~a` and `-5`:
 
-* [Parse unary operations](https://github.com/computationclub/jack-compiler/commit/02662a9dad8299e9c6610915a4eaf300ce278907);
+* [Parse unary operations](https://github.com/computationclub/jack-compiler/commit/02662a9dad8299e9c6610915a4eaf300ce278907)
 
 Keywords such as `true` and `false` (but ignoring `this` for the time being):
 
-* [Parse basic keywords](https://github.com/computationclub/jack-compiler/commit/d5084d77d951235abd40b708084e07cd3810d791).
+* [Parse basic keywords](https://github.com/computationclub/jack-compiler/commit/d5084d77d951235abd40b708084e07cd3810d791)
 
 Deal with the special arithmetic case of multiplication which is handled by a function call:
 
-* [Parse multiplications](https://github.com/computationclub/jack-compiler/commit/4f64a705be7083ba9d1d6268a37de0581b0f713b).
+* [Parse multiplications](https://github.com/computationclub/jack-compiler/commit/4f64a705be7083ba9d1d6268a37de0581b0f713b)
 
 At this point, we had run out of time and quite a few members of the group were frustrated by our approach and lack of progress. In choosing to build up a parse tree using a new `ExpressionParser`, we ended up re-implementing a lot of the code in the existing `CompilationEngine`. A particularly familiar pain point being advancing the tokenizer which was something we had already struggled with in previous meetings.
 
