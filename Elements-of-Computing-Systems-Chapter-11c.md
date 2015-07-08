@@ -2,7 +2,7 @@
 
 ## Exercises
 
-We began the meeting by recapping where we left off [[last time|Elements of Computing Systems Chapter 11b]]—outputting VM code from our new `CompilationEngine`—and discussing how we should proceed. We were stuck trying to output code the following Jack expression:
+We began the meeting by recapping where we left off [[last time|Elements of Computing Systems Chapter 11b]]—outputting VM code from our new `CompilationEngine`—and discussing how we should proceed. We were stuck trying to output code for the following Jack expression:
 
 ```
 do Output.printInt(1 + (2 * 3));
