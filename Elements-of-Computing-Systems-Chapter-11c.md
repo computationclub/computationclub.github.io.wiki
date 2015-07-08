@@ -1,3 +1,5 @@
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-07-07/group.jpg)
+
 ## Exercises
 
 * [Add Expression Parser that parses numbers](https://github.com/computationclub/jack-compiler/commit/5cbd19b6087bbdb3ac55a7295c21255616183875);
