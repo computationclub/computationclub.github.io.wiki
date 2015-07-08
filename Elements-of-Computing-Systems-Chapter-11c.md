@@ -16,6 +16,7 @@ push constant 2
 push constant 3
 call Math.multiply 2
 add
+call Output.printInt 1
 ```
 
 Until now, we had been outputting VM code for each token but now we had to build up some sort of parse tree so that we could approximate the [reverse Polish notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation) of the VM code.
