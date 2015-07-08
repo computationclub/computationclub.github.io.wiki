@@ -22,7 +22,7 @@ Until now, we had been outputting VM code for each token but now we had to build
 
 We debated whether to build a parse tree data structure and then use that to emit VM code or to modify our existing `CompilationEngine` to emit VM code but use the Ruby call stack itself as the parse tree. As it initially seemed that creating a parse tree would be the more valuable learning exercise of the two options, we proceeded to extract a new `ExpressionParser` class so that we could test this in isolation.
 
-We began by attempting to parse numbers, e.g. `1` by creating separate classes, all with an `emit` method that orchestrate our existing `VMWriter` to produce the correct VM code:
+We began by attempting to parse expressions containing only numbers, e.g. `1` by creating separate classes, all with an `emit` method that orchestrate our existing `VMWriter` to produce the correct VM code:
 
 * [Add Expression Parser that parses numbers](https://github.com/computationclub/jack-compiler/commit/5cbd19b6087bbdb3ac55a7295c21255616183875).
 
@@ -36,11 +36,11 @@ Following the `codeWrite(exp)` pseudocode from the book, we implemented binary e
 2. Emit the right-hand expression;
 3. Emit the operation.
 
-* [Parse binary expressions](https://github.com/computationclub/jack-compiler/commit/2a5de46fca7f02418ce5b9fd828b85e913a6e568);
+* [Parse binary expressions](https://github.com/computationclub/jack-compiler/commit/2a5de46fca7f02418ce5b9fd828b85e913a6e568).
 
 Then to check the binary expression handling could work with nested expressions, we added support for parentheses so we could parse things like `1 + (2 + 3)`:
 
-* [Parse expressions with parentheses](https://github.com/computationclub/jack-compiler/commit/19ab95f98d6974c4fdd4a1a4307954151be727e8);
+* [Parse expressions with parentheses](https://github.com/computationclub/jack-compiler/commit/19ab95f98d6974c4fdd4a1a4307954151be727e8).
 
 Then unary operations such as `~a` and `-5`:
 
@@ -48,7 +48,7 @@ Then unary operations such as `~a` and `-5`:
 
 Keywords such as `true` and `false` (but ignoring `this` for the time being):
 
-* [Parse basic keywords](https://github.com/computationclub/jack-compiler/commit/d5084d77d951235abd40b708084e07cd3810d791);
+* [Parse basic keywords](https://github.com/computationclub/jack-compiler/commit/d5084d77d951235abd40b708084e07cd3810d791).
 
 Deal with the special arithmetic case of multiplication which is handled by a function call:
 
@@ -83,3 +83,32 @@ end
 #=> 5
 #=> 6
 ```
+
+Some of us were particularly intrigued by how this worked (e.g. how often are the predicates evaluated) so we tried this:
+
+```ruby
+def flip
+  puts "flip?"
+  3
+end
+
+def flop
+  puts "flop?"
+  6
+end
+
+1.upto(5).each { |i| puts i if (i == flip) .. (i == flop) }
+flip?
+flip?
+flip?
+flop?
+3
+flop?
+4
+flop?
+5
+```
+
+This showed us how Ruby must be keeping track in some hidden internal state the truthiness of the first predicate until the second predicate becomes true.
+
+Apaprently there is a proposal to remove this from the language but Kevin dug out [someone legitimately using it](https://bugs.ruby-lang.org/issues/5400#note-3).
