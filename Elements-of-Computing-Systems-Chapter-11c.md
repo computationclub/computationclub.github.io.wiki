@@ -23,7 +23,7 @@ Until now, we had been outputting VM code for each token but now we had to build
 
 We debated whether to build a parse tree data structure and then use that to emit VM code or to modify our existing `CompilationEngine` to emit VM code but use the Ruby call stack itself as the parse tree. As it initially seemed that creating a parse tree would be the more valuable learning exercise of the two options, we proceeded to extract a new `ExpressionParser` class so that we could test this in isolation.
 
-We began by attempting to parse expressions containing only numbers, e.g. `1` by creating separate classes, all with an `emit` method that orchestrate our existing `VMWriter` to produce the correct VM code:
+We began by attempting to parse expressions containing only numbers, e.g. `1`, by creating separate classes, all with an `emit` method that orchestrate our existing `VMWriter` to produce the correct VM code:
 
 * [Add Expression Parser that parses numbers](https://github.com/computationclub/jack-compiler/commit/5cbd19b6087bbdb3ac55a7295c21255616183875)
 
