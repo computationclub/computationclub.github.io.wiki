@@ -1,4 +1,4 @@
-# Exercises
+## Exercises
 
 * [Add Expression Parser that parses numbers](https://github.com/computationclub/jack-compiler/commit/5cbd19b6087bbdb3ac55a7295c21255616183875);
 * [Parse variables](https://github.com/computationclub/jack-compiler/commit/f149a7adfbce9c26655589ae6f0f4da874d32665);
@@ -8,7 +8,7 @@
 * [Parse basic keywords](https://github.com/computationclub/jack-compiler/commit/d5084d77d951235abd40b708084e07cd3810d791);
 * [Parse multiplications](https://github.com/computationclub/jack-compiler/commit/4f64a705be7083ba9d1d6268a37de0581b0f713b).
 
-# Asides
+## Asides
 
 * When first implementing the `Number` class, we tried using a [`Struct`](http://ruby-doc.org/core-2.2.0/Struct.html) with no values but this raises an `ArgumentError`. Tom mentioned that he'd hit this problem in [his book](http://computationbook.com/) but that someone had written to tell him that it is possible to create "nullary" Structs by passing `nil` instead:
 
