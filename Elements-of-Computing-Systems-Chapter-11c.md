@@ -55,11 +55,13 @@ Deal with the special arithmetic case of multiplication which is handled by a fu
 
 * [Parse multiplications](https://github.com/computationclub/jack-compiler/commit/4f64a705be7083ba9d1d6268a37de0581b0f713b)
 
-At this point, we had run out of time and quite a few members of the group were frustrated by our approach and lack of progress. In choosing to build up a parse tree using a new `ExpressionParser`, we ended up re-implementing a lot of the code in the existing `CompilationEngine`. A particularly familiar pain point being advancing the tokenizer which was something we had already struggled with in previous meetings.
+At this point, we had run out of time and quite a few members of the group were frustrated by our approach and lack of progress. In choosing to build up a parse tree using a new `ExpressionParser`, we ended up re-implementing a lot of the code in the existing `CompilationEngine`. Another warning sign being that we—once again—struggled with advancing the tokenizer at the appropriate time.
 
-Having spent three meetings on this chapter, we discussed whether there was any value in continuing, particularly if it was jading attendees. We agreed that it had been useful to at least start emitting VM code but that we were strangely lead astray by the previous chapter's exercise to first produce XML for our Jack programs. We had hoped that this would lead naturally into our current exercises (as previous chapters had done) but it seems to have only duplicated effort. We wondered whether our use of [Builder](https://github.com/jimweirich/builder) had made us couple XML generation too tightly with the tokenizer and how the book's authors really intended this part to be done.
+Having spent three meetings on this chapter, we discussed whether there was any value in continuing, particularly if it was jading attendees. We agreed that it had been useful to at least start emitting VM code but that we were strangely lead astray by the [[previous chapter|Elements of Computing Systems Chapter 10]]'s exercise to first produce an intermediate XML format for our Jack programs.
 
-Though there was some dismay at abandoning the exercise, we agreed to push onto Chapter 12 in our next meeting but encouraged others to forge ahead in their own time. There was talk again of perhaps implementing a Jack parser using tooling such as [Parslet](http://kschiess.github.io/parslet/) or [Treetop](http://treetop.rubyforge.org/) or even transforming our XML output into VM code.
+We had hoped that this would lead naturally into our current exercises (as previous chapters had done) but it seems to have needlessly duplicated effort. We wondered whether our use of [Builder](https://github.com/jimweirich/builder) had made us couple XML generation too tightly with our parser and whether we weren't following the book's authors' original intentions with this chapter.
+
+Though there was some dismay at abandoning the exercise, we agreed to push onto Chapter 12 in our next meeting but encouraged others to forge ahead in their own time. There was talk again of implementing a Jack parser using tooling such as [Parslet](http://kschiess.github.io/parslet/) or [Treetop](http://treetop.rubyforge.org/) or even transforming our XML output into VM code.
 
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-07-07/mudge.jpg)
 
