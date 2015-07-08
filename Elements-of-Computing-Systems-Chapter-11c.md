@@ -114,3 +114,7 @@ end
 This showed us how Ruby must be keeping track in some hidden internal state the truthiness of the first predicate until the second predicate becomes true.
 
 Apaprently there is a proposal to remove this from the language but Kevin dug out [someone legitimately using it](https://bugs.ruby-lang.org/issues/5400#note-3).
+
+# Thanks
+
+Thanks once again to Leo and Geckoboard for hosting and providing much needed sustenance during the meetings.
