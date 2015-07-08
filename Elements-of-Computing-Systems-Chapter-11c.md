@@ -77,11 +77,11 @@ ArgumentError: wrong number of arguments (0 for 1+)
 1.upto(10).each do |i|
   puts i if (i == 2) .. (i == 6)
 end
-#=> 2
-#=> 3
-#=> 4
-#=> 5
-#=> 6
+# 2
+# 3
+# 4
+# 5
+# 6
 ```
 
 Some of us were particularly intrigued by how this worked (e.g. how often are the predicates evaluated) so we tried this:
@@ -98,15 +98,15 @@ def flop
 end
 
 1.upto(5).each { |i| puts i if (i == flip) .. (i == flop) }
-flip?
-flip?
-flip?
-flop?
-3
-flop?
-4
-flop?
-5
+# flip?
+# flip?
+# flip?
+# flop?
+# 3
+# flop?
+# 4
+# flop?
+# 5
 ```
 
 This showed us how Ruby must be keeping track in some hidden internal state the truthiness of the first predicate until the second predicate becomes true.
