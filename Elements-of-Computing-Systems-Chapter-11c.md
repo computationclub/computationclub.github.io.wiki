@@ -62,6 +62,8 @@ Though there was some dismay at abandoning the exercise, we agreed to push onto 
 
 ## Asides
 
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-07-07/mudge.jpg)
+
 * When first implementing the `Number` class, we tried using a [`Struct`](http://ruby-doc.org/core-2.2.0/Struct.html) with no values but this raises an `ArgumentError`. Tom mentioned that he'd hit this problem in [his book](http://computationbook.com/) but that someone had written to tell him that it is possible to create "nullary" Structs by passing `nil` instead:
 
 ```ruby
