@@ -30,13 +30,13 @@ We found it easy to [implement](https://github.com/computationclub/jack-os/commi
 
 It was also straightforward to write [`poke`](https://github.com/computationclub/jack-os/commit/2285c7f8da22a4e05733c2b31382f39ac6c6cef2) and [`peek`](https://github.com/computationclub/jack-os/commit/82aea3b1d3d0cdde2b11c82bda53552a990ad56f) by following the “hacking trick” on page 270, namely assigning zero to an `Array` variable and then using array access to read and write memory directly. This provided a glimpse into Jack’s laid-back typing discipline: method calls rely on the type of a variable in order to decide what code to execute, but other operations (e.g. assignment) don’t care at all.
 
-### Array
+### `Array`
 
 After some [housekeeping](https://github.com/computationclub/jack-os/commit/acdd1eb2bd8c1a364c1fcf190fb572d63bec5107) to avoid duplication in the test directories and makefile, we [added the skeleton `Array` implementation](https://github.com/computationclub/jack-os/commit/56ac5c2c3fdd95c7837de1f9e50bad6d85704b38) and quickly [fleshed it out](https://github.com/computationclub/jack-os/commit/b3465adaf81cac7d1e45d329e4110b98bd3073b6).
 
 This again involved appreciating Jack’s indifference towards types. As page 265 points out, `Array.new` is unusual in being a `function` rather than a `constructor`; it doesn’t automatically allocate an `Array` instance, it just returns the `int` address that it gets from `Memory.alloc`, which the caller then treats as a legitimate `Array`. In particular this means that the “instance method” `dispose` is really called directly on an `int`, so `Memory.deAlloc(this)` is the appropriate implementation. (We think. It’s hard to tell whether this really works, because our `Memory.deAlloc` doesn’t do anything.)
 
-### Math
+### `Math`
 
 As we began running short of time, we decided to pick on `divide` as the most potentially interesting part of the `Math` class, particularly given the unanswered question about it that had come up earlier.
 
