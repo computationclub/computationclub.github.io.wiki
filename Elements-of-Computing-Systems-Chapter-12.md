@@ -96,6 +96,8 @@ By this time we were tired, triumphant, and half an hour over time, so we decide
 
 * Leo has started using a [nice new colour scheme](http://chriskempson.github.io/base16/#tomorrow).
 
+* Chris P emailed the list with [another write-up](https://groups.google.com/d/msg/london-computation-club/mnNe28r8jtU/fNivFsiAdIAJ).
+
 ## Thanks
 
 Thanks to Leo and Geckoboard for hosting, and thanks to Murray’s heroic efforts for finally propelling us beyond Chapter 11.
