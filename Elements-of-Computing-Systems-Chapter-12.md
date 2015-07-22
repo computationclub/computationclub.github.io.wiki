@@ -92,6 +92,8 @@ By this time we were tired, triumphant, and half an hour over time, so we decide
 
 * Kevin also noticed that the book’s [downloadable source code](http://www.nand2tetris.org/software/nand2tetris-open-source-2.5.7.zip) does not appear to include the source of their Jack compiler.
 
+* Leo taught (some of) us about [phony targets in makefiles](https://www.gnu.org/software/make/manual/html_node/Phony-Targets.html).
+
 * Leo has started using a [nice new colour scheme](http://chriskempson.github.io/base16/#tomorrow).
 
 ## Thanks
