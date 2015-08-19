@@ -54,13 +54,18 @@ The retrospective took the form of a timeline from the first meeting (4th Novemb
 * The early meetings were praised for their amount of discussion and focus on understanding;
 * The focussed group sessions on test-driving the development of the book's exercises thanks to Tom's extracurricular work was discussed as a positive but...
 * There was clearly a point towards the middle of the timeline where our group work became more fractious and we concentrated only on completing the exercises at the expense of our shared understanding. Members who had dropped out raised the issue that, once lost, our relentless drive to finish the exercises at all costs made it difficult to ask questions;
-* A difficult question: "What is the goal of the club?" There was no definitive answer but a discussion that, while our goal may shift (e.g. from learning something new to writing software together to just having fun) we should better interrogate ourselves after meetings. There was a feeling that some meetings in particular were frustrating and difficult but we never really discussed this in the group and attempted to correct it;
+* "What is the goal of the club?" There was no definitive answer but a discussion that, while our goal may shift (e.g. from learning something new to writing software together to just having fun), we should better interrogate ourselves after meetings. There was a feeling that some meetings in particular were frustrating and difficult but we never really discussed this in the group and attempted to correct it;
 * The amount of time (and therefore commitment) required for the book was raised as an obvious pain point: we weren't keen to repeat our odd 3 week frequency but also discussed choosing much smaller, self-contained projects (e.g. a paper) to encourage people to join the meetings;
 * All that said, there was a sense of achievement at having completed the book and—as demonstrated in the show & tell—having produced some amazing software. While we can definitely make changes for the better (and more frequently), we ended on a very positive note.
 
 ## Pub
 
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-08-18/group-pub.jpg)
+
+Random topics of discussion:
+
+* [Tom's recent appearance (and mention of the club) on Thoughtbot's "Giant Robots Smashing Into Other Giant Robots" podcast](http://giantrobots.fm/157);
+* [Adding contributing guidelines to GitHub projects](https://github.com/blog/1184-contributing-guidelines).
 
 ## Thanks
 
