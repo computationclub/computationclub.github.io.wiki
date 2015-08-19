@@ -1,4 +1,4 @@
-Just under 10 months since we started, this meeting marked the end of our adventures with Noam Nisan and Shimon Schocken, "Elements of Computing Systems (Building a Modern Computer from First Principles)". We celebrated by splitting the meeting into two parts:
+Just under 10 months since we started, this meeting marked the end of our adventures with Noam Nisan and Shimon Schocken's "Elements of Computing Systems (Building a Modern Computer from First Principles)". We celebrated by splitting the meeting into two parts:
 
 1. A show & tell for attendees to demonstrate code that they'd built along the way both inside and outside of the meetings;
 2. A retrospective on our experience with the book and the club in general.
