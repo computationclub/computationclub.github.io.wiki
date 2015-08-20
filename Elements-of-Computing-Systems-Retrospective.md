@@ -37,7 +37,7 @@ Flabbergasted, we watched as Leo demonstrated a poignant game of Pong in [QEMU](
  
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-08-18/swiftscript.jpg)
 
-Adam then explained that attending the club had inspired him to write his own programming language: [SwiftScript](https://github.com/mrageh/swift_script). Learning from CoffeeScript, he demonstrated lexing his language into Ruby data structures using a grammar written in Yacc.
+[Adam](https://github.com/mrageh) then explained that attending the club had inspired him to write his own programming language: [SwiftScript](https://github.com/mrageh/swift_script). Learning from CoffeeScript, he demonstrated lexing his language into Ruby data structures using a grammar written in Yacc.
 
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-08-18/music.jpg)
 
