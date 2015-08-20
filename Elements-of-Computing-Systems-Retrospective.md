@@ -58,6 +58,7 @@ The retrospective took the form of a timeline from the first meeting (4th Novemb
 * The amount of time (and therefore commitment) required for the book was raised as an obvious pain point: we weren't keen to repeat our odd 3 week frequency but also discussed choosing much smaller, self-contained projects (e.g. a paper) to encourage people to join the meetings;
 * The anarchic nature of the club (with no clear leader) might be improved slightly by using a tool like [Harmonia](http://harmonia.io/) to assign responsibility to members for meetings: e.g. ensuring we stay on track and asking for feedback at the end of every meeting;
 * It was noted that solely hosting the meetings at Geckoboard puts an unfair burden on Leo so we did discuss alternate venues which would be easier if the club's schedule was different; 
+* We wondered about the lack of discussion on the mailing list and whether this was a problem. Tom said he'd set up a Slack channel for the group and we'd try this out to allow for more 'ephemeral' discussion.
 * All that said, there was a sense of achievement at having completed the book and—as demonstrated in the show & tell—having produced some amazing software. While we can definitely make changes for the better (and more frequently), we ended on a very positive note.
 
 ## Pub
