@@ -6,7 +6,7 @@
 * [10 Print Chr (205.5+Rnd(1)); : Goto 10](http://www.amazon.co.uk/10-Print-Chr-205-5-Rnd/dp/0262018462)
 * Hackers delight
 * How to design programs
-* Physically based rendering
+* [Physically based rendering](http://pbrt.org/)
 * Think Complexity
 * The simple nature of unix?
 * Dependent Types Paper
@@ -31,3 +31,4 @@
 * Reasoned schemer
 * Architecture of open source applications
 * Introduction to algorithms
+* FPGA's
