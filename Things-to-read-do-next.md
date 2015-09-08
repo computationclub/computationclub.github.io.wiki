@@ -1,0 +1,33 @@
+* Functional data structures
+* Soft typing paper
+* 10 papers every programmer should read once
+* Functional programming pearls
+* The New Turing Omnibus
+* "10 PRINT CHR$ (205.5 + RND(i)); GOTO 10;"
+* Hackers delight
+* How to design programs
+* Physically based rendering
+* Think Complexity
+* The simple nature of unix?
+* Dependent Types Paper
+* Euclydia? - linux kernel challenges
+* Write software to make something move
+* cryptopals
+* make something out of physical NAND gates
+* Haskell school of music
+* Types and Programming Languages
+* Classic papers: 
+  - propositions as types?
+  - paxos? 
+  - polymorphism in ML
+  - RAFT
+  - Kanren
+* B's guide to network programming
+* Declarative programming 
+  - through self-enumerating programs
+  - actually build something
+* Implement a protocol from its spec
+* Little prover
+* Reasoned schemer
+* Architecture of open source applications
+* Introduction to algorithms
