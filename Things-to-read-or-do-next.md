@@ -3,7 +3,7 @@
 * 10 papers every programmer should read once
 * Functional programming pearls
 * [The New Turing Omnibus](http://www.amazon.co.uk/New-Turing-Omnibus-A-Dewdney/dp/0805071660)
-* [10 PRINT CHR$ (205.5 + RND(i)); GOTO 10;](http://www.amazon.co.uk/10-Print-Chr-205-5-Rnd/dp/0262018462)
+* [10 Print Chr (205.5+Rnd(1)); : Goto 10](http://www.amazon.co.uk/10-Print-Chr-205-5-Rnd/dp/0262018462)
 * Hackers delight
 * How to design programs
 * Physically based rendering
