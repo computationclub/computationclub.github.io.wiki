@@ -22,7 +22,7 @@
   - polymorphism in ML
   - RAFT
   - Kanren
-* B's guide to network programming
+* [Beej's guide to network programming](http://beej.us/guide/bgnet/)
 * Declarative programming 
   - through self-enumerating programs ([In Quest of a Pangram](http://link.springer.com/chapter/10.1007/978-1-4419-8726-6_15))
   - actually build something
