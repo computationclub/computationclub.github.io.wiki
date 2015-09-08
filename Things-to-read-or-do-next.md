@@ -2,7 +2,7 @@
 * Soft typing paper
 * 10 papers every programmer should read once
 * Functional programming pearls
-* The New Turing Omnibus
+* [The New Turing Omnibus](http://www.amazon.co.uk/New-Turing-Omnibus-A-Dewdney/dp/0805071660)
 * "10 PRINT CHR$ (205.5 + RND(i)); GOTO 10;"
 * Hackers delight
 * How to design programs
