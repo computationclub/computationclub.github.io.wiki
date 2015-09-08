@@ -14,7 +14,7 @@
 * Write software to make something move
 * cryptopals
 * make something out of physical NAND gates
-* Haskell school of music
+* [The Haskell School of Music](http://haskell.cs.yale.edu/?post_type=publication&p=112)
 * Types and Programming Languages
 * Classic papers: 
   - propositions as types?
