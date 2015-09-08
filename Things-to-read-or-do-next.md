@@ -27,8 +27,8 @@
   - through self-enumerating programs ([In Quest of a Pangram](http://link.springer.com/chapter/10.1007/978-1-4419-8726-6_15))
   - actually build something
 * Implement a protocol from its spec
-* Little prover
-* Reasoned schemer
+* [Little Prover](https://mitpress.mit.edu/books/little-prover)
+* [Reasoned Schemer](https://mitpress.mit.edu/books/reasoned-schemer)
 * [Architecture of open source applications](http://aosabook.org/en/index.html)
   * "In these two books, the authors of four dozen open source applications explain how their software is structured, and why. What are each program's major components? How do they interact? And what did their builders learn during their development? In answering these questions, the contributors to these books provide unique insights into how they think."
    * 24 chapters including e.g. [Asterisk](http://aosabook.org/en/asterisk.html), [bash](http://aosabook.org/en/bash.html), [LLVM](http://aosabook.org/en/llvm.html), [sendmail](http://aosabook.org/en/sendmail.html), [nginx](http://aosabook.org/en/nginx.html), [git](http://aosabook.org/en/git.html).
