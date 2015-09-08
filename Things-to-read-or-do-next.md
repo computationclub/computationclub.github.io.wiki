@@ -33,5 +33,5 @@
   * "In these two books, the authors of four dozen open source applications explain how their software is structured, and why. What are each program's major components? How do they interact? And what did their builders learn during their development? In answering these questions, the contributors to these books provide unique insights into how they think."
    * 24 chapters including e.g. [Asterisk](http://aosabook.org/en/asterisk.html), [bash](http://aosabook.org/en/bash.html), [LLVM](http://aosabook.org/en/llvm.html), [sendmail](http://aosabook.org/en/sendmail.html), [nginx](http://aosabook.org/en/nginx.html), [git](http://aosabook.org/en/git.html).
   * Whole book available for free online in HTML under a Creative Commons license
-* Introduction to algorithms
+* [Introduction to Algorithms](https://en.wikipedia.org/wiki/Introduction_to_Algorithms)
 * FPGA's
