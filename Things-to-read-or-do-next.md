@@ -33,7 +33,7 @@
   * Whole book available for free online in HTML under a Creative Commons license
 * [Introduction to Algorithms](https://en.wikipedia.org/wiki/Introduction_to_Algorithms)
 
-## Structure Challenges
+## Structured Challenges
 
 * [Eudyptula](http://eudyptula-challenge.org/) - linux kernel challenges
 * [Cryptopals](http://cryptopals.com/): the matasano crypto challenges
