@@ -1,5 +1,7 @@
 *Votes from the meeting are marked with one or more •.*
 
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-09-08/board.jpg)
+
 ## Papers
 
 * • [Functional data structures](http://www.cambridge.org/gb/academic/subjects/computer-science/programming-languages-and-applied-logic/purely-functional-data-structures)
