@@ -1,4 +1,4 @@
-* Functional data structures
+* [Functional data structures](http://www.cambridge.org/gb/academic/subjects/computer-science/programming-languages-and-applied-logic/purely-functional-data-structures)
 * [Soft typing paper](http://www.cs.rice.edu/CS/PLT/Publications/Scheme/pldi91-cf.ps.gz)
 * [10 papers every programmer should read at least twice](http://blog.fogus.me/2011/09/08/10-technical-papers-every-programmer-should-read-at-least-twice/)
   * Papers could be fun, but it might be annoying to have to vote again every 2 sessions on what to do next.  A list like this means we don't have to.  If this list doesn't seem good we could find another list, or come up with one ourselves based on all the other papers listed.
