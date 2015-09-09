@@ -1,3 +1,5 @@
+**Votes from the meeting are marked with one or more •**
+
 ## Papers
 
 * *•* [Functional data structures](http://www.cambridge.org/gb/academic/subjects/computer-science/programming-languages-and-applied-logic/purely-functional-data-structures)
