@@ -1,7 +1,19 @@
+## Papers
+
 * [Functional data structures](http://www.cambridge.org/gb/academic/subjects/computer-science/programming-languages-and-applied-logic/purely-functional-data-structures)
-* [Soft typing paper](http://www.cs.rice.edu/CS/PLT/Publications/Scheme/pldi91-cf.ps.gz)
+* [Soft typing](http://www.cs.rice.edu/CS/PLT/Publications/Scheme/pldi91-cf.ps.gz)
 * [10 papers every programmer should read at least twice](http://blog.fogus.me/2011/09/08/10-technical-papers-every-programmer-should-read-at-least-twice/)
   * Papers could be fun, but it might be annoying to have to vote again every 2 sessions on what to do next.  A list like this means we don't have to.  If this list doesn't seem good we could find another list, or come up with one ourselves based on all the other papers listed.
+* [Simply Easy! - An Implementation of a Dependently Typed Lambda Calculus](http://strictlypositive.org/Easy.pdf)
+* Classic papers: 
+  - propositions as types?
+  - paxos? 
+  - polymorphism in ML
+  - RAFT
+  - Kanren
+* [In Quest of a Pangram](http://www.leesallows.com/files/In%20Quest%20of%20a%20Pangram1.pdf)
+
+## Books
 * [Functional programming pearls](http://www.amazon.co.uk/Programming-Pearls-ACM-Press-Bentley/dp/0201657880)
 * [The New Turing Omnibus](http://www.amazon.co.uk/New-Turing-Omnibus-A-Dewdney/dp/0805071660)
 * [10 Print Chr (205.5+Rnd(1)); : Goto 10](http://www.amazon.co.uk/10-Print-Chr-205-5-Rnd/dp/0262018462)
@@ -11,20 +23,26 @@
 * [Physically based rendering](http://pbrt.org/)
 * [Think Complexity](http://www.greenteapress.com/complexity/)
 * [The Art of Unix Programming](http://www.catb.org/esr/writings/taoup/)
-* [Simply Easy! - An Implementation of a Dependently Typed Lambda Calculus](http://strictlypositive.org/Easy.pdf)
-* [Eudyptula](http://eudyptula-challenge.org/) - linux kernel challenges
-* Write software to make something move
-* [cryptopals](http://cryptopals.com/): the matasano crypto challenges
-* make something out of physical NAND gates
 * [The Haskell School of Music](http://haskell.cs.yale.edu/?post_type=publication&p=112)
 * [Types and Programming Languages](https://www.cis.upenn.edu/~bcpierce/tapl/)
-* Classic papers: 
-  - propositions as types?
-  - paxos? 
-  - polymorphism in ML
-  - RAFT
-  - Kanren
 * [Beej's guide to network programming](http://beej.us/guide/bgnet/)
+* [Little Prover](https://mitpress.mit.edu/books/little-prover)
+* [Reasoned Schemer](https://mitpress.mit.edu/books/reasoned-schemer)
+* [Architecture of open source applications](http://aosabook.org/en/index.html)
+  * "In these two books, the authors of four dozen open source applications explain how their software is structured, and why. What are each program's major components? How do they interact? And what did their builders learn during their development? In answering these questions, the contributors to these books provide unique insights into how they think."
+   * 24 chapters including e.g. [Asterisk](http://aosabook.org/en/asterisk.html), [bash](http://aosabook.org/en/bash.html), [LLVM](http://aosabook.org/en/llvm.html), [sendmail](http://aosabook.org/en/sendmail.html), [nginx](http://aosabook.org/en/nginx.html), [git](http://aosabook.org/en/git.html).
+  * Whole book available for free online in HTML under a Creative Commons license
+* [Introduction to Algorithms](https://en.wikipedia.org/wiki/Introduction_to_Algorithms)
+
+## Structure Challenges
+
+* [Eudyptula](http://eudyptula-challenge.org/) - linux kernel challenges
+* [Cryptopals](http://cryptopals.com/): the matasano crypto challenges
+
+## Projects
+
+* Write software to make something move
+* Make something out of physical NAND gates
 * Declarative programming 
   - through self-enumerating programs ([In Quest of a Pangram](http://www.leesallows.com/files/In%20Quest%20of%20a%20Pangram1.pdf))
   - actually build something
@@ -34,11 +52,4 @@
   * [HTTP/1.1](http://www.w3.org/Protocols/rfc2616/rfc2616.html)
   * [HTTP/2](https://http2.github.io/)
   * [BitTorrent](https://wiki.theory.org/BitTorrentSpecification)
-* [Little Prover](https://mitpress.mit.edu/books/little-prover)
-* [Reasoned Schemer](https://mitpress.mit.edu/books/reasoned-schemer)
-* [Architecture of open source applications](http://aosabook.org/en/index.html)
-  * "In these two books, the authors of four dozen open source applications explain how their software is structured, and why. What are each program's major components? How do they interact? And what did their builders learn during their development? In answering these questions, the contributors to these books provide unique insights into how they think."
-   * 24 chapters including e.g. [Asterisk](http://aosabook.org/en/asterisk.html), [bash](http://aosabook.org/en/bash.html), [LLVM](http://aosabook.org/en/llvm.html), [sendmail](http://aosabook.org/en/sendmail.html), [nginx](http://aosabook.org/en/nginx.html), [git](http://aosabook.org/en/git.html).
-  * Whole book available for free online in HTML under a Creative Commons license
-* [Introduction to Algorithms](https://en.wikipedia.org/wiki/Introduction_to_Algorithms)
 * [FPGA](https://en.wikipedia.org/wiki/Field-programmable_gate_array)'s
