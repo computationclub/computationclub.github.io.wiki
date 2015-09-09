@@ -4,7 +4,7 @@
 * Functional programming pearls
 * [The New Turing Omnibus](http://www.amazon.co.uk/New-Turing-Omnibus-A-Dewdney/dp/0805071660)
 * [10 Print Chr (205.5+Rnd(1)); : Goto 10](http://www.amazon.co.uk/10-Print-Chr-205-5-Rnd/dp/0262018462)
-* Hackers delight
+* [Hacker's Delight](http://www.hackersdelight.org/)
 * [How to Design Programs](http://www.htdp.org/)
 * [Physically based rendering](http://pbrt.org/)
 * [Think Complexity](http://www.greenteapress.com/complexity/)
