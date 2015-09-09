@@ -9,7 +9,7 @@
 * [Paxos](https://en.wikipedia.org/wiki/Paxos_(computer_science)) 
 * [RAFT](https://raft.github.io/)
 * Polymorphism in ML
-* [Kanren](http://minikanren.org/)
+* [Kanren](http://minikanren.org/) and [μKanren](http://webyrd.net/scheme-2013/papers/HemannMuKanren2013.pdf)
 * [In Quest of a Pangram](http://www.leesallows.com/files/In%20Quest%20of%20a%20Pangram1.pdf)
 
 ## Books
