@@ -2,7 +2,7 @@
 * Soft typing paper
 * [10 papers every programmer should read once](http://blog.fogus.me/2011/09/08/10-technical-papers-every-programmer-should-read-at-least-twice/)
   * Papers could be fun, but it might be annoying to have to vote again every 2 sessions on what to do next.  A list like this means we don't have to.  If this list doesn't seem good we could find another list, or come up with one ourselves based on all the other papers listed.
-* Functional programming pearls
+* [Functional programming pearls](http://www.amazon.co.uk/Programming-Pearls-ACM-Press-Bentley/dp/0201657880)
 * [The New Turing Omnibus](http://www.amazon.co.uk/New-Turing-Omnibus-A-Dewdney/dp/0805071660)
 * [10 Print Chr (205.5+Rnd(1)); : Goto 10](http://www.amazon.co.uk/10-Print-Chr-205-5-Rnd/dp/0262018462)
   * Less computationally intense than other suggestions as it's more about culture than computation.  Might lend itself to a much more traditional book-club format.
