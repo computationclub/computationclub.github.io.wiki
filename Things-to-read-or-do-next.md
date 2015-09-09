@@ -11,7 +11,7 @@
 * [Physically based rendering](http://pbrt.org/)
 * [Think Complexity](http://www.greenteapress.com/complexity/)
 * [The Art of Unix Programming](http://www.catb.org/esr/writings/taoup/)
-* Dependent Types Paper
+* [Simply Easy! - An Implementation of a Dependently Typed Lambda Calculus](http://strictlypositive.org/Easy.pdf)
 * [Eudyptula](http://eudyptula-challenge.org/) - linux kernel challenges
 * Write software to make something move
 * [cryptopals](http://cryptopals.com/): the matasano crypto challenges
