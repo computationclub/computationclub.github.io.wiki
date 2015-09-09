@@ -24,7 +24,7 @@
   - Kanren
 * [Beej's guide to network programming](http://beej.us/guide/bgnet/)
 * Declarative programming 
-  - through self-enumerating programs ([In Quest of a Pangram](http://link.springer.com/chapter/10.1007/978-1-4419-8726-6_15))
+  - through self-enumerating programs ([In Quest of a Pangram](http://www.leesallows.com/files/In%20Quest%20of%20a%20Pangram1.pdf))
   - actually build something
 * Implement a protocol from its spec
 * [Little Prover](https://mitpress.mit.edu/books/little-prover)
