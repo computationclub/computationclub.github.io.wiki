@@ -28,7 +28,11 @@
 * Declarative programming 
   - through self-enumerating programs ([In Quest of a Pangram](http://www.leesallows.com/files/In%20Quest%20of%20a%20Pangram1.pdf))
   - actually build something
-* Implement a protocol from its spec
+* Implement a protocol from its spec, e.g.
+  * [IRC](https://tools.ietf.org/html/rfc2812)
+  * [HTTP/1.1](http://www.w3.org/Protocols/rfc2616/rfc2616.html)
+  * [HTTP/2](https://http2.github.io/)
+  * [BitTorrent](https://wiki.theory.org/BitTorrentSpecification)
 * [Little Prover](https://mitpress.mit.edu/books/little-prover)
 * [Reasoned Schemer](https://mitpress.mit.edu/books/reasoned-schemer)
 * [Architecture of open source applications](http://aosabook.org/en/index.html)
