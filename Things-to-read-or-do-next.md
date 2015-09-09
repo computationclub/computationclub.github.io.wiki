@@ -7,7 +7,7 @@
 * Hackers delight
 * How to design programs
 * [Physically based rendering](http://pbrt.org/)
-* Think Complexity
+* [Think Complexity](http://www.greenteapress.com/complexity/)
 * The simple nature of unix?
 * Dependent Types Paper
 * [Eudyptula](http://eudyptula-challenge.org/) - linux kernel challenges
