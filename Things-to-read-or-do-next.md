@@ -20,6 +20,10 @@
 * [Hacker's Delight](http://www.hackersdelight.org/)
 * [How to Design Programs](http://www.htdp.org/)
 * [Physically based rendering](http://pbrt.org/)
+  * Goes through concepts and theory behind photo-realistic rendering from the principles
+    of how light fundamentally works.
+  * Presented in a literate style which focuses on human comprehension, the entire book is source code for a sophisticated renderer.
+  * Won the 2014 Academy Award for Scientific and Technical Achievement (due to industry adoption)
 * [Think Complexity](http://www.greenteapress.com/complexity/)
 * [The Art of Unix Programming](http://www.catb.org/esr/writings/taoup/)
 * [The Haskell School of Music](http://haskell.cs.yale.edu/?post_type=publication&p=112)
