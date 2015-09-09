@@ -10,7 +10,7 @@
 * Think Complexity
 * The simple nature of unix?
 * Dependent Types Paper
-* Euclydia? - linux kernel challenges
+* [Eudyptula](http://eudyptula-challenge.org/) - linux kernel challenges
 * Write software to make something move
 * [cryptopals](http://cryptopals.com/): the matasano crypto challenges
 * make something out of physical NAND gates
