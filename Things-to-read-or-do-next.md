@@ -15,7 +15,7 @@
 * cryptopals
 * make something out of physical NAND gates
 * [The Haskell School of Music](http://haskell.cs.yale.edu/?post_type=publication&p=112)
-* Types and Programming Languages
+* [Types and Programming Languages](https://www.cis.upenn.edu/~bcpierce/tapl/)
 * Classic papers: 
   - propositions as types?
   - paxos? 
