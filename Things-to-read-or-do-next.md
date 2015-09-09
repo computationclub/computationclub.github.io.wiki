@@ -5,12 +5,11 @@
 * [10 papers every programmer should read at least twice](http://blog.fogus.me/2011/09/08/10-technical-papers-every-programmer-should-read-at-least-twice/)
   * Papers could be fun, but it might be annoying to have to vote again every 2 sessions on what to do next.  A list like this means we don't have to.  If this list doesn't seem good we could find another list, or come up with one ourselves based on all the other papers listed.
 * [Simply Easy! - An Implementation of a Dependently Typed Lambda Calculus](http://strictlypositive.org/Easy.pdf)
-* Classic papers: 
-  - propositions as types?
-  - paxos? 
-  - polymorphism in ML
-  - RAFT
-  - Kanren
+* [Propositions as types](http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf)
+* [Paxos](https://en.wikipedia.org/wiki/Paxos_(computer_science)) 
+* [RAFT](https://raft.github.io/)
+* Polymorphism in ML
+* [Kanren](http://minikanren.org/)
 * [In Quest of a Pangram](http://www.leesallows.com/files/In%20Quest%20of%20a%20Pangram1.pdf)
 
 ## Books
