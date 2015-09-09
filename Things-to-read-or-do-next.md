@@ -12,7 +12,7 @@
 * Dependent Types Paper
 * Euclydia? - linux kernel challenges
 * Write software to make something move
-* cryptopals
+* [cryptopals](http://cryptopals.com/): the matasano crypto challenges
 * make something out of physical NAND gates
 * [The Haskell School of Music](http://haskell.cs.yale.edu/?post_type=publication&p=112)
 * [Types and Programming Languages](https://www.cis.upenn.edu/~bcpierce/tapl/)
