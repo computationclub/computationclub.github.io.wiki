@@ -51,6 +51,13 @@
 
 * •• Write software to make something move
 * Make something out of physical NAND gates
+  * I was imagining building one of the main components from the first half of Nand2Tetris
+  * The [Arithmetic Logic Unit](https://github.com/computationclub/nand2tetris/blob/master/projects/02/ALU.hdl) seems like a good candidate.
+  * According to [this article](http://nand2tetris-questions-and-answers-forum.32033.n3.nabble.com/Why-we-like-abstraction-td1914023.html) you could make one out of ~460 NAND gates
+  * I was imagining building it out of [7400 Quad 2-Input NAND gates](http://www.ti.com/product/sn7400) in a [DIP14 package](https://en.wikipedia.org/wiki/Dual_in-line_package) on [Stripboard](https://en.wikipedia.org/wiki/Stripboard)
+  * However, it might also be fun to [layout](http://www.cadsoftusa.com/download-eagle/freeware/) and [manufacture](https://oshpark.com/) the circuit on a PCB
+  * If we went for a PCB we could also contemplate smaller packages e.g. surface-mounted [SOIC](https://en.wikipedia.org/wiki/Small_Outline_Integrated_Circuit)
+  * We could have push buttons and LEDs on the board and/or run test scripts (generating inputs and detecting outputs) using [GPIO] (https://en.wikipedia.org/wiki/General-purpose_input/output) pins on a [Raspberry Pi](https://www.raspberrypi.org/) or an [Arduino](https://www.arduino.cc/)
 * ••• Declarative programming 
   - through self-enumerating programs ([In Quest of a Pangram](http://www.leesallows.com/files/In%20Quest%20of%20a%20Pangram1.pdf))
   - actually build something
