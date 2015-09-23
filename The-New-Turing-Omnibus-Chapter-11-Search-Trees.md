@@ -50,10 +50,10 @@ l = ceil(log2 n)
 
 | number of levels (l) | number of nodes (n) | |
 | --- | --- | --- |
-| 1 | 1  | 2^0
-| 2 | 3  | 2^0 + 2^1
-| 3 | 7  | 2^0 + 2^1 + 2^2
-| 4 | 15 | 2^0 + 2^1 + 2^2 + 2^3
+| 1 | 1  | 2<sup>0</sup>
+| 2 | 3  | 2<sup>0</sup> + 2<sup>1</sup>
+| 3 | 7  | 2<sup>0</sup> + 2<sup>1</sup> + 2<sup>2</sup>
+| 4 | 15 | 2<sup>0</sup> + 2<sup>1</sup> + 2<sup>2</sup> + 2<sup>3</sup>
 
 # Show & Tell
 
