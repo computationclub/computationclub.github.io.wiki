@@ -76,7 +76,7 @@ Chris drew up the following table to explore this relationship further and Tom e
 
 As this began to take up quite a bit of time (and involved quite a bit of frantic whiteboard action), we decided to move on to the insertion and deletion algorithms.
 
-Insertion was regarded as relatively straightforward as we could use the search algorithm from earlier but modifying the last visited node, setting the new node to the left or right appropriately. We worked through this on the whiteboard and then turned to the rather trickier case of deletion.
+Insertion was regarded as relatively straightforward as we could use the search algorithm from earlier but modify the last visited node, setting the new node to the left or right appropriately. We worked through this on the whiteboard and then turned to the rather trickier case of deletion.
 
 We worked through a deletion example together on the whiteboard, trying to enumerate the different cases when deleting a node:
 
