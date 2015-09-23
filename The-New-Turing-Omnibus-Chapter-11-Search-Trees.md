@@ -10,7 +10,7 @@ We began by talking through the chapter, highlighting some of the potentially co
 
 ```ruby
 def search(node, name)
-  return node if node == nil || name = item(node)
+  return node if node == nil || name == item(node)
 
   if name < item(node)
     return search(left(node), name)
