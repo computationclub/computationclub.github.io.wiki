@@ -98,7 +98,7 @@ Paul also discussed an [possible immutable version of a tree](https://github.com
 
 # Feedback
 
-Following the [[last book's retrospective|Elements of Computing Systems Retrospective]], we quickly discussed how the meeting had gone and whether we wanted to make any changes. Overall, the focus on understanding and tying our reading to the specific exercises was a good thing and we were right to be mindful of not overly criticising the material (unless offering a constructive alternative).
+Following the [[last book's retrospective|Elements of Computing Systems Retrospective]], we made sure to discuss how the meeting had gone and whether we wanted to make any changes. Overall, the focus on understanding and tying our reading to the specific exercises was a good thing and we were right to be mindful of not overly criticising the material (unless offering a constructive alternative).
 
 As there were clearly many follow-on topics to discuss, we wondered whether to dive deeper into the subject but a good argument was made to explore more varied subjects in future meetings. After all, one of the reasons we chose this book was for its breadth of topics and we wanted to make the club easier to drop in and out of. 
 
