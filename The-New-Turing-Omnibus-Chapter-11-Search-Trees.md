@@ -42,10 +42,6 @@ We quickly decided the answer would be a tree (as above) that leans entirely to 
 
 The second part of the exercise asked us to develop an expression for the average complexity (in [Big O notation](https://en.wikipedia.org/wiki/Big_O_notation)) to search for any item in any arbitrary tree. We were a little confused by this and decided to discuss the best-case complexity given in the chapter in some detail:
 
-```
-l = ceil(log2 n)
-```
-
 ![Chris working through complexity](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-09-22/search-complexity.jpg)
 
 There were varying levels of familiarity with Big O notation and computation complexity theory so we attempted a brief summary but felt it might deserve dedicating a future meeting to the topic (particularly as it is a later chapter in the book). We touched on the common complexities:
