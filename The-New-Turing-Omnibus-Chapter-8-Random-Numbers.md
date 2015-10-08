@@ -36,7 +36,7 @@ but that’s wrong too; the actual output is
 
 and the period is 25, not 18 as stated.
 
-We discussed the logistic formula in a bit of detail. Tom showed [a visualisation](https://jsfiddle.net/k8s23294/5/embedded/result/) that Paul, Kevin and he had made of its [chaotic behaviour](https://en.wikipedia.org/wiki/Logistic_map#Chaos_and_the_logistic_map).
+We discussed the logistic formula in a bit of detail. Tom showed [a visualisation](https://jsfiddle.net/k8s23294/5/embedded/result/) that he, Paul and Kevin had made of its [chaotic behaviour](https://en.wikipedia.org/wiki/Logistic_map#Chaos_and_the_logistic_map).
 
 We then talked about the idea of using computer programs as a way of measuring the randomness of a sequence. We easily convinced ourselves that any repeating sequence has zero randomness, because the ratio between the length of the sequence and the length of the program required to generate it tends to zero as the sequence gets longer. It took a little more discussion to convince ourselves that any other easily-computable sequence is also not random even if it doesn’t repeat, e.g. the sequence `1, 2, 3, 4, 5, …` or the digits of pi’s decimal expansion.
 
