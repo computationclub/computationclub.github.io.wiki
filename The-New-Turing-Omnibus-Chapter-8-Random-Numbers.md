@@ -4,6 +4,38 @@ We began this unusually well-attended meeting by welcoming new members to the gr
 
 # The Chapter
 
+We looked through Chapter 8 together, discussing each section as we came to it.
+
+Joel remarked that he would previously have had no idea how to write a program to generate pseudo-random numbers, so even the simple linear congruential generator in the chapter was helpful to see.
+
+Joel had also previously discovered (and mentioned on Slack) that both examples of the linear generator contain errors in their reported results. The book says that the output of the `k = 19, c = 51, m = 100, x = 25` generator is
+
+```
+25, 26, 45, 6, 47, …
+```
+
+but the actual output is
+
+```
+25, 26, 45, 6, 65, …
+```
+
+The period is still correctly given as 10.
+
+It also says that the output of the `k = 19, c = 51, m = 101, x = 25` generator is
+
+```
+25, 21, 46, 16, 52, 29, 97, 76, 81, 75, 62, 17, 71, 87, 88, 6, 64, 55, 86, 69, 49, 73, 24, 2, 89, 76, …
+```
+
+but that’s wrong too; the actual output is
+
+```
+25, 21, 46, 16, 52, 29, 97, 76, 81, 75, 62, 17, 71, 87, 88, 6, 64, 55, 86, 69, 49, 73, 24, 2, 89, 25, …
+```
+
+and the period is 25, not 18 as stated.
+
 Tom showed [a visualisation](https://jsfiddle.net/k8s23294/5/embedded/result/) that Paul, Kevin and he had made of the [chaotic behaviour](https://en.wikipedia.org/wiki/Logistic_map#Chaos_and_the_logistic_map) of the [logistic map](https://en.wikipedia.org/wiki/Logistic_map).
 
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-10-06/counting.jpg)
