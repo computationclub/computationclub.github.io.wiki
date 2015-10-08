@@ -56,6 +56,8 @@ This helped us to see that there are many more longer programs than there are sh
 
 We then spent a long time talking about the book’s argument that it’s impossible to prove that a given sequence is random. Many of us were reminded of arguments about undecidability and the halting problem. The chapter’s references to predicate calculus and Gödel’s incompleteness theorem were not very illuminating, since we haven’t read those chapters yet.
 
+We tried to work through the argument one step at a time on the whiteboard, with limited success.
+
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2015-10-06/proof.jpg)
 
 We had to finish punctually so didn’t have time to discuss the chapter further.
