@@ -8,7 +8,7 @@ From now on, please use this page to propose a chapter to read next. We will the
 
 **Proposals**
 
-If you have a proposal for the chapter, please add it below. If your chapter isn't chosen this time, it may well be picked next time. When adding a proposal, it would be helpful if you could use the following format:
+If you have a proposal for a chapter, please add it below. If your chapter isn't chosen this time, it may well be picked next time. When adding a proposal, it would be helpful if you could use the following format:
 
 **Questions / Comments**
 
