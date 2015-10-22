@@ -10,6 +10,9 @@ From now on, please use this page to propose a chapter to read next. We will the
 
 If you have a proposal for the chapter, please add it below. If your chapter isn't chosen this time, it may well be picked next time. When adding a proposal, it would be helpful if you could use the following format:
 
+**Questions / Comments**
+
+If you have questions or comments about this process or any of the proposals, please speak to the relevant person on Slack. If this clarifies a proposal or changes it, please make updates accordingly.
 ---
 
 **Chapter 8: Random Numbers (EXAMPLE PROPOSAL)**
