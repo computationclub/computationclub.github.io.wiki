@@ -6,7 +6,7 @@ We're currently reading the New Turing Omnibus and have been democratically voti
 
 From now on, please use this page to propose a chapter to read next. We will then link to this page when the voting opens. This means that if you want to propose a chapter you need to do that prior to the vote which normally happens two or three days after a meeting.
 
-**Proposals Format**
+**Proposals**
 
 If you have a proposal for the chapter, please add it below. If your chapter isn't chosen this time, it may well be picked next time. When adding a proposal, it would be helpful if you could use the following format:
 
