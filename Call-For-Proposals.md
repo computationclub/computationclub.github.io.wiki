@@ -1,12 +1,10 @@
 ## Context
 
-We're currently reading the New Turing Omnibus. This book comprises a broad range of subjects from Computer Science and related fields. For example, there are chapters on Turing Machines, Computer Vision and CAT Scanning - to name a few.
-
-Up until now, we've been democratically voting on which chapter to read next. This has worked relatively well and we've had a mixture thus far. In our most recent meeting (Tuesday 20th October), it was noted that the current process doesn't accommodate individuals who'd like to make more of a case for why a particular chapter should be read next.
+We're currently reading the New Turing Omnibus and have been democratically voting on which chapter to read next. Up until now, there hasn't been an outlet for members to lobby for a particular chapter and influence people's decision before they vote.
 
 **Changes**
 
-From now on, we will use this page as an outlet for proposing a particular chapter. The voting will still happen using the Slack channel, but we will reference this page during the voting process.
+From now on, please use this page to propose a chapter to read next. We will then link to this page when the voting opens. This means that if you want to propose a chapter you need to do that prior to the vote which normally happens two or three days after a meeting.
 
 **Proposals Format**
 
