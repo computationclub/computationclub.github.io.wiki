@@ -32,32 +32,20 @@ If you have questions or comments about this process or any of the proposals, pl
 
 ## Proposals
 
-**Chapter ???**
+**Chapter 5 Gödel's Theorem**
 
-Proposed by: ???
-
-- Why do you want the club to read this chapter?
-- Are there any prerequisites to be aware of?
-- Is there anything you could do to convince the group to pick this chapter?
-
----
-
-**Chapter ???**
-
-Proposed by: ???
+Proposed by: Paul
 
 - Why do you want the club to read this chapter?
+
+I read about Gödel's incompleteness theorem (and its catastrophic effect on [Hilbert's Program](https://en.wikipedia.org/wiki/Hilbert%27s_program)) in Simon Singh's "Fermat's Last Theorem" and would like to work through it in more detail.
+
 - Are there any prerequisites to be aware of?
+
+The chapter looks predictably heavy on algebra and looks to assume some familiarity with proofs.
+
 - Is there anything you could do to convince the group to pick this chapter?
 
----
-
-**Chapter ???**
-
-Proposed by: ???
-
-- Why do you want the club to read this chapter?
-- Are there any prerequisites to be aware of?
-- Is there anything you could do to convince the group to pick this chapter?
+I'm hoping my fellow attendees (particularly those of a more mathematical slant) might want to chip in here...
 
 ---
