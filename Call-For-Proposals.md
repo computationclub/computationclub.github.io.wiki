@@ -4,7 +4,7 @@ We're currently reading the [New Turing Omnibus](http://www.amazon.co.uk/gp/prod
 
 **Changes**
 
-From now on, please use this page to propose a chapter to read next. We will then link to this page when voting opens. This means that if you want to propose a chapter you need to so that prior to the vote which normally happens two or three days after a meeting.
+From now on, please use this page to propose a chapter to read next. We will then link to this page when voting opens. This means that if you want to propose a chapter you need to do that prior to the vote which normally happens two or three days after a meeting.
 
 **Proposals**
 
