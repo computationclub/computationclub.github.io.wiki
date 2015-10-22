@@ -12,7 +12,7 @@ If you have a proposal for a chapter, please add it below. If your chapter isn't
 
 **Comments**
 
-If you have questions or comments about this process or any of the proposals, please speak to the relevant person on Slack. If this clarifies a proposal or changes it, please update this page.
+If you have questions or comments about this process or any of the proposals, please speak to the relevant person on [Slack](http://computationclub-slack.herokuapp.com/). If this clarifies a proposal or changes it, please update this page.
 
 ---
 
