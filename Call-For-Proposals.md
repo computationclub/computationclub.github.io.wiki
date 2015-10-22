@@ -13,6 +13,7 @@ If you have a proposal for the chapter, please add it below. If your chapter isn
 **Questions / Comments**
 
 If you have questions or comments about this process or any of the proposals, please speak to the relevant person on Slack. If this clarifies a proposal or changes it, please make updates accordingly.
+
 ---
 
 **Chapter 8: Random Numbers (EXAMPLE PROPOSAL)**
