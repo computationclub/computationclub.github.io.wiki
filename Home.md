@@ -5,7 +5,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Home]]
 * [[Call for Proposals]]
 * [[Things to read or do next]]
-* Books
+* **Books**
   * Elements of Computing Systems
     * [[Chapter 2|Elements of Computing Systems Chapter 2]]
     * [[Chapter 3|Elements of Computing Systems Chapter 3]]
