@@ -33,3 +33,33 @@ The chapter talks about Godels Incompleteness Theorem and some Complexity Theory
 I'd be willing to prepare an exercise for the group to work through and I'd try implementing a random number generator myself ahead of the meeting, for discussion.
 
 ## Proposals
+
+**Chapter ???**
+
+Proposed by: ???
+
+- Why do you want the club to read this chapter?
+- Are there any prerequisites to be aware of?
+- Is there anything you could do to convince the group to pick your chapter?
+
+---
+
+**Chapter ???**
+
+Proposed by: ???
+
+- Why do you want the club to read this chapter?
+- Are there any prerequisites to be aware of?
+- Is there anything you could do to convince the group to pick your chapter?
+
+---
+
+**Chapter ???**
+
+Proposed by: ???
+
+- Why do you want the club to read this chapter?
+- Are there any prerequisites to be aware of?
+- Is there anything you could do to convince the group to pick your chapter?
+
+---
