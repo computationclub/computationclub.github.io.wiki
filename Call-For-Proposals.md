@@ -1,6 +1,6 @@
 ## Context
 
-We're currently reading the New Turing Omnibus and have been democratically voting on which chapter to read next. Up until now, there hasn't been an outlet for members to lobby for a particular chapter and influence people's decision before they vote.
+We're currently reading the [New Turing Omnibus](http://www.amazon.co.uk/gp/product/0805071660/ref=as_li_tl?ie=UTF8&camp=1634&creative=19450&creativeASIN=0805071660&linkCode=as2&tag=computationclub-21) and have been democratically voting on which chapter to read next. Up until now, there hasn't been an outlet for members to lobby for a particular chapter and influence people's decision before they vote.
 
 **Changes**
 
