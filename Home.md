@@ -1,5 +1,7 @@
 Welcome to the [London Computation Club](http://london.computation.club) wiki!
 
+Here you can find write-ups of our past meetings and propose topics for future ones.
+
 * [[Home]]
 * [[Call for Proposals]]
 * [[Things to read or do next]]
