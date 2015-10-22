@@ -14,23 +14,21 @@ If you have a proposal for a chapter, please add it below. If your chapter isn't
 
 If you have questions or comments about this process or any of the proposals, please speak to the relevant person on [Slack](http://computationclub-slack.herokuapp.com/). If this clarifies a proposal or changes it, please update this page.
 
----
-
-**Chapter 8: Random Numbers (EXAMPLE PROPOSAL)**
-
-Proposed by: Chris Patuzzo
-
-- Why do you want the club to read this chapter?
-
-I'm really interested in this topic and it's something I've always wondered about. How can a Computer generate random numbers when they're inherently deterministic.
-
-- Are there any prerequisites to be aware of?
-
-The chapter talks about Gödels Incompleteness Theorem and some Complexity Theory. A background in those things might help. We might want to consider reading those chapters first.
-
-- Is there anything you could do to convince the group to pick this chapter?
-
-I'd be willing to prepare an exercise for the group to work through and I'd try implementing a random number generator myself ahead of the meeting, for discussion.
+> **(EXAMPLE PROPOSAL) Chapter 8: Random Numbers**
+> 
+> Proposed by: Chris Patuzzo
+> 
+> - Why do you want the club to read this chapter?
+> 
+> I'm really interested in this topic and it's something I've always wondered about. How can a Computer generate random numbers when they're inherently deterministic.
+>
+> - Are there any prerequisites to be aware of?
+>
+> The chapter talks about Gödel's Incompleteness Theorem and some Complexity Theory. A background in those things might help. We might want to consider reading those chapters first.
+>
+> - Is there anything you could do to convince the group to pick this chapter?
+>
+> I'd be willing to prepare an exercise for the group to work through and I'd try implementing a random number generator myself ahead of the meeting, for discussion.
 
 ## Proposals
 
