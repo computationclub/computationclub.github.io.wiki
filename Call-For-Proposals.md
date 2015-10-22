@@ -12,7 +12,7 @@ From now on, we will use this page as an outlet for proposing a particular chapt
 
 If you have a proposal for the chapter, please add it below. There's no need to clear the proposals between chapters and if your chapter isn't chosen this time, it may well be picked next time. When adding a proposal, it would be helpful if you could use the following format:
 
-**Chapter: Randomness (EXAMPLE PROPOSAL)**
+**Chapter 8: Random Numbers (EXAMPLE PROPOSAL)**
 - Why do you want the club to read this chapter?
 
 I'm really interested in this topic and it's something I've always wondered about. How can a Computer generate random numbers when they're inherently deterministic.
