@@ -26,7 +26,7 @@ I'm really interested in this topic and it's something I've always wondered abou
 
 - Are there any prerequisites to be aware of?
 
-The chapter talks about Godels Incompleteness Theorem and some Complexity Theory. A background in those things might help.
+The chapter talks about Gödels Incompleteness Theorem and some Complexity Theory. A background in those things might help.
 
 - Is there anything you could do to convince the group to pick your chapter?
 
