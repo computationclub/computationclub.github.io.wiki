@@ -98,4 +98,5 @@ This is quite a long (and dense) chapter but from a quick skim read it does not 
 - Is there anything you could do to convince the group to pick this chapter?
 
 We might be able to generate a pretty pattern...
+
 --
