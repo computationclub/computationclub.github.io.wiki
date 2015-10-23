@@ -66,9 +66,9 @@ In summary, Chris has been working on this problem for a long time and has succe
 
 He wrote a bespoke [Hardware Description Language](https://en.wikipedia.org/wiki/Hardware_description_language) as a stepping stone to achieve this goal. Rather than going directly to SAT, he first described the problem as a chip and used learnings from the [nand2tetris book](http://www.amazon.co.uk/gp/product/0262640686/ref=as_li_tl?ie=UTF8&camp=1634&creative=19450&creativeASIN=0262640686&linkCode=as2&tag=computationclub-21&linkId=V3AATSECLKRZXF6W) to test-drive this and ensure it captured the constraints of the problem correctly. This chip consists of lookup tables (for the english number words), adders and a mixture of other things.
 
-This chip takes a total of 312 inputs and produces a single output - whether the inputs are a true self-enumerating pangram or not. Once he'd built this chip - he then made use of something called the [Tseitin Transformation](https://en.wikipedia.org/wiki/Tseitin_transformation) to reduce the schematic for this chip into SAT.
+This chip takes a total of 312 inputs and produces a single output - whether the inputs correspond to a true self-enumerating pangram, or not. Once he'd built this chip - he then made use of something called the [Tseitin Transformation](https://en.wikipedia.org/wiki/Tseitin_transformation) to reduce the schematic for this chip into SAT.
 
-He's now moved onto an either harder problem, which as far as we know, has never been solved. It's in the form:
+He's now moved onto an even harder problem, which as far as we know, has never been solved. It's in the form:
 
 ```
 To within two decimal places, 
