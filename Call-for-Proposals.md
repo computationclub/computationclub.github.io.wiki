@@ -83,3 +83,19 @@ The chapter appears to assume a familiarity with basic propositional calculus (t
 This chapter shows us how to use mechanical processes to derive logical statements, which is something we need to understand if we want to know more about what it’s possible for formal systems (including computers) to do. There’s also some potentially-implementable stuff for anyone who wants to build a thing to aid their understanding.
 
 ---
+**Chapter 9 The Mandelbrot set**
+
+Proposed by: Matt V-H
+
+- Why do you want the club to read this chapter?
+
+I am interested in the background of fractals and complex numbers, also this chapter would provide us with the chance of implementing something visual that could be quite rewarding.
+
+- Are there any prerequisites to be aware of?
+
+This is quite a long (and dense) chapter but from a quick skim read it does not look like it cross references many alternative chapters, so I would hope that it's reasonably self contained.
+
+- Is there anything you could do to convince the group to pick this chapter?
+
+We might be able to generate a pretty pattern...
+--
