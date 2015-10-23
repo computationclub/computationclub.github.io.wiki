@@ -62,6 +62,28 @@ To end the meeting, [Chris Patuzzo](http://github.com/tuzz) demonstrated his ama
 
 ![Chris demonstrating his self-enumerating pangram solver](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-10-20/patuzzograms.jpg)
 
+In summary, Chris has been working on this problem for a long time and has succeeded in building something that can find self-enumerating pangrams in just a few minutes. His approach uses a technique called [Reduction](https://en.wikipedia.org/wiki/Reduction_(complexity)) from Computer Science to reduce the problem of finding a self-enumerating pangram into a different problem - the [Boolean Satisfiability Problem](https://en.wikipedia.org/wiki/Boolean_satisfiability_problem). He then feeds this [huge](http://fortress.patuzzo.co.uk/public/pangram.dimacs) boolean equation to a [SAT solver](http://fmv.jku.at/lingeling/) which attempts to find a solution.
+
+He wrote a bespoke [Hardware Description Language](https://en.wikipedia.org/wiki/Hardware_description_language) as a stepping stone to achieve this goal. Rather than going directly to SAT, he first described the problem as a chip and used learnings from the [nand2tetris book](http://www.amazon.co.uk/gp/product/0262640686/ref=as_li_tl?ie=UTF8&camp=1634&creative=19450&creativeASIN=0262640686&linkCode=as2&tag=computationclub-21&linkId=V3AATSECLKRZXF6W) to test-drive this and ensure it captured the constraints of the problem correctly. This chip consists of lookup tables (for the english number words), adders and a mixture of other things.
+
+This chip takes a total of 312 inputs and produces a single output - whether the inputs are a true self-enumerating pangram or not. Once he'd built this chip - he then made use of something called the [Tseitin Transformation](https://en.wikipedia.org/wiki/Tseitin_transformation) to reduce the schematic for this chip into SAT.
+
+He's now moved onto an either harder problem, which as far as we know, has never been solved. It's in the form:
+
+```
+To within two decimal places, 
+five point seven six percent of the
+letters in this sentence are a's,
+six point eight two percent are b's,
+four point three eight percent are c's,
+two point one percent are d's,
+three percent are e's,
+four point seven nine percent are f's,
+etc.
+```
+
+The percentages quoted above are made up at random with no attempt at accuracy. The implied challenge is to replace them with values that make the sentence true. For more information about this, speak to Chris - he's more than happy to tell the story. He's also thinking of writing this up and possibly producing a technical paper to explain more rigorously what he's done.
+
 # Thanks
 
 Thanks to Leo & Geckoboard for hosting, for everyone's kind snack contributions and to Chris for sharing his pangrammatical efforts.
