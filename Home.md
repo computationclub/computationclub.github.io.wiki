@@ -16,6 +16,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 
 ### Elements of Computing Systems
 
+* [Chapter 1](https://groups.google.com/forum/#!msg/london-computation-club/oiTVvGynzYs/sHX7SRVXy3IJ)
 * [[Chapter 2|Elements of Computing Systems Chapter 2]]
 * [[Chapter 3|Elements of Computing Systems Chapter 3]]
 * [[Chapter 4|Elements of Computing Systems Chapter 4]]
