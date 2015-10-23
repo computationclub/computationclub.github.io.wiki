@@ -72,17 +72,7 @@ This chip takes a total of 312 inputs and produces a single output - whether the
 
 He's now moved onto an even harder problem, which as far as we know, has never been solved. It's in the form:
 
-```
-To within two decimal places, 
-five point seven six percent of the
-letters in this sentence are a's,
-six point eight two percent are b's,
-four point three eight percent are c's,
-two point one percent are d's,
-three percent are e's,
-four point seven nine percent are f's,
-etc.
-```
+> To within two decimal places, five point seven six percent of the letters in this sentence are a's, six point eight two percent are b's, four point three eight percent are c's, two point one percent are d's, three percent are e's, four point seven nine percent are f's, ...
 
 The percentages quoted above are made up at random with no attempt at accuracy. The implied challenge is to replace them with values that make the sentence true. For more information about this, speak to Chris - he's more than happy to tell the story. He's also thinking of writing this up and possibly producing a technical paper to explain more rigorously what he's done.
 
