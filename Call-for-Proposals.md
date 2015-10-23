@@ -65,4 +65,21 @@ None that jump out, in fact that it looks like it might provide some background 
 
 Not really.
 
+--
+**Chapter 58 Predicate Calculus**
+
+Proposed by: Tom
+
+- Why do you want the club to read this chapter?
+
+It’s an interesting fundamental topic, and I think the farmer/wolf/goat/cabbage problem is a fun way to think about it.
+
+- Are there any prerequisites to be aware of?
+
+The chapter appears to assume a familiarity with basic propositional calculus (this mostly means boolean expressions) which shouldn’t be too onerous.
+
+- Is there anything you could do to convince the group to pick this chapter?
+
+This chapter shows us how to use mechanical processes to derive logical statements, which is something we need to understand if we want to know more about what it’s possible for formal systems (including computers) to do.
+
 ---
