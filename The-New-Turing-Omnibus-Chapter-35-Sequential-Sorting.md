@@ -32,7 +32,7 @@ We used the above tree to walk through sorting a three element list and briefly 
 
 ![A finished decision tree](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-10-20/decision-tree.jpg)
 
-As our decision tree had a different shape to the one given in the book, we wondered whether that was significant but as the number of nodes and terminal nodes was the shape, reasoned that this was due to our specific choice of sorting algorithm. We were satisfied that, had we made another choice, any other tree we produced would still maintain the same number of nodes.
+As our decision tree had a different shape to the one given in the book, we wondered whether that was significant but as the number of nodes and terminal nodes was the same, reasoned that this was due to our specific choice of sorting algorithm. We were satisfied that, had we made another choice, any other tree we produced would still maintain the same number of nodes.
 
 ![Counting terminal nodes](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-10-20/counting-terminal-nodes.jpg)
 
