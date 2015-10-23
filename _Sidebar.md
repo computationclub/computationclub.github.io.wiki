@@ -6,6 +6,7 @@
   * [[Chapter 8: Random Numbers|The New Turing Omnibus Chapter 8 Random Numbers]]
   * [[Chapter 35: Sequential Sorting|The New Turing Omnibus Chapter 35 Sequential Sorting]]
 * Elements of Computing Systems
+  * [Chapter 1](https://groups.google.com/forum/#!msg/london-computation-club/oiTVvGynzYs/sHX7SRVXy3IJ)
   * [[Chapter 2|Elements of Computing Systems Chapter 2]]
   * [[Chapter 3|Elements of Computing Systems Chapter 3]]
   * [[Chapter 4|Elements of Computing Systems Chapter 4]]
