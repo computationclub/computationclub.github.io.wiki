@@ -80,6 +80,6 @@ The chapter appears to assume a familiarity with basic propositional calculus (t
 
 - Is there anything you could do to convince the group to pick this chapter?
 
-This chapter shows us how to use mechanical processes to derive logical statements, which is something we need to understand if we want to know more about what it’s possible for formal systems (including computers) to do.
+This chapter shows us how to use mechanical processes to derive logical statements, which is something we need to understand if we want to know more about what it’s possible for formal systems (including computers) to do. There’s also some potentially-implementable stuff for anyone who wants to build a thing to aid their understanding.
 
 ---
