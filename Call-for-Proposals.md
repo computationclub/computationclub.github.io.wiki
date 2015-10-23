@@ -49,3 +49,20 @@ The chapter looks predictably heavy on algebra and looks to assume some familiar
 I'm hoping my fellow attendees (particularly those of a more mathematical slant) might want to chip in here...
 
 ---
+**Chapter 4 The Monte Carlo Method**
+
+Proposed by: Matt V-H
+
+- Why do you want the club to read this chapter?
+
+This chapter looks like it doesn't have many dependancies and could probably provide us with something concrete that we might be able to implement as a group
+
+- Are there any prerequisites to be aware of?
+
+None that jump out, in fact that it looks like it might provide some background to some of the exponential distributions that we have touched on when talking about complexity
+
+- Is there anything you could do to convince the group to pick this chapter?
+
+Not really.
+
+---
