@@ -1,10 +1,10 @@
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-10-20/panorama.jpg)
 
-# Preamble
+## Preamble
 
 We welcomed new members and enjoyed an unusually large glut of snacks on offer thanks to the collective generosity of attendees.
 
-# The Chapter
+## The Chapter
 
 We began the chapter by discussing our mutual confusion over the opening paragraphs' discussion of [merge sort](https://en.wikipedia.org/wiki/Merge_sort)'s computational complexity (`O(n log n)`) and the meaning of the following sentence:
 
@@ -48,7 +48,7 @@ Throughout, we were repeatedly stumped by notions of "upper bound", "lower bound
 
 There was some agreement that the chapter would have benefited from going into *more* detail as its brevity made it rather dense.
 
-# Retrospective
+## Retrospective
 
 We took some time at the end of the meeting to discuss how it had gone and what changes we might want to make in future:
 
@@ -56,7 +56,7 @@ We took some time at the end of the meeting to discuss how it had gone and what 
 
 * There had been concerns on [Slack](http://computationclub-slack.herokuapp.com/) and at [Computation Pub](http://london.computation.pub) about our method of choosing chapters to read: by voting only for sections and not specific chapters, perhaps we weren't getting the most value of this particular book (given its breadth of subject matter). We decided to ditch the section-based voting and instead invite people to pitch chapters they wish to read and then vote on those (c.f. [[Call For Proposals]]).
 
-# Show & Tell
+## Show & Tell
 
 To end the meeting, [Chris Patuzzo](http://github.com/tuzz) demonstrated his amazing progress on the [self-enumerating pangram](https://en.wikipedia.org/wiki/Pangram#Self-enumerating_pangrams) problem.
 
@@ -76,6 +76,6 @@ He's now moved onto an even harder problem, which as far as we know, has never b
 
 The percentages quoted above are made up at random with no attempt at accuracy. The implied challenge is to replace them with values that make the sentence true. For more information about this, speak to Chris - he's more than happy to tell the story. He's also thinking of writing this up and possibly producing a technical paper to explain more rigorously what he's done.
 
-# Thanks
+## Thanks
 
 Thanks to Leo & Geckoboard for hosting, for everyone's kind snack contributions and to Chris for sharing his pangrammatical efforts.
