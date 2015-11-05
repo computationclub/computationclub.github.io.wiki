@@ -20,10 +20,10 @@ The first topic to cover was predicate calculus itself (or "[first-order logic](
 
     NightTime(x) → Dark(x)
 
-* If it's night time then it *must* be dark;
-* If it's not dark then it *must not* be night time;
-* If it's not night time then we *don't know* whether it's dark;
-* If it's dark then we *don't know* whether it's night time.
+* If it's night time then it **must** be dark;
+* If it's not dark then it **must not** be night time;
+* If it's not night time then we **don't know** whether it's dark;
+* If it's dark then we **don't know** whether it's night time.
 
 We then worked through the translation of our predicate calculus into clausal form by working through the following transformations:
 
