@@ -1,8 +1,8 @@
-# Preamble
+## Preamble
 
 We welcomed new members to the group and enjoyed home-made scones thanks to Winna and macarons made from [Aquafaba](https://en.wikipedia.org/wiki/Aquafaba) thanks to Tom.
 
-# The Chapter
+## The Chapter
 
 We began by talking through the chapter, highlighting some of the potentially confusing terminology (the multiple meanings of "name") but appreciating the two different low-level implementations of search trees.
 
@@ -92,12 +92,12 @@ Paul then compared this with [his own implementation in Ruby](https://github.com
 
 Paul also discussed an [possible immutable version of a tree](https://github.com/mudge/new-turing-omnibus/blob/master/search-trees/lib/functional_tree.rb) where insertions and deletions return whole new trees rather than modifying the original. While searching, depth-first and breadth-first ordering were relatively straightforward, the challenge of efficiently returning a new tree on insertion actually requires an exploration of [persistent data structures](https://en.wikipedia.org/wiki/Persistent_data_structure) (e.g. techniques such as path copying) which we might revisit in the future.
 
-# Feedback
+## Feedback
 
 Following the [[last book's retrospective|Elements of Computing Systems Retrospective]], we made sure to discuss how the meeting had gone and whether we wanted to make any changes. Overall, the focus on understanding and tying our reading to the specific exercises was a good thing and we were right to be mindful of not overly criticising the material (unless offering a constructive alternative).
 
 As there were clearly many follow-on topics to discuss, we wondered whether to dive deeper into the subject but a good argument was made to explore more varied subjects in future meetings. After all, one of the reasons we chose this book was for its breadth of topics and we wanted to make the club easier to drop in and out of. 
 
-# Thanks
+## Thanks
 
 Thanks to Leo and Geckoboard for hosting, to Jamie for his visual implementation of search trees and to Winna and Tom for sharing their baked goods.
