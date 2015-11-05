@@ -45,7 +45,7 @@ With the Socrates example thoroughly completed, we spent the remaining time work
 
 ## Show & Tell
 
-Chris talked about his work on a [new language called "Sentient"](https://github.com/tuzz/sentient) as a means of expressing first-order logic problems at a high level of abstraction.
+Chris talked about his work on a [new language called "Sentient"](https://github.com/tuzz/sentient) as a means of expressing first-order logic problems at a high level of abstraction which could then be automatically solved by a [SAT solver](https://en.wikipedia.org/wiki/Boolean_satisfiability_problem).
 
 ## Thanks
 
