@@ -1,8 +1,8 @@
-# Preamble
+## Preamble
 
 We began this unusually well-attended meeting by welcoming new members to the group.
 
-# The Chapter
+## The Chapter
 
 We looked through Chapter 8 together, discussing each section as we came to it.
 
@@ -62,7 +62,7 @@ We tried to work through the argument one step at a time on the whiteboard, with
 
 We had to finish punctually so didn’t have time to discuss the chapter further.
 
-# Bonus material
+## Bonus material
 
 After the meeting Kevin [emailed the list](https://groups.google.com/d/msg/london-computation-club/8KFjK6kixwM/BD4VpYajCQAJ) about another [cool visualisation of pseudo-randomness](http://ryman.github.io/new-turing-omnibus/8%20-%20Random%20Numbers/random_walks.html) he had built:
 
@@ -74,6 +74,6 @@ After the meeting Kevin [emailed the list](https://groups.google.com/d/msg/londo
 
 On [Slack](http://computationclub-slack.herokuapp.com/), Matt also shared his Rust implementations of the [linear](https://github.com/eightbitraptor/computation-club/blob/master/random-numbers/src/linear_seq.rs) and [logistic](https://github.com/eightbitraptor/computation-club/blob/master/random-numbers/src/logistic_seq.rs) pseudorandom generators.
 
-# Thanks
+## Thanks
 
 Thanks to Leo and Geckoboard for hosting, and to Paul, Kevin and Tom for their visualisations.
