@@ -103,4 +103,6 @@ I don’t think so. The chapter is written in very mathematical language and not
 
 Computerised brains are cool! It would be lots of fun to build one of these and watch it recognise simple images.
 
+**Update:** Tom was kind enough to shepherd the group through the last meeting. He's keen that other people are given the opportunity to play this role if they would like to.
+
 --
