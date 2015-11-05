@@ -13,6 +13,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 11: Search Trees|The New Turing Omnibus Chapter 11 Search Trees]]
 * [[Chapter 8: Random Numbers|The New Turing Omnibus Chapter 8 Random Numbers]]
 * [[Chapter 35: Sequential Sorting|The New Turing Omnibus Chapter 35 Sequential Sorting]]
+* [[Chapter 58: Predicate Calculus|The New Turing Omnibus Chapter 58 Predicate Calculus]]
 
 ### Elements of Computing Systems
 
