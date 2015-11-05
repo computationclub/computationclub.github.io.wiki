@@ -14,9 +14,9 @@ We then jumped to Tom's example proof, working through resolution using a simple
 * Theorem:
   * Socrates is mortal.
 
-Tom led us through the expression of the problem in predicate calculus then its clausal form before showing how we could take a negation of the theorem (in this example, that *Socrates is not mortal*) and mechanically use resolution to arrive at a [proof by contradiction](https://en.wikipedia.org/wiki/Proof_by_contradiction). We initially skimmed the details to ensure we had the gist of the matter before diving into the problem in more detail.
+Tom led us through the expression of the problem in predicate calculus then its clausal form before showing how we could take a negation of the theorem (in this example, that *Socrates is not mortal*) and mechanically use resolution to arrive at a [proof by contradiction](https://en.wikipedia.org/wiki/Proof_by_contradiction). We initially skimmed the details to ensure we had the gist of the matter before diving into the problem more deeply.
 
-The first topic to cover was the basics of predicate calculus (or "[first-order logic](https://en.wikipedia.org/wiki/First-order_logic)"), covering the specific notation used in the chapter and its meaning. We spent some time explaining [implication](https://en.wikipedia.org/wiki/Material_conditional) for those unfamiliar with it with several practical examples from Tom's notes:
+The first topic to cover was predicate calculus itself (or "[first-order logic](https://en.wikipedia.org/wiki/First-order_logic)"), reviewing the specific notation used in the chapter and its meaning. We spent some time explaining [implication](https://en.wikipedia.org/wiki/Material_conditional) with several practical examples from Tom's notes:
 
     NightTime(x) -> Dark(x)
 
