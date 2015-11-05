@@ -18,7 +18,7 @@ Tom led us through the expression of the problem in predicate calculus then its 
 
 The first topic to cover was predicate calculus itself (or "[first-order logic](https://en.wikipedia.org/wiki/First-order_logic)"), reviewing the specific notation used in the chapter and its meaning. We spent some time explaining [implication](https://en.wikipedia.org/wiki/Material_conditional) with several practical examples from Tom's notes:
 
-    NightTime(x) -> Dark(x)
+    NightTime(x) → Dark(x)
 
 * If it's night time then it *must* be dark;
 * If it's not dark then it *must not* be night time;
@@ -27,7 +27,7 @@ The first topic to cover was predicate calculus itself (or "[first-order logic](
 
 We then worked through the translation of our predicate calculus into clausal form by working through the following transformations:
 
-* `X -> Y = ~(X ∧ ~Y) = ~X ∨ Y` (touching on [De Morgan's laws](https://en.wikipedia.org/wiki/De_Morgan%27s_laws))
+* `X → Y = ~(X ∧ ~Y) = ~X ∨ Y` (touching on [De Morgan's laws](https://en.wikipedia.org/wiki/De_Morgan%27s_laws))
 * `∃y(LT(x, y)) = LT(x, f(x))` ([Skolemization](https://en.wikipedia.org/wiki/Skolem_normal_form))
 * Moving `∀` to the left (renaming variables as needed) and then removing it as it is implied
 
