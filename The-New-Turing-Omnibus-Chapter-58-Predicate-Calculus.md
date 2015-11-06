@@ -2,7 +2,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-11-03/crossy-road.jpg)
 
-As Tom kindly volunteered to shepherd the group this meeting, we first circulated [his notes](https://slack-files.com/T099DULQN-F0DPBQL3Y-e81034d7cc) and some copies of the chapter.
+As Tom kindly volunteered to shepherd the group this meeting, we first circulated [his notes](https://slack-files.com/T099DULQN-F0DPBQL3Y-e81034d7cc) and some copies of the chapter (after a few rounds of [Crossy Road](http://www.crossyroad.com/) on Geckoboard's new Apple TV).
 
 ## The Chapter
 
