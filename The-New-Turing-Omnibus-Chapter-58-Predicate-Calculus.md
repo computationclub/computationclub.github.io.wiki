@@ -1,5 +1,7 @@
 ## Preamble
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-11-03/crossy-road.jpg)
+
 As Tom kindly volunteered to shepherd the group this meeting, we first circulated [his notes](https://slack-files.com/T099DULQN-F0DPBQL3Y-e81034d7cc) and some copies of the chapter.
 
 ## The Chapter
@@ -13,6 +15,8 @@ We then jumped to Tom's example proof, working through resolution using a simple
   * Socrates is human.
 * Theorem:
   * Socrates is mortal.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-11-03/socrates-is-mortal.jpg)
 
 Tom led us through the expression of the problem in predicate calculus then its clausal form before showing how we could take a negation of the theorem (in this example, that *Socrates is not mortal*) and mechanically use resolution to arrive at a [proof by contradiction](https://en.wikipedia.org/wiki/Proof_by_contradiction). We initially skimmed the details to ensure we had the gist of the matter before diving into the problem more deeply.
 
@@ -35,7 +39,11 @@ This lead us to convert our problem into [conjunctive normal form](https://en.wi
 
 We then stepped through the resolution of our problem by trying to produce clauses that shared the same predicate (using unification where necessary), e.g. `~X` and `X`, so that we could combine them (and hopefully arrive at a contradiction).
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-11-03/river-puzzle-interpretation.jpg)
+
 With the Socrates example thoroughly completed, we spent the remaining time working through the much more complicated example of [the man, the wolf, the goat and the cabbage](http://britton.disted.camosun.bc.ca/jbwolfgoat.htm).
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-11-03/river-puzzle-proof.jpg)
 
 ## Retrospective
 
@@ -44,6 +52,8 @@ With the Socrates example thoroughly completed, we spent the remaining time work
 * Tom noted that it took a lot of his time to prepare for the meeting and this might make the act of shepherding off-putting for others.
 
 ## Show & Tell
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-11-03/sentient.jpg)
 
 Chris talked about his work on a [new language called "Sentient"](https://github.com/tuzz/sentient) as a means of expressing first-order logic problems at a high level of abstraction which could then be automatically solved by a [SAT solver](https://en.wikipedia.org/wiki/Boolean_satisfiability_problem).
 
