@@ -4,7 +4,7 @@ We began by welcoming some visiting members of the [Cambridge Programmers' Study
 
 ## The Chapter
 
-We began with Chris giving us an overview of the chapter (the "Big Picture" as we've taken to calling it), walking through the description of the human brain's neurons, axons and synapses and how propositional logic can be expressed in terms of neurons. Using this model, we can build special neural networks known as Perceptrons to classify images. This lead to a tantalising time—dubbed the "cybernetic age"—when artificial brains seemed within grasp. Sadly, the chapter shows there are classes of problems which cannot be solved using Perceptrons and—in our favourite quote from the book so far—the cybernetic age is described as:
+We began with Chris giving us an overview of the chapter (the "Big Picture" as we've taken to calling it), walking through the description of the human brain's [neurons](https://en.wikipedia.org/wiki/Neuron), [axons](https://en.wikipedia.org/wiki/Axon) and [synapses](https://en.wikipedia.org/wiki/Synapse) and [how propositional logic can be expressed in terms of neurons](https://en.wikipedia.org/wiki/Artificial_neuron). Using this model, we can build special [neural networks](https://en.wikipedia.org/wiki/Artificial_neural_network) known as [Perceptrons](https://en.wikipedia.org/wiki/Perceptron) to classify images. This lead to a tantalising time—dubbed the "cybernetic age"—when artificial brains seemed within grasp. Sadly, the chapter shows there are classes of problems which cannot be solved using Perceptrons and—in our favourite quote from the book so far—the cybernetic age is described as:
 
 > A time in which vain imaginings far outstripped actual results.
 
@@ -32,7 +32,7 @@ Happy that our Perceptron worked (and having walked through a few examples on th
 
 Before diving into the formal proof, we discussed our intuition about the problem: specifically that such a Perceptron would only be able to make the distinction if it considered all pixels in the image. The bizarre analogy that we took to using was that of looking through a toilet roll tube at an image: we could solve the disjoint rectangle problem by looking only for one of a few blacklisted patterns in small parts of the image but the connectedness problem would require us to see the whole image at all times.
 
-If we could see the entire image in our predicates then we could just store every permutation of pixels that fits a given classification. This solution is discussed in the chapter but dismissed as being against the "spirit" of Perceptrons and, more damningly, as requiring super-exponential space. For example, for a `3 x 3` grid of monochrome pixels, there are `2^3^3` possible images. The book also asks us to consider an *infinite* retina which surely puts paid to this approach.
+If we could see the entire image in our predicates then we could just store every permutation of pixels that fits a given classification. This solution is discussed in the chapter but dismissed as being against the "spirit" of Perceptrons and, more damningly, as requiring [super exponential](https://en.wikipedia.org/wiki/Tetration) space. For example, for a `3 x 3` grid of monochrome pixels, there are `2^3^3` possible images. The book also asks us to consider an *infinite* retina which surely puts paid to this approach.
 
 We then discussed the two ways of limiting Perceptrons:
 
