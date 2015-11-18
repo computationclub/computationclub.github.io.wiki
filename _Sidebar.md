@@ -6,6 +6,7 @@
   * [[Chapter 8: Random Numbers|The New Turing Omnibus Chapter 8 Random Numbers]]
   * [[Chapter 35: Sequential Sorting|The New Turing Omnibus Chapter 35 Sequential Sorting]]
   * [[Chapter 58: Predicate Calculus|The New Turing Omnibus Chapter 58 Predicate Calculus]]
+  * [[Chapter 27: Perceptrons|The New Turing Omnibus Chapter 27 Perceptrons]]
 * Elements of Computing Systems
   * [Chapter 1](https://groups.google.com/forum/#!msg/london-computation-club/oiTVvGynzYs/sHX7SRVXy3IJ)
   * [[Chapter 2|Elements of Computing Systems Chapter 2]]
