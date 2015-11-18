@@ -14,15 +14,15 @@ With everyone agreed on the overall message, we then stepped through the chapter
 
 We established that a Perceptron ultimately classifies images on a retina: returning a boolean that determines whether a given image is within a certain classification or not.
 
-It consists of a single evidence weighing unit and many predicates. The predicates each gather evidence about a portion of the image (using any function of the pixels of the image) and return a numeric value for us in the evidence weighing unit. This evidence weighing unit then combines all the predicates' results and determines whether it falls below a given threshold or not thereby classifying the image.
+It consists of a single evidence weighing unit and many predicates. The predicates each gather evidence about a portion of the image (using any function of the pixels of the image) and return a numeric value for use in the evidence weighing unit. This evidence weighing unit then combines all the predicates' results and determines whether it falls below a given threshold or not thereby classifying the image.
 
 ### Disjoint rectangles
 
 We began by looking at the disjoint rectangles problem which develops a Perceptron to detect whether images consist entirely of disjoint rectangles or not.
 
-We took particular care to explode the mathematical notation used in the book with Chris Lowis taking to the whiteboard to visualise the formulae.
+We took particular care to break down the mathematical notation used in the book with Chris Lowis taking to the whiteboard to visualise the formulae.
 
-We saw how the predicates in this particular Perceptron each compared different, overlapping 2 x 2 pixel squares in the image to a given blacklist of patterns. If such a blacklisted pattern of pixels was found, the predicate would return `1`.
+We saw how the predicates in this particular Perceptron each compared different, overlapping `2 x 2` pixel squares in the image to a given blacklist of patterns. If such a blacklisted pattern of pixels was found, the predicate would return `1`.
 
 The results of these predicates (either `0` or `1`) were then all multiplied by `-1` and summed in the evidence weighing unit. This means that the presence of *any* of the blacklisted patterns would result in a negative output from the evidence weighing unit. As the threshold of this Perceptron is set to `0`, it would result in a negative number thereby successfully distinguishing images with disjoint rectangles from those without.
 
@@ -32,14 +32,14 @@ Happy that our Perceptron worked (and having walked through a few examples on th
 
 Before diving into the formal proof, we discussed our intuition about the problem: specifically that such a Perceptron would only be able to make the distinction if it considered all pixels in the image. The bizarre analogy that we took to using was that of looking through a toilet roll tube at an image: we could solve the disjoint rectangle problem by looking only for one of a few blacklisted patterns in small parts of the image but the connectedness problem would require us to see the whole image at all times.
 
-If we could see the entire image in our predicates then we could just store every permutation of pixels that fits a given classification. This solution is discussed in the chapter but dismissed as being against the "spirit" of Perceptrons and, more damningly, as requiring [super exponential](https://en.wikipedia.org/wiki/Tetration) space. For example, for a `3 x 3` grid of monochrome pixels, there are `2^3^3` possible images. The book also asks us to consider an *infinite* retina which surely puts paid to this approach.
+If we could see the entire image in our predicates then we could just store every permutation of pixels that fits a given classification. This solution is discussed in the chapter but dismissed as being against the "spirit" of Perceptrons and, more damningly, as requiring [super exponential](https://en.wikipedia.org/wiki/Tetration) space. For example, for a `3 x 3` grid of monochrome pixels, there are `2^3^3` possible images. The book also asks us to consider an *infinite* retina which leads us to abandon this approach.
 
 We then discussed the two ways of limiting Perceptrons:
 
 1. Diameter-limited: as we used in the disjoint rectangles problem, looking at a particular portion of the image `k x k` in size;
 2. Order-limited: looking at a particular `k` pixels in the image.
 
-With these two limitation, we then stepped through the proof by contradiction that showed it is impossible for a Perceptron to solve the connectedness problem.
+With these two limitations, we then stepped through the proof by contradiction that showed it is impossible for a Perceptron to solve the connectedness problem.
 
 ### Vertical stripes
 
