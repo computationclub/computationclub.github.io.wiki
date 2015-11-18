@@ -1,6 +1,6 @@
 ## Preamble
 
-We began by welcoming some visiting members of the [Cambridge Programmer's Study Group](http://www.meetup.com/Cambridge-Programmers-Study-Group/) and circulating copies of the chapter and [Chris' notes](https://docs.google.com/document/d/1OXjPac6svPKT4y3YNayYN42HtTo6wAc1ifGfhxtLywg/edit?usp=sharing).
+We began by welcoming some visiting members of the [Cambridge Programmers' Study Group](http://www.meetup.com/Cambridge-Programmers-Study-Group/) and circulating copies of the chapter and [Chris' notes](https://docs.google.com/document/d/1OXjPac6svPKT4y3YNayYN42HtTo6wAc1ifGfhxtLywg/edit?usp=sharing).
 
 ## The Chapter
 
@@ -54,7 +54,9 @@ As we finished with time to spare, Chris demonstrated his [JavaScript implementa
 ## Retrospective
 
 * We agreed that we had all benefited hugely from Chris' preparation and shepherding from the meeting;
-* Like Tom previously, Chris did flag that the meeting preparation did require a large time commitment from him and we discussed the perils of this for future meetings.
+* Like Tom previously, Chris did flag that the meeting preparation required a large time commitment from him and we discussed the perils of this for future meetings. We agreed that such large amounts of preparation—though obviously appreciated—should not be required for every meeting and, in the worst case, we could always go back to working through chapters without preparation if people did not want to volunteer;
+* Attendees from the Cambridge Programmers' Study Group contrasted their experiences discussing Perceptrons which revolved around pair-programming to work through a simpler example prepared beforehand;
+* We did mourn the lack of programming of late and debated whether we should try to restore the mob programming aspect of the club (mindful of the issues we had with our approach to the previous book).
 
 ## Thanks
 
