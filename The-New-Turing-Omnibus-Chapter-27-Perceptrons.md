@@ -12,7 +12,7 @@ With everyone agreed on the overall message, we then stepped through the chapter
 
 ### Perceptrons
 
-We established that a Perceptron ultimately classifies images on a retina: returning a boolean that determines whether a given image is within a certain set or not.
+We established that a Perceptron ultimately classifies images on a retina: returning a boolean that determines whether a given image is within a certain classification or not.
 
 It consists of a single evidence weighing unit and many predicates. The predicates each gather evidence about a portion of the image (using any function of the pixels of the image) and return a numeric value for us in the evidence weighing unit. This evidence weighing unit then combines all the predicates' results and determines whether it falls below a given threshold or not thereby classifying the image.
 
