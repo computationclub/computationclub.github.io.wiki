@@ -32,7 +32,7 @@ Happy that our Perceptron worked (and having walked through a few examples on th
 
 Before diving into the formal proof, we discussed our intuition about the problem: specifically that such a Perceptron would only be able to make the distinction if it considered all pixels in the image. The bizarre analogy that we took to using was that of looking through a toilet roll tube at an image: we could solve the disjoint rectangle problem by looking only for one of a few blacklisted patterns in small parts of the image but the connectedness problem would require us to see the whole image at all times.
 
-If we could see the entire image in our predicates then we could just store every permutation of pixels that fits a given classification. This solution is discussed in the chapter but dismissed as being against the "spirit" of Perceptrons and, more damningly, as requiring [super exponential](https://en.wikipedia.org/wiki/Tetration) space. For example, for a `3 x 3` grid of monochrome pixels, there are `2^3^3` possible images. The book also asks us to consider an *infinite* retina which leads us to abandon this approach.
+If we could see the entire image in our predicates then we could just store every permutation of pixels that fits a given classification. This solution is discussed in the chapter but dismissed as being against the "spirit" of Perceptrons and, more damningly, as requiring [super exponential](https://en.wikipedia.org/wiki/Tetration) space. For example, for a `3 x 3` grid of monochrome pixels, there are `2^(3*3)` possible images. The book also asks us to consider an *infinite* retina which leads us to abandon this approach.
 
 We then discussed the two ways of limiting Perceptrons:
 
