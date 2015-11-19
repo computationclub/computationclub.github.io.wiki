@@ -20,9 +20,16 @@ It consists of a single evidence weighing unit and many predicates. The predicat
 
 We began by looking at the disjoint rectangles problem which develops a Perceptron to detect whether images consist entirely of disjoint rectangles or not.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-11-17/disjoint.jpg)
+
 We took particular care to break down the mathematical notation used in the book with Chris Lowis taking to the whiteboard to visualise the formulae.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-11-17/maths.jpg)
+
 We saw how the predicates in this particular Perceptron each compared different, overlapping `2 x 2` pixel squares in the image to a given blacklist of patterns. If such a blacklisted pattern of pixels was found, the predicate would return `1`.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-11-17/rectangles.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-11-17/not-rectangles.jpg)
 
 The results of these predicates (either `0` or `1`) were then all multiplied by `-1` and summed in the evidence weighing unit. This means that the presence of *any* of the blacklisted patterns would result in a negative output from the evidence weighing unit. As the threshold of this Perceptron is set to `0`, it would result in a negative number thereby successfully distinguishing images with disjoint rectangles from those without.
 
@@ -43,6 +50,8 @@ With these two limitations, we then stepped through the proof by contradiction t
 
 ### Vertical stripes
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-11-17/stripes.jpg)
+
 As we finished the chapter with time to spare, we decided to tackle the first problem: design a Perceptron to detect images consisting only of vertical stripes.
 
 After some debate about what constituted vertical stripes, we agreed that—not dissimilar to the disjoint rectangles problem—we could use a set of `2 x 2` pixel patterns in the predicates. Unlike disjoint rectangles, this set would be *white*list of patterns meaning that we would have to adjust our weight and threshold accordingly.
@@ -51,12 +60,18 @@ After some debate about what constituted vertical stripes, we agreed that—not 
 
 As we finished with time to spare, Chris demonstrated his [JavaScript implementation of Perceptrons](http://tuzz.github.io/new-turing-omnibus/27-perceptrons/) and updated it live as we attempted to create a Perceptron that detected vertical stripes.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-11-17/random.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-11-17/code.jpg)
+
 ## Retrospective
 
 * We agreed that we had all benefited hugely from Chris' preparation and shepherding from the meeting;
 * Like Tom previously, Chris did flag that the meeting preparation required a large time commitment from him and we discussed the perils of this for future meetings. We agreed that such large amounts of preparation—though obviously appreciated—should not be required for every meeting and, in the worst case, we could always go back to working through chapters without preparation if people did not want to volunteer;
 * Attendees from the Cambridge Programmers' Study Group contrasted their experiences discussing Perceptrons which revolved around pair-programming to work through a simpler example prepared beforehand;
 * We did mourn the lack of programming of late and debated whether we should try to restore the mob programming aspect of the club (mindful of the issues we had with our approach to the previous book).
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-11-17/pub.jpg)
 
 ## Thanks
 
