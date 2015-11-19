@@ -87,22 +87,3 @@ This is quite a long (and dense) chapter but from a quick skim read it does not 
 We might be able to generate a pretty pattern...
 
 ---
-**Chapter 27 Perceptrons**
-
-Proposed by: Tom
-
-- Why do you want the club to read this chapter?
-
-It’s an interesting practical application of computer science. It involves lightweight “artificial intelligence”. It’s got stuff about neurons in it.
-
-- Are there any prerequisites to be aware of?
-
-I don’t think so. The chapter is written in very mathematical language and notation, but I think part of the fun would be picking this apart until we understand it, perhaps by translating it into “programmer speak”.
-
-- Is there anything you could do to convince the group to pick this chapter?
-
-Computerised brains are cool! It would be lots of fun to build one of these and watch it recognise simple images.
-
-**Update:** Tom was kind enough to shepherd the group through the last meeting. He's keen that other people are given the opportunity to play this role if they would like to.
-
---
