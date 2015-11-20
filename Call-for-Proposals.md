@@ -12,7 +12,7 @@ If you have a proposal for a chapter, please add it below. If your chapter isn't
 
 **Voting**
 
-To cast your vote, please join our [Slack team](http://computationclub-slack.herokuapp.com/) and use emoji reactions to vote in the `#votes` channel.
+To cast your vote, please join our [Slack channel](http://computationclub-slack.herokuapp.com/) and use emoji reactions to vote in the `#votes` channel. Alternatively you can vote by sending an email to [our mailing list](https://groups.google.com/forum/#!forum/london-computation-club).
 
 **Comments**
 
