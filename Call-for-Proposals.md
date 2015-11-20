@@ -87,3 +87,20 @@ This is quite a long (and dense) chapter but from a quick skim read it does not 
 We might be able to generate a pretty pattern...
 
 ---
+**Chapter 32 The Fast Fourier Transform**
+
+Proposed by: Chris P
+
+- Why do you want the club to read this chapter?
+
+I've tried to study this on a few occasions and I've struggled every time. I'm hoping that collectively we can make sense of this topic. I remember it being central to computer vision and audio processing and I'm keen to understand how and why. This could be genuinely useful for lots of different applications.
+
+- Are there any prerequisites to be aware of?
+
+It looks like there's a lot of maths in this chapter. So far, we've done quite well deciphering all of those funny symbols. Hopefully we can do the same for this chapter.
+
+- Is there anything you could do to convince the group to pick this chapter?
+
+I'd read the chapter and take some notes, but this isn't something I know much about. Perhaps this might be one someone else would like to take on?
+
+---
