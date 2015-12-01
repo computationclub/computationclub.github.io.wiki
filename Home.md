@@ -15,6 +15,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 35: Sequential Sorting|The New Turing Omnibus Chapter 35 Sequential Sorting]]
 * [[Chapter 58: Predicate Calculus|The New Turing Omnibus Chapter 58 Predicate Calculus]]
 * [[Chapter 27: Perceptrons|The New Turing Omnibus Chapter 27 Perceptrons]]
+* [[Chapter 9: Mathematical Research|The New Turing Omnibus Chapter 9 Mathematical Research]]
 
 ### Elements of Computing Systems
 
