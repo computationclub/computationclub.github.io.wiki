@@ -80,7 +80,7 @@ There was some [exciting work](http://www.nature.com/news/paradox-at-the-heart-o
 
 - Are there any prerequisities to be aware of?
 
-I haven't read the chapter as I don't have the book yet. Although the maths required to make the theorem's rigorous is very technical, the ideas behind them can be expressed informally in a way that is accessible to everyone.
+I haven't read the chapter as I don't have the book yet. Although the maths required to formally state the theorems is very technical, the ideas behind them can be expressed informally in a way that is accessible to everyone.
 
 - Is there anything you could do to convince the group to pick this chapter?
 
