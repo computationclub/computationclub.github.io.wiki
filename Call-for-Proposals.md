@@ -69,3 +69,21 @@ Some of the terminology should be clarified in a handout, I don't think there is
 I'm hoping the chapter sells itself, I can prepare some information to handout for this topic and will have a go at writing a genetic algorithm to show at the end of the meeting.
 
 ---
+
+**Chapter ? Godel's Incompleteness Theorem**
+
+Proposed by: Tom Close
+
+- Why do you want the club to read this chapter?
+
+There was some [exciting work](http://www.nature.com/news/paradox-at-the-heart-of-mathematics-makes-physics-problem-unanswerable-1.18983?WT.mc_id=FBK_NatureNews) that was published the other week that applied similar ideas to demonstrate that a physical property was unknowable. The idea that something can be shown to be unknowable seems pretty counter-intuitive, so it would be interesting to get some understanding of what's going on.
+
+- Are there any prerequisities to be aware of?
+
+I haven't read the chapter as I don't have the book yet. Although the maths required to make the theorem's rigorous is very technical, the ideas behind them can be expressed informally in a way that is accessible to everyone.
+
+- Is there anything you could do to convince the group to pick this chapter?
+
+I'd be happy to put some notes together on this and lead the session. It should be both interesting and topical!
+
+---
