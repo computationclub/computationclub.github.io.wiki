@@ -68,6 +68,12 @@ Matthew wrapped up the Show & Tell by demonstrating his Ruby implementation that
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-12-01/mattobrot.jpg)
 
+## Retrospective
+
+* The opportunity for practical exploration in this chapter was generally lauded (particularly after so many theory-heavy topics);
+* We discussed whether we intend to read every chapter of the book and, if we do not, how we might bring it to an end;
+* We decided to clear out the [[Call for Proposals]] after the meeting to restore a blank slate and free us of a backlog of topics (that might be holding us back).
+
 ## Thanks
 
 Thanks to Leo and Geckoboard for hosting the meeting, to Matthew Valentine-House for shepherding the meeting and to Murray, Chris, Tom and Matthew for demonstrating their various implementations.
