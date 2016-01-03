@@ -12,9 +12,9 @@ We began by taking the central algorithm given in the chapter, `z_n+1 = z_n^2 + 
  
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-12-01/real-numbers.jpg)
 
-**Matt working through the formula `z_n+1 = z_n^2 + c` using real numbers.**
+*Matt working through the formula `z_n+1 = z_n^2 + c` using real numbers.*
 
-We then introduced the concept of [complex numbers](https://en.wikipedia.org/wiki/Complex_number) and the [imaginary number](https://en.wikipedia.org/wiki/Imaginary_unit) **i**, touching on its [history](https://en.wikipedia.org/wiki/Complex_number#History).
+We then introduced the concept of [complex numbers](https://en.wikipedia.org/wiki/Complex_number) and the [imaginary number](https://en.wikipedia.org/wiki/Imaginary_unit) *i*, touching on its [history](https://en.wikipedia.org/wiki/Complex_number#History).
 
 In order to understand the algorithm, we discussed arithmetic with complex numbers, including an example of multiplication:
  
@@ -28,7 +28,7 @@ Tom then showed how addition and multiplication can be modelled using a [number 
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-12-01/number-line.jpg)
 
-**Tom explaining addition and multiplication in terms of a number line.**
+*Tom explaining addition and multiplication in terms of a number line.*
 
 Then showed how this would work with complex numbers.
 
@@ -54,7 +54,7 @@ As well as this, Tom had implemented a more traditional visualisation of the Man
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2015-12-01/mandeltom.jpg)
 
-**Tom demonstrating [his visualisation of the Mandelbrot set](http://tomstuart.github.io/mandelbrot/mandelbrot.html).**
+*Tom demonstrating [his visualisation of the Mandelbrot set](http://tomstuart.github.io/mandelbrot/mandelbrot.html).*
 
 Finally, Tom demonstrated [his visualisation of Julia sets](http://tomstuart.github.io/mandelbrot/julia.html) (mouse over for different sets):
 
