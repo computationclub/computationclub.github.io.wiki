@@ -54,7 +54,7 @@ I'm hoping the chapter sells itself, I can prepare some information to handout f
 
 ---
 
-**Chapter ? Godel's Incompleteness Theorem**
+**Chapter 5: Godel's Incompleteness Theorem**
 
 Proposed by: Tom Close
 
