@@ -1,11 +1,21 @@
 ## The Chapter
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-01-19/travelling-salesman.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-01-19/group-one.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-01-19/chris-whiteboarding.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-01-19/whiteboard.jpg)
+
 * [Simulated annealing](https://en.wikipedia.org/wiki/Simulated_annealing);
 * Problems with local maxima and never reaching a solution;
 * Applications of genetic algorithms (SIGGRAPH video about [walking](https://vimeo.com/79098420), Karl Sims work on [evolving virtual creatures](http://www.karlsims.com/evolved-virtual-creatures.html), metal design, genetic clock);
 * Differences between real genetics (e.g. the different chances of mutation and validation in DNA).
 
 ## Show & Tell
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-01-19/hill-climbing.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-01-19/james-laptop.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-01-19/group-two.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-01-19/junk-dna.jpg)
 
 * [Tom's interactive plot of a genetic algorithm](http://tomstuart.github.io/genetic-algorithms/);
 * Adapting Tom's work for problem 2 in the chapter (associated JavaScript woes) and the "theory of genetic algorithms";
