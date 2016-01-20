@@ -7,15 +7,15 @@ Here is a list of chapters in the New Turing Omnibus:
 - 5: Godel's Theorem
 - 6: Game Trees
 - 7: The Chomsky Hierarchy
-- 8: Random Numbers
-- 9: Mathematical Research
+- 8: Random Numbers ([[write up|The-New-Turing-Omnibus-Chapter-8-Random-Numbers]])
+- 9: Mathematical Research ([[write up|The-New-Turing-Omnibus-Chapter-9-Mathematical-Research]])
 - 10: Program Correctness
-- 11: Search Trees
+- 11: Search Trees ([[write up|The-New-Turing-Omnibus-Chapter-11-Search-Trees]])
 - 12: Error-Corecting Codes
 - 13: Boolean Logic
 - 14: Regular Languages
 - 15: Time and Space Complexity
-- 16: Genetic Algorithms
+- 16: Genetic Algorithms ([[write up|The-New-Turing-Omnibus-Chapter-16-Genetic-Algorithms]])
 - 17: The Random Access Machine
 - 18: Spline Curves
 - 19: Computer Vision
@@ -26,7 +26,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - 24: Recursion
 - 25: Fast Multiplication
 - 26: Nondeterminism
-- 27: Perceptrons
+- 27: Perceptrons ([[write up|The-New-Turing-Omnibus-Chapter-27-Perceptrons]])
 - 28: Encoders and Multiplexers
 - 29: CAT Scanning
 - 30: The Partition Problem
@@ -34,7 +34,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - 32: The Fast Fourier Transform
 - 33: Analog Computing
 - 34: Satisfiability
-- 35: Sequential Sorting
+- 35: Sequential Sorting ([[write up|The-New-Turing-Omnibus-Chapter-35-Sequential-Sorting]])
 - 36: Neural Networks That Learn
 - 37: Public Key Cryptography
 - 38: Sequential Cirucits
@@ -57,7 +57,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - 55: Iteration and Recursion
 - 56: VLSI Computers
 - 57: Linear Programming
-- 58: Predicate Calculus
+- 58: Predicate Calculus ([[write up|The-New-Turing-Omnibus-Chapter-58-Predicate-Calculus]])
 - 59: The Halting Problem
 - 60: Computer Viruses
 - 61: Searching Strings
