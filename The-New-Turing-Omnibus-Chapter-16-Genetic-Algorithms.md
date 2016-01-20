@@ -1,0 +1,25 @@
+## The Chapter
+
+* [Simulated annealing](https://en.wikipedia.org/wiki/Simulated_annealing);
+* Problems with local maxima and never reaching a solution;
+* Applications of genetic algorithms (SIGGRAPH video, metal design, genetic clock);
+* Differences between real genetics (e.g. the different chances of mutation and validation in DNA).
+
+## Show & Tell
+
+* [Tom's interactive plot of a genetic algorithm](http://tomstuart.github.io/genetic-algorithms/);
+* Adapting Tom's work for problem 2 in the chapter (associated JavaScript woes) and the "theory of genetic algorithms";
+* [Chris' visualisation of a genetic algorithm solving the Travelling Salesman Problem](http://tuzz.github.io/new-turing-omnibus/16-genetic-algorithms/).
+
+## Retrospective
+
+* Chapter being light;
+* No shepherd;
+* A more practical approach?
+* The value of theory-heavy chapters too;
+* Quiet period over Christmas;
+* No changes yet.
+
+## Thanks
+
+Thanks to Leo and Geckoboard for hosting and to Tom and Chris for their visualisation work.
