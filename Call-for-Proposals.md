@@ -36,24 +36,6 @@ If you have questions or comments about this process or any of the proposals, pl
 
 ## Proposals
 
-**Chapter 16 Genetic Algorithms**
-
-Proposed by: Michael Bruce
-
-- Why do you want the club to read this chapter?
-
-It's something that I think everyone should at least be vaguely familiar with and have an interest in. It would be good to take another subject that we can share implementations on like mandelbrot.
-
-- Are there any prerequisities to be aware of?
-
-Some of the terminology should be clarified in a handout, I don't think there is a lot of background reading needed for this chapter.
-
-- Is there anything you could do to convince the group to pick this chapter?
-
-I'm hoping the chapter sells itself, I can prepare some information to handout for this topic and will have a go at writing a genetic algorithm to show at the end of the meeting.
-
----
-
 **Chapter 5: Godel's Incompleteness Theorem**
 
 Proposed by: Tom Close
