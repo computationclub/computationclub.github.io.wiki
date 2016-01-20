@@ -67,4 +67,5 @@ I haven't read it yet, but I imagine some knowledge of maths.  Particularly prim
 - Is there anything you could do to convince the group to pick this chapter?
 
 Umm.  It'll be great.  Vote crypto.  Woo!
+
 ---
