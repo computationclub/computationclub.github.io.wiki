@@ -36,6 +36,10 @@ If you have questions or comments about this process or any of the proposals, pl
 
 ## Proposals
 
+You can view the list of chapters [[here|New-Turing-Omnibus-Chapters]].
+
+---
+
 **Chapter 5: Godel's Incompleteness Theorem**
 
 Proposed by: Tom Close
