@@ -36,7 +36,7 @@ If you have questions or comments about this process or any of the proposals, pl
 
 ## Proposals
 
-You can view the list of chapters [[here|New-Turing-Omnibus-Chapters]].
+**Note:** You can view the list of chapters [[here|New-Turing-Omnibus-Chapters]].
 
 ---
 
