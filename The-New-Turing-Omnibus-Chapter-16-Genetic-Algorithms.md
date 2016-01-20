@@ -7,7 +7,7 @@
 
 * [Simulated annealing](https://en.wikipedia.org/wiki/Simulated_annealing);
 * Problems with local maxima and never reaching a solution;
-* Applications of genetic algorithms (SIGGRAPH video about [walking](https://vimeo.com/79098420), Karl Sims work on [evolving virtual creatures](http://www.karlsims.com/evolved-virtual-creatures.html), metal design, genetic clock);
+* Applications of genetic algorithms (SIGGRAPH video about [walking](https://vimeo.com/79098420), Karl Sims work on [evolving virtual creatures](http://www.karlsims.com/evolved-virtual-creatures.html), metal design, <a href="https://www.newscientist.com/article/dn2732-radio-emerges-from-the-electronic-soup/">genetic clock</a>);
 * Differences between real genetics (e.g. the different chances of mutation and validation in DNA).
 
 ## Show & Tell
