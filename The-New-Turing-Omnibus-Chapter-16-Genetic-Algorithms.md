@@ -1,6 +1,5 @@
 ## The Chapter
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-01-19/travelling-salesman.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-01-19/group-one.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-01-19/chris-whiteboarding.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-01-19/whiteboard.jpg)
@@ -19,6 +18,9 @@
 
 * [Tom's interactive plot of a genetic algorithm](http://tomstuart.github.io/genetic-algorithms/);
 * Adapting Tom's work for problem 2 in the chapter (associated JavaScript woes) and the "theory of genetic algorithms";
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-01-19/travelling-salesman.jpg)
+
 * [Chris' visualisation of a genetic algorithm solving the Travelling Salesman Problem](http://tuzz.github.io/new-turing-omnibus/16-genetic-algorithms/).
 
 ## Retrospective
