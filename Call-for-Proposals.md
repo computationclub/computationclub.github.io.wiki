@@ -93,3 +93,39 @@ Not that I can see from skimming though there is a risk that--like other chapter
 This might make for a fun, purely practical group exercise.
 
 ---
+
+**Chapter 41: NP-Completeness**
+
+Proposed by: Paul Mucur
+
+- Why do you want the club to read this chapter?
+
+NP-completeness (and other classes of problems) have come up several times in group discussions (particularly in members' side-projects) and it might be good to explore the topic in some detail to increase our understanding. This chapter in particularly seems to relate to translating NP-complete problems into problems of satisfiability which Chris has mentioned in the past.
+
+- Are there any prerequisites to be aware of?
+
+It might be worth first understanding satisfiability and it is very likely that this chapter will be both dense and very heavy on theory.
+
+- Is there anything you could do to convince the group to pick this chapter?
+
+If we're looking for something a bit more theoretical and to clear up our occasional confusion between NP-complete, NP-hard, etc.
+
+---
+
+**Chapter 34: Satisfiability**
+
+Proposed by: Paul Mucur
+
+- Why do you want the club to read this chapter?
+
+Mentioned in the NP-Completeness chapter as a potential prerequisite, it explores a topic that has come up in the past and looks like it combines both theory and a practical algorithm we could potentially implement.
+
+- Are there any prerequisites to be aware of?
+
+Like NP-completeness, this seems to be heavy on theory and a little predicate logic but the discussion of the Davis-Putnam algorithm might give us something practical to enhance our understanding.
+
+- Is there anything you could do to convince the group to pick this chapter?
+
+As a lead up to NP-completeness, this might be a good balance between theory and practice.
+
+---
