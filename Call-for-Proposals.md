@@ -56,6 +56,8 @@ I haven't read the chapter as I don't have the book yet. Although the maths requ
 
 I'd be happy to put some notes together on this and lead the session. It should be both interesting and topical!
 
+---
+
 **Chapter 37: Public Key Cryptography**
 
 Proposed by: Murray Steele
@@ -71,5 +73,23 @@ I haven't read it yet, but I imagine some knowledge of maths.  Particularly prim
 - Is there anything you could do to convince the group to pick this chapter?
 
 Umm.  It'll be great.  Vote crypto.  Woo!
+
+---
+
+**Chapter 6: Game Trees**
+
+Proposed by: Paul Mucur
+
+- Why do you want the club to read this chapter?
+
+Skimming the chapter, it seems like it would lend itself well to us mob programming a game-playing program together to solve the example of a 4 x 4 game of checkers. The first problem asks us to work through a game entirely on paper which seems conducive to our love of whiteboard adventures.
+
+- Are there any prerequisites to be aware of?
+
+Not that I can see from skimming though there is a risk that--like other chapters we've tackled--its brevity obscures its density, particular around the Minimax algorithm itself.
+
+- Is there anything you could do to convince the group to pick this chapter?
+
+This might make for a fun, purely practical group exercise.
 
 ---
