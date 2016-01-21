@@ -129,3 +129,21 @@ Like NP-completeness, this seems to be heavy on theory and a little predicate lo
 As a lead up to NP-completeness, this might be a good balance between theory and practice.
 
 ---
+
+**Chapter 44: Cellular Automata**
+
+Proposed by: Paul Mucur
+
+- Why do you want the club to read this chapter?
+
+We have an interactive cellular automaton on our homepage (and Tom covered them in [his book](http://computationbook.com/)) and many members seem familiar with the Game of Life but I've not implemented it myself and would be interested in exploring different algorithms (not necessarily given in the chapter) such as [Hashlife](https://en.wikipedia.org/wiki/Hashlife) and this would seem an important prerequisite.
+
+- Are there any prerequisites to be aware of?
+
+Not that I can see beyond reading pseudocode.
+
+- Is there anything you could do to convince the group to pick this chapter?
+
+We might be able to implement a nifty Game of Life header for the club homepage.
+
+---
