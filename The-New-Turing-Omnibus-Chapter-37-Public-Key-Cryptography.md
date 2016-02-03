@@ -1,0 +1,13 @@
+## The Chapter
+
+* [Extended Euclidean algorithm](https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm)
+* [Coursera Cryptography course](https://www.coursera.org/course/crypto)
+* [Frequency analysis](https://en.wikipedia.org/wiki/Frequency_analysis) used to break [substitution ciphers](https://en.wikipedia.org/wiki/Substitution_cipher)
+
+## Show & Tell
+
+* [Chris' Subset Sum solver in Sentient](http://tuzz.github.io/sentient.js/examples/subsetSum/)
+
+## Thanks
+
+Thanks to Leo and Geckoboard for hosting, Chris for his subset-sum solver and all those who contributed snacks.
