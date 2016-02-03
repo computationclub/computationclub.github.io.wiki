@@ -18,4 +18,4 @@
 
 ## Thanks
 
-Thanks to Leo and Geckoboard for hosting, Chris for his subset-sum solver and all those who contributed snacks.
+Thanks to Leo and Geckoboard for hosting, Murray for shepherding, Tom for working through the Extended Euclidean algorithm on the whiteboard, Chris for his subset-sum solver and all those who contributed snacks.
