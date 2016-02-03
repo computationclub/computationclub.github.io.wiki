@@ -130,4 +130,5 @@ We might be able to implement a nifty Game of Life header for the club homepage.
 
 [Addition by Murray Steele]
 This chapter could also be a way of doing a different style of meeting.  Game of Life is the base problem used at [Code Retreats](http://coderetreat.org/) where over a day you implement a problem several times over, each time with a new constraint.  We could do something similar rather than our traditional "walk through the chapter" meeting.
+
 ---
