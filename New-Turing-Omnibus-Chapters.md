@@ -36,7 +36,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - 34: Satisfiability
 - [[35: Sequential Sorting|The-New-Turing-Omnibus-Chapter-35-Sequential-Sorting]]
 - 36: Neural Networks That Learn
-- 37: Public Key Cryptography
+- [[37: Public Key Cryptography|The-New-Turing-Omnibus-Chapter-37-Public-Key-Cryptography]]
 - 38: Sequential Cirucits
 - 39: Noncomputerable Functions
 - 40: Heaps and Merges
