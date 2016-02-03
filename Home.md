@@ -18,6 +18,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 27: Perceptrons|The New Turing Omnibus Chapter 27 Perceptrons]]
 * [[Chapter 9: Mathematical Research|The New Turing Omnibus Chapter 9 Mathematical Research]]
 * [[Chapter 16: Genetic Algorithms|The New Turing Omnibus Chapter 16 Genetic Algorithms]]
+* [[Chapter 37: Public Key Cryptography|The New Turing Omnibus Chapter 37 Public Key Cryptography]]
 
 ### Elements of Computing Systems
 
