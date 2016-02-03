@@ -17,7 +17,7 @@ We discussed various applications of genetic algorithms including:
 * [SIGGRAPH video about "Flexible Muscle-Based Locomotion for Bipedal Creatures"](https://vimeo.com/79098420);
 * [Karl Sims work on evolving virtual creatures](http://www.karlsims.com/evolved-virtual-creatures.html);
 * [Algorithmically generated metalwork](http://www.arup.com/News/2014_06_June/05_June_Construction_steelwork_makes_3D_printing_premiere);
-* [A genetic clock](https://www.newscientist.com/article/dn2732-radio-emerges-from-the-electronic-soup/)).
+* [A genetic clock](https://www.newscientist.com/article/dn2732-radio-emerges-from-the-electronic-soup/).
 
 We also discussed crucial differences between "real" genetics and the algorithm particularly around the probabilities of mutation: in the algorithm, all parts have an equal chance of mutation whereas DNA does not have the same property (and certain mutations are not permitted at all).
 
