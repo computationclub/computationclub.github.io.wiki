@@ -1,3 +1,10 @@
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-02-02/encrypting.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-02-02/extended-euclid.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-02-02/multiplicative-inverse.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-02-02/decrypting.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-02-02/proof.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-02-02/sentient-subset-sum.jpg)
+
 ## The Chapter
 
 * [Extended Euclidean algorithm](https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm)
