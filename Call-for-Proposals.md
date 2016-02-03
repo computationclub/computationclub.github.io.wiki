@@ -58,24 +58,6 @@ I'd be happy to put some notes together on this and lead the session. It should 
 
 ---
 
-**Chapter 37: Public Key Cryptography**
-
-Proposed by: Murray Steele
-
-- Why do you want the club to read this chapter?
-
-In a couple of our "what next?" meetings we've talked about doing something crypto related.  This might be a good introduction to the topic to whet our appetite for a future challenge.  We all probably use public key cryptography every day as developers so knowing a little bit more about it is bound to be useful even if we decide "this is enough" and go no further.
-
-- Are there any prerequisites to be aware of?
-
-I haven't read it yet, but I imagine some knowledge of maths.  Particularly prime numbers might be required.  I'll update this once I've read it though.
-
-- Is there anything you could do to convince the group to pick this chapter?
-
-Umm.  It'll be great.  Vote crypto.  Woo!
-
----
-
 **Chapter 6: Game Trees**
 
 Proposed by: Paul Mucur
