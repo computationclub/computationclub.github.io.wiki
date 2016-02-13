@@ -219,6 +219,66 @@ MIN    2
      2   7
 ```
 
+#### Ruby example
+
+An example of Minimax with alpha-beta pruning in Ruby for the above game is as follows:
+
+```ruby
+def alphabeta(node, depth, a, b, maximizing_player)
+  return node.value if depth.zero? || node.terminal?
+
+  if maximizing_player
+    value = -Float::INFINITY
+    node.children.each do |child|
+      value = [value, alphabeta(child, depth - 1, a, b, false)].max
+      a = [a, value].max
+      break if b <= a
+    end
+  else
+    value = Float::INFINITY
+    node.children.each do |child|
+      value = [value, alphabeta(child, depth - 1, a, b, true)].min
+      b = [b, value].min
+      break if b <= a
+    end
+  end
+
+  value
+end
+
+class Node
+  attr_reader :value, :children
+
+  def initialize(value: nil, children: [])
+    @value = value
+    @children = children
+  end
+
+  def terminal?
+    children.empty?
+  end
+end
+
+origin = Node.new(
+  children: [
+    Node.new(
+      children: [
+        Node.new(value: 2),
+        Node.new(value: 7)
+      ]
+    ),
+    Node.new(
+      children: [
+        Node.new(value: 1),
+        Node.new(value: 8)
+      ]
+    )
+  ]
+)
+
+puts alphabeta(origin, 2, -Float::INFINITY, Float::INFINITY, true)
+```
+
 ### Position evaluator
 
 Not discussed in detail in the chapter, this is sometimes referred to as a [heuristic](https://en.wikipedia.org/wiki/Heuristic) evaluation function, taking the state of the game and determining whether a player is advantaged or not and assigning a numeric value (e.g. a particular "position" may be measured as `+7` for the red player if it is advantageous).
