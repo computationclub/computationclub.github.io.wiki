@@ -9,12 +9,12 @@ Two related algorithms for game playing:
 
 Specifically for games that:
 
-* Are [zero-sum games](https://en.wikipedia.org/wiki/Zero-sum_game) (viz. the win and loss of players balance each other out, e.g. one player wins, the other loses);
+* Are [zero-sum](https://en.wikipedia.org/wiki/Zero-sum_game) (viz. the win and loss of players balance each other out, e.g. one player wins, the other loses);
 * Have [perfect information](https://en.wikipedia.org/wiki/Perfect_information) (viz. the computer can see all players' moves, nothing is hidden).
 
 Minimax is an algorithm for **minimising** the **maximum** possible loss (assuming your opponent will make the best move possible and always attempting to minimise your own loss).
 
-Alpha-beta pruning is used to improve the Minimax algorithm.
+Alpha-beta pruning is a technique used to optimise the Minimax algorithm.
 
 ### British Museum Algorithm
 
@@ -24,7 +24,7 @@ Could represent a game from a single player's perspective as a tree with the roo
 
 In reality, most games have trees far too large to make this computationally efficient (or even possible). Chess has around `10^120` leaf nodes which would take longer than the age of the universe in nanoseconds multiplied by the number of atoms in the universe to evaluate.
 
-Good way to size a game is to look at its **branching factor** `b` (how many branches does a node have) and its **depth** `d` (how many levels does the tree have to its terminal nodes). As our strategy relies on evaluating each terminal node, we can use the number of terminal nodes as a measure of our work.
+Good way to size a game is to look at its **branching factor** `b` (how many branches does a node have) and its **depth** `d` (how many levels does the tree have to its terminal nodes). As our strategy relies on evaluating each terminal node (to determine whether it is a win for the player or not), we can use the number of terminal nodes as a measure of our work.
 
 The number of terminal nodes in a tree is given by:
 
@@ -67,33 +67,33 @@ Simplest possible implementation is to only use the position evaluator on the te
 
 Imagine a simple game where the player wants to achieve the *maximum* score and their opponent wants to achieve the *minimum* score.
 
-Starting at the terminal nodes, we choose the *minimum* value as it benefits the opponent:
+Starting at the terminal nodes, we choose the *minimum* value as it benefits the opponent (which wants the smallest possible number):
 
 ```
-      o
-   /     \
-  2       o
- / \     / \
-2   7   1   8
+MAX        o
+        /     \
+MIN    2       o
+      / \     / \
+     2   7   1   8
 
-      o
-   /     \
-  2       1
- / \     / \
-2   7   1   8
+MAX        o
+        /     \
+MIN    2       1
+      / \     / \
+     2   7   1   8
 ```
 
 We then choose the *maximum* value for the player:
 
 ```
-      2
-   /     \
-  2       1
- / \     / \
-2   7   1   8
+MAX        2
+        /     \
+MIN    2       1
+      / \     / \
+     2   7   1   8
 ```
 
-This shows that the best move for the player to make would be to go the left.
+This shows that the best move for the player to make would be to go the left. Note that this doesn't give the player the maximum possible value in the game (8) but actually represents the adversarial nature of the game whereby the opponent will want to win also.
 
 ### Alpha-beta pruning
 
@@ -102,71 +102,71 @@ The deeper we can go in the game tree the better informed our move so it would b
 If we evaluate each terminal in turn, we can actually avoid exploring entire branches of the tree like so:
 
 ```
-      o
-   /     \
-  o       o
- / \     / \
-2   o   o   o
+MAX        o
+        /     \
+MIN    o       o
+      / \     / \
+     2   o   o   o
 ```
 
-The first value we evaluate is 2 so the *minimising* opponent knows that we must find a value that less than or equal to 2:
+The first value we evaluate is 2 so the *minimising* opponent immediately knows that it will pick a value that is less than or equal to 2 (as it will pick the smallest possible value):
 
 ```
-      o
-   /     \
- <=2      o
- / \     / \
-2   o   o   o
+MAX        o
+        /     \
+MIN   <=2      o
+      / \     / \
+     2   o   o   o
 ```
 
-Upon evaluating the next terminal, we see that the value must be 2.
+Upon evaluating the next terminal, we see that the value must be 2 as 7 is larger than 2 and therefore not a better move.
 
 ```
-      o
-   /     \
-  2      o
- / \     / \
-2   7   o   o
+MAX        o
+        /     \
+MIN    2      o
+      / \     / \
+     2   7   o   o
 ```
 
-With that, the maximiser then must be greater than or equal to 2:
+With that, the maximiser knows it must pick a value greater than or equal to 2 to win:
 
 ```
-     >=2
-   /     \
-  2       o
- / \     / \
-2   7   o   o
+MAX       >=2
+        /     \
+MIN    2       o
+      / \     / \
+     2   7   o   o
 ```
 
 We then evaluate the next terminal:
 
 ```
-     >=2
-   /     \
-  2       o
- / \     / \
-2   7   1   o
+MAX       >=2
+        /     \
+MIN    2       o
+      / \     / \
+     2   7   1   o
 ```
 
-Again, the minimiser must be less than or equal to 1:
+The minimiser knows it will pick a value less than or equal to 1:
 
 ```
-     >=2
-   /     \
-  2     <=1
- / \     / \
-2   7   1   o
+MAX       >=2
+        /     \
+MIN    2     <=1
+      / \     / \
+     2   7   1   o
 ```
 
-Now the maximiser knows that if it goes to the right, it can't do better than 1 and it knows if it goes left it can get 2 so it can exclude that entire branch of the tree.
+Now the maximiser knows that if it goes to the right, it can't do better than 1 (as the minimiser will result in a value that is **at most** 1) and it knows if it goes left it can get at least 2 so it can exclude that entire branch of the tree from the calculation.
 
 ```
-     2
-   / 
-  2 
- / \ 
-2   7
+MAX       2
+        / 
+MIN    2 
+      / \ 
+     2   7
 ```
 
 ### See also
