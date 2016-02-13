@@ -116,7 +116,7 @@ Upon evaluating the next terminal, we see that the value must be 2 as 7 is large
 ```
 MAX        o
         /     \
-MIN    2      o
+MIN    2       o
       / \     / \
      2   7   o   o
 ```
