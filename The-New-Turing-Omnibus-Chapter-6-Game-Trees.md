@@ -50,11 +50,11 @@ number of terminal nodes = b^d = 2^2 = 4
 #### Simple game
 
 ```
-      o
-   /     \
-  o       o
- / \     / \
-2   7   1   8
+MAX        o
+        /     \
+MIN    o       o
+      / \     / \
+     2   7   1   8
 ```
 
 Imagine a simple game where the player wants to achieve the *maximum* score and their opponent wants to achieve the *minimum* score.
