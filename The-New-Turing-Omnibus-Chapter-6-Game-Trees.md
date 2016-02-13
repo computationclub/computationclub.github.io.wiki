@@ -4,8 +4,8 @@
 
 Two related algorithms for game playing:
 
-* [Minimax](https://en.wikipedia.org/wiki/Minimax)
-* [Alpha-beta pruning](https://en.wikipedia.org/wiki/Alpha%E2%80%93beta_pruning)
+* [Minimax](https://en.wikipedia.org/wiki/Minimax);
+* [Alpha-beta pruning](https://en.wikipedia.org/wiki/Alpha%E2%80%93beta_pruning).
 
 Specifically for games that:
 
