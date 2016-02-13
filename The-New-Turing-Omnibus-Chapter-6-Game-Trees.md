@@ -143,6 +143,7 @@ origin = Node.new(
 )
 
 puts minimax(origin, 2, true)
+#=> 2
 ```
 
 ### Alpha-beta pruning
@@ -277,6 +278,7 @@ origin = Node.new(
 )
 
 puts alphabeta(origin, 2, -Float::INFINITY, Float::INFINITY, true)
+#=> 2
 ```
 
 ### Position evaluator
