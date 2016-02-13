@@ -134,7 +134,7 @@ With that, the maximiser then must be greater than or equal to 2:
 ```
      >=2
    /     \
- <=2      o
+  2       o
  / \     / \
 2   7   o   o
 ```
@@ -144,7 +144,7 @@ We then evaluate the next terminal:
 ```
      >=2
    /     \
- <=2      o
+  2       o
  / \     / \
 2   7   1   o
 ```
@@ -154,12 +154,20 @@ Again, the minimiser must be less than or equal to 1:
 ```
      >=2
    /     \
- <=2     <=1
+  2     <=1
  / \     / \
 2   7   1   o
 ```
 
 Now the maximiser knows that if it goes to the right, it can't do better than 1 and it knows if it goes left it can get 2 so it can exclude that entire branch of the tree.
+
+```
+     2
+   / 
+  2 
+ / \ 
+2   7
+```
 
 ### See also
 
