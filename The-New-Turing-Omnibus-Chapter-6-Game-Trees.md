@@ -24,6 +24,27 @@ Could represent a game from a single player's perspective as a tree with the roo
 
 In reality, most games have trees far too large to make this computationally efficient (or even possible). Chess has around `10^120` leaf nodes which would take longer than the age of the universe in nanoseconds multiplied by the number of atoms in the universe to evaluate.
 
+Good way to size a game is to look at its **branching factor** `b` (how many branches does a node have) and its **depth** `d` (how many levels does the tree have to its terminal nodes). As our strategy relies on evaluating each terminal node, we can use the number of terminal nodes as a measure of our work.
+
+The number of terminal nodes in a tree is given by:
+
+    b^d
+
+So for the following tree:
+
+```
+      o
+   /     \
+  o       o
+ / \     / \
+o   o   o   o
+
+b = 2
+d = 2
+
+number of terminal nodes = b^d = 2^2 = 4
+```
+
 ### Minimax
 
 #### Position evaluator
