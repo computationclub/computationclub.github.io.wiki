@@ -95,6 +95,72 @@ We then choose the *maximum* value for the player:
 
 This shows that the best move for the player to make would be to go the left.
 
+### Alpha-beta pruning
+
+The deeper we can go in the game tree the better informed our move so it would be beneficial to optimise which parts of the tree we need to explore. Ideally, we wouldn't need to evaluate *all* terminal nodes, just ones that are relevant to us.
+
+If we evaluate each terminal in turn, we can actually avoid exploring entire branches of the tree like so:
+
+```
+      o
+   /     \
+  o       o
+ / \     / \
+2   o   o   o
+```
+
+The first value we evaluate is 2 so the *minimising* opponent knows that we must find a value that less than or equal to 2:
+
+```
+      o
+   /     \
+ <=2      o
+ / \     / \
+2   o   o   o
+```
+
+Upon evaluating the next terminal, we see that the value must be 2.
+
+```
+      o
+   /     \
+  2      o
+ / \     / \
+2   7   o   o
+```
+
+With that, the maximiser then must be greater than or equal to 2:
+
+```
+     >=2
+   /     \
+ <=2      o
+ / \     / \
+2   7   o   o
+```
+
+We then evaluate the next terminal:
+
+```
+     >=2
+   /     \
+ <=2      o
+ / \     / \
+2   7   1   o
+```
+
+Again, the minimiser must be less than or equal to 1:
+
+```
+     >=2
+   /     \
+ <=2     <=1
+ / \     / \
+2   7   1   o
+```
+
+Now the maximiser knows that if it goes to the right, it can't do better than 1 and it knows if it goes left it can get 2 so it can exclude that entire branch of the tree.
+
 ### See also
 
 * [6. Search: Games, Minimax, and Alpha-Beta, MIT OpenCourseWare](https://www.youtube.com/watch?v=STjW3eH0Cik);
