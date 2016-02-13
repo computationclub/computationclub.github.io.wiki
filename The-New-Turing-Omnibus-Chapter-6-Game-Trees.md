@@ -87,6 +87,64 @@ MIN    2       1
 
 This shows that the best move for the player to make would be to go the left. Note that this doesn't give the player the maximum possible value in the game (8) but actually represents the adversarial nature of the game whereby the opponent will want to win also.
 
+#### Ruby example
+
+A Ruby example of the game above might be implemented like so:
+
+```ruby
+def minimax(node, depth, maximizing_player)
+  return node.value if depth.zero? || node.terminal?
+
+  if maximizing_player
+    best_value = -Float::INFINITY
+    node.children.each do |child|
+      value = minimax(child, depth - 1, false)
+      best_value = [best_value, value].max
+    end
+  else
+    best_value = Float::INFINITY
+    node.children.each do |child|
+      value = minimax(child, depth - 1, true)
+      best_value = [best_value, value].min
+    end
+  end
+
+  best_value
+end
+
+class Node
+  attr_reader :value, :children
+
+  def initialize(value: nil, children: [])
+    @value = value
+    @children = children
+  end
+
+  def terminal?
+    children.empty?
+  end
+end
+
+origin = Node.new(
+  children: [
+    Node.new(
+      children: [
+        Node.new(value: 2),
+        Node.new(value: 7)
+      ]
+    ),
+    Node.new(
+      children: [
+        Node.new(value: 1),
+        Node.new(value: 8)
+      ]
+    )
+  ]
+)
+
+puts minimax(origin, 2, true)
+```
+
 ### Alpha-beta pruning
 
 The deeper we can go in the game tree the better informed our move so it would be beneficial to optimise which parts of the tree we need to explore. Ideally, we wouldn't need to evaluate *all* terminal nodes, just ones that are relevant to us.
