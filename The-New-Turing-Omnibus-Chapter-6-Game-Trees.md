@@ -25,3 +25,8 @@ Not discussed in detail in the chapter, this is sometimes referred to as a [heur
 This will be different for each game and there may be different heuristics for different games (how can you measure how advantageous a particular position is in Chess?)
 
 Simplest possible implementation is to only use the position evaluator on the terminal leaf nodes of the game tree: assign values for win (e.g. 1), lose (e.g. -1) or draw (e.g. 0) with respect to the player and the Minimax algorithm can still work using only that. More complicated games (e.g. with trees too large to fit in memory) will require the evaluator to run on intermediate nodes.
+
+### See also
+
+* [6. Search: Games, Minimax, and Alpha-Beta, MIT OpenCourseWare](https://www.youtube.com/watch?v=STjW3eH0Cik);
+* [Let's Learn Python #21 - Min Max Algorithm, Trevor Payne](https://www.youtube.com/watch?v=fInYh90YMJU)
