@@ -16,3 +16,10 @@ Minimax is an algorithm for **minimising** the **maximum** possible loss (assumi
 
 Alpha-beta pruning is used to improve the Minimax algorithm.
 
+### Minimax
+
+#### Position evaluator
+
+Not discussed in detail in the chapter, this is sometimes referred to as a [heuristic](https://en.wikipedia.org/wiki/Heuristic) evaluation function, taking the state of the game and determining whether a player is advantaged or not and assigning a numeric value (e.g. a particular "position" may be measured as `+7` for the red player if it is advantageous).
+
+This will be different for each game and there may be different heuristics for different games (how can you measure how advantageous a particular position is in Chess?)
