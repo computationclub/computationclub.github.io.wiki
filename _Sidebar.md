@@ -10,6 +10,7 @@
   * [[Chapter 9: Mathematical Research|The New Turing Omnibus Chapter 9 Mathematical Research]]
   * [[Chapter 16: Genetic Algorithms|The New Turing Omnibus Chapter 16 Genetic Algorithms]]
   * [[Chapter 37: Public Key Cryptography|The New Turing Omnibus Chapter 37 Public Key Cryptography]]
+  * [[Chapter 6: Game Trees|The New Turing Omnibus Chapter 6 Game Trees]]
 * Elements of Computing Systems
   * [Chapter 1](https://groups.google.com/forum/#!msg/london-computation-club/oiTVvGynzYs/sHX7SRVXy3IJ)
   * [[Chapter 2|Elements of Computing Systems Chapter 2]]
