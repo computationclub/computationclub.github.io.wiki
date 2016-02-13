@@ -29,4 +29,6 @@ Simplest possible implementation is to only use the position evaluator on the te
 ### See also
 
 * [6. Search: Games, Minimax, and Alpha-Beta, MIT OpenCourseWare](https://www.youtube.com/watch?v=STjW3eH0Cik);
-* [Let's Learn Python #21 - Min Max Algorithm, Trevor Payne](https://www.youtube.com/watch?v=fInYh90YMJU)
+* [Let's Learn Python #21 - Min Max Algorithm, Trevor Payne](https://www.youtube.com/watch?v=fInYh90YMJU);
+* [
+An Exhaustive Explanation of Minimax, a Staple AI Algorithm, Daniel Higginbotham](http://www.flyingmachinestudios.com/programming/minimax/);
