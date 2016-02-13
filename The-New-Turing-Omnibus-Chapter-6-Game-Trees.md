@@ -161,7 +161,7 @@ MIN    2
      2   7
 ```
 
-#### Position evaluator
+### Position evaluator
 
 Not discussed in detail in the chapter, this is sometimes referred to as a [heuristic](https://en.wikipedia.org/wiki/Heuristic) evaluation function, taking the state of the game and determining whether a player is advantaged or not and assigning a numeric value (e.g. a particular "position" may be measured as `+7` for the red player if it is advantageous).
 
