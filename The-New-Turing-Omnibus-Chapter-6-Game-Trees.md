@@ -16,6 +16,14 @@ Minimax is an algorithm for **minimising** the **maximum** possible loss (assumi
 
 Alpha-beta pruning is used to improve the Minimax algorithm.
 
+### British Museum Algorithm
+
+(Not in the chapter but might be useful to set the scene.)
+
+Could represent a game from a single player's perspective as a tree with the root node as the starting board and then all possible moves as branches. If the game is simple enough, could use the [British Museum algorithm](https://en.wikipedia.org/wiki/British_Museum_algorithm) to solve: calculate *all* possible moves and choose the move that is most likely to result in a win for the player.
+
+In reality, most games have trees far too large to make this computationally efficient (or even possible). Chess has around `10^120` leaf nodes which would take longer than the age of the universe in nanoseconds multiplied by the number of atoms in the universe to evaluate.
+
 ### Minimax
 
 #### Position evaluator
