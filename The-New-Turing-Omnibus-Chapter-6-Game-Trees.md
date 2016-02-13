@@ -34,6 +34,46 @@ This will be different for each game and there may be different heuristics for d
 
 Simplest possible implementation is to only use the position evaluator on the terminal leaf nodes of the game tree: assign values for win (e.g. 1), lose (e.g. -1) or draw (e.g. 0) with respect to the player and the Minimax algorithm can still work using only that. More complicated games (e.g. with trees too large to fit in memory) will require the evaluator to run on intermediate nodes.
 
+#### Simple game
+
+```
+      o
+   /     \
+  o       o
+ / \     / \
+2   7   1   8
+```
+
+Imagine a simple game where the player wants to achieve the *maximum* score and their opponent wants to achieve the *minimum* score.
+
+Starting at the terminal nodes, we choose the *minimum* value as it benefits the opponent:
+
+```
+      o
+   /     \
+  2       o
+ / \     / \
+2   7   1   8
+
+      o
+   /     \
+  2       1
+ / \     / \
+2   7   1   8
+```
+
+We then choose the *maximum* value for the player:
+
+```
+      2
+   /     \
+  2       1
+ / \     / \
+2   7   1   8
+```
+
+This shows that the best move for the player to make would be to go the left.
+
 ### See also
 
 * [6. Search: Games, Minimax, and Alpha-Beta, MIT OpenCourseWare](https://www.youtube.com/watch?v=STjW3eH0Cik);
