@@ -5,7 +5,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - 3: Systems of Logic
 - 4: Simulation
 - 5: Godel's Theorem
-- 6: Game Trees
+- [[6: Game Trees|The-New-Turing-Omnibus-Chapter-6-Game-Trees]]
 - 7: The Chomsky Hierarchy
 - [[8: Random Numbers|The-New-Turing-Omnibus-Chapter-8-Random-Numbers]]
 - [[9: Mathematical Research|The-New-Turing-Omnibus-Chapter-9-Mathematical-Research]]
