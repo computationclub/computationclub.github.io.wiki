@@ -325,6 +325,10 @@ With these two things, we could then enhance our scoring to recursively descend 
 
 With this, we play a game on the command line and some of us were enthralled by this epic battle between Computation Club and the artificial intelligence we had wrought.
 
+![Knowing that we could win](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-02-16/score_for.jpg)
+
+Interestingly, we explored the behaviour of the game when we initially disadvantaged the opponent by placing a `o` in one of the corners of the board and saw how it immediately concluded we would win and it would lose.
+
 You can find [the code on GitHub](https://github.com/computationclub/noughts-and-crosses) and we were interested to discover that the algorithm was very slow when given a totally blank board. We wondered whether implementing alpha-beta pruning would improve this but, in the meantime, we should made sure to start the game with an initial move played.
 
 ## Retrospective
