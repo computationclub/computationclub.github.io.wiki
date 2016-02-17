@@ -4,6 +4,8 @@
 * [The Meeting](#the-meeting)
 * [Retrospective](#retrospective)
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-02-16/everyone.jpg)
+
 ## Notes
 
 ### Big Picture
@@ -297,9 +299,15 @@ Simplest possible implementation is to only use the position evaluator on the te
 
 ## The Meeting
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-02-16/leaf-nodes.jpg)
+
 Paul acted as shepherd of this meeting and talked through the notes above, explaining the two algorithms in detail using a simple example separate from the chapter's checkers example.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-02-16/alpha-beta-example.jpg)
+
 We discussed the properties of the static evaluation function used to rank moves and how looking ahead deeper in the tree apparently simplifies these functions (e.g. in chess, if you can look ahead far enough, all that matters is piece count). We convinced ourselves this might be intuitive given the ultimate depth (viz. the endgame), all that really matters is a win, loss or draw.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-02-16/alpha-beta-example-complete.jpg)
 
 With the first hour complete and everyone now familiar with the algorithm, we decided to mob program a noughts and crosses game in Ruby.
 
