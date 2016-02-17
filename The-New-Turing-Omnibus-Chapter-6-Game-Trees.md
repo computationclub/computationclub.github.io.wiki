@@ -1,3 +1,9 @@
+## Table of Contents
+
+* [Notes](#notes)
+* [The Meeting](#the-meeting)
+* [Retrospective](#retrospective)
+
 ## Notes
 
 ### Big Picture
