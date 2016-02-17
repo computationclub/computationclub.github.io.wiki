@@ -106,6 +106,7 @@ You should be fluent in [Sentient Machine Code, Version 1.0](https://github.com/
 - Is there anything you could do to convince the group to pick this topic?
 
 As mentioned, I'd put some kind of plan together with some exercises.
+
 ---
 
 ## Example proposal
