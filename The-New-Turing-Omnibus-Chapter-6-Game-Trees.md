@@ -352,4 +352,4 @@ As we slightly ran over, we held a brief retrospective in the pub:
 
 ## Thanks
 
-Thanks to Leo and Geckoboard for hosting and to Tom for commandeering the keyboard while we shouted bits of Ruby.
+Thanks to Leo and Geckoboard for hosting, to Paul for his exceptional preparation and shepherding, and to Tom for commandeering the keyboard while we shouted bits of Ruby.
