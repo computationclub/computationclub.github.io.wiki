@@ -16,7 +16,7 @@ If you have questions or comments about this process or any of the proposals, pl
 
 Proposed by: Tom Close
 
-- Why do you want the club to read this chapter?
+- Why do you want the club to discuss this topic?
 
 There was some [exciting work](http://www.nature.com/news/paradox-at-the-heart-of-mathematics-makes-physics-problem-unanswerable-1.18983?WT.mc_id=FBK_NatureNews) that was published the other week that applied similar ideas to demonstrate that a physical property was unknowable. The idea that something can be shown to be unknowable seems pretty counter-intuitive, so it would be interesting to get some understanding of what's going on.
 
@@ -24,7 +24,7 @@ There was some [exciting work](http://www.nature.com/news/paradox-at-the-heart-o
 
 I haven't read the chapter as I don't have the book yet. Although the maths required to formally state the theorems is very technical, the ideas behind them can be expressed informally in a way that is accessible to everyone.
 
-- Is there anything you could do to convince the group to pick this chapter?
+- Is there anything you could do to convince the group to pick this topic?
 
 I'd be happy to put some notes together on this and lead the session. It should be both interesting and topical!
 
@@ -34,7 +34,7 @@ I'd be happy to put some notes together on this and lead the session. It should 
 
 Proposed by: Paul Mucur
 
-- Why do you want the club to read this chapter?
+- Why do you want the club to discuss this topic?
 
 NP-completeness (and other classes of problems) have come up several times in group discussions (particularly in members' side-projects) and it might be good to explore the topic in some detail to increase our understanding. This chapter in particularly seems to relate to translating NP-complete problems into problems of satisfiability which Chris has mentioned in the past.
 
@@ -42,7 +42,7 @@ NP-completeness (and other classes of problems) have come up several times in gr
 
 It might be worth first understanding satisfiability and it is very likely that this chapter will be both dense and very heavy on theory.
 
-- Is there anything you could do to convince the group to pick this chapter?
+- Is there anything you could do to convince the group to pick this topic?
 
 If we're looking for something a bit more theoretical and to clear up our occasional confusion between NP-complete, NP-hard, etc.
 
@@ -52,7 +52,7 @@ If we're looking for something a bit more theoretical and to clear up our occasi
 
 Proposed by: Paul Mucur
 
-- Why do you want the club to read this chapter?
+- Why do you want the club to discuss this topic?
 
 Mentioned in the NP-Completeness chapter as a potential prerequisite, it explores a topic that has come up in the past and looks like it combines both theory and a practical algorithm we could potentially implement.
 
@@ -60,7 +60,7 @@ Mentioned in the NP-Completeness chapter as a potential prerequisite, it explore
 
 Like NP-completeness, this seems to be heavy on theory and a little predicate logic but the discussion of the Davis-Putnam algorithm might give us something practical to enhance our understanding.
 
-- Is there anything you could do to convince the group to pick this chapter?
+- Is there anything you could do to convince the group to pick this topic?
 
 As a lead up to NP-completeness, this might be a good balance between theory and practice.
 
@@ -70,7 +70,7 @@ As a lead up to NP-completeness, this might be a good balance between theory and
 
 Proposed by: Paul Mucur
 
-- Why do you want the club to read this chapter?
+- Why do you want the club to discuss this topic?
 
 We have an interactive cellular automaton on our homepage (and Tom covered them in [his book](http://computationbook.com/)) and many members seem familiar with the Game of Life but I've not implemented it myself and would be interested in exploring different algorithms (not necessarily given in the chapter) such as [Hashlife](https://en.wikipedia.org/wiki/Hashlife) and this would seem an important prerequisite.
 
@@ -78,7 +78,7 @@ We have an interactive cellular automaton on our homepage (and Tom covered them 
 
 Not that I can see beyond reading pseudocode.
 
-- Is there anything you could do to convince the group to pick this chapter?
+- Is there anything you could do to convince the group to pick this topic?
 
 We might be able to implement a nifty Game of Life header for the club homepage.
 
@@ -93,7 +93,7 @@ This chapter could also be a way of doing a different style of meeting.  Game of
 > 
 > Proposed by: Chris Patuzzo
 > 
-> - Why do you want the club to read this chapter?
+> - Why do you want the club to discuss this topic?
 > 
 > I'm really interested in this topic and it's something I've always wondered about. How can a Computer generate random numbers when they're inherently deterministic.
 >
@@ -101,6 +101,6 @@ This chapter could also be a way of doing a different style of meeting.  Game of
 >
 > The chapter talks about Gödel's Incompleteness Theorem and some Complexity Theory. A background in those things might help. We might want to consider reading those chapters first.
 >
-> - Is there anything you could do to convince the group to pick this chapter?
+> - Is there anything you could do to convince the group to pick this topic?
 >
 > I'd be willing to prepare an exercise for the group to work through and I'd try implementing a random number generator myself ahead of the meeting, for discussion.
