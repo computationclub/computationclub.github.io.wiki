@@ -288,3 +288,45 @@ Simplest possible implementation is to only use the position evaluator on the te
 * [Let’s Learn Python #21 - Min Max Algorithm, Trevor Payne](https://www.youtube.com/watch?v=fInYh90YMJU);
 * [An Exhaustive Explanation of Minimax, a Staple AI Algorithm, Daniel Higginbotham](http://www.flyingmachinestudios.com/programming/minimax/);
 * [Tic Tac Toe: Understanding The Minimax Algorithm, Jason Fox](http://neverstopbuilding.com/minimax).
+
+## The Meeting
+
+Paul acted as shepherd of this meeting and talked through the notes above, explaining the two algorithms in detail using a simple example separate from the chapter's checkers example.
+
+We discussed the properties of the static evaluation function used to rank moves and how looking ahead deeper in the tree apparently simplifies these functions (e.g. in chess, if you can look ahead far enough, all that matters is piece count). We convinced ourselves this might be intuitive given the ultimate depth (viz. the endgame), all that really matters is a win, loss or draw.
+
+With the first hour complete and everyone now familiar with the algorithm, we decided to mob program a noughts and crosses game in Ruby.
+
+![Tom writes some specs](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-02-16/tom_and_board.jpg)
+
+Tom took to the keyboard and began by writing some specs for our program.
+
+We decided to represent a given `board` as a two-dimensional array of either `x`s, `o`s or `_`s and used a convenience function to build these boards out of strings like the following:
+
+```ruby
+board(<<EOF)
+___
+_x_
+o__
+EOF
+```
+
+We then made it possible for each board to determine whether it was won, lost or drawn and derived a score from that (1, -1 or 0 respectively). This gave us the first part of the input to the Minimax algorithm (the evaluation function) so we then moved onto generating the game tree.
+
+Given a board, we added a method to generate the next possible moves, giving us the second part of the algorithm.
+
+With these two things, we could then enhance our scoring to recursively descend the tree and return the highest score. We can then use this to pick the appropriate move for a player by ensuring that we alternated between scoring moves for ourselves and for our opponent (the *min* and *max* part of the algorithm).
+
+With this, we play a game on the command line and some of us were enthralled by this epic battle between Computation Club and the artificial intelligence we had wrought.
+
+You can find [the code on GitHub](https://github.com/computationclub/noughts-and-crosses) and we were interested to discover that the algorithm was very slow when given a totally blank board. We wondered whether implementing alpha-beta pruning would improve this but, in the meantime, we should made sure to start the game with an initial move played.
+
+## Retrospective
+
+As we slightly ran over, we held a brief retrospective in the pub:
+
+* Feelings were overall very positive with some saying this was one of our best meetings from The New Turing Omnibus;
+* Again, we placed a huge value on having a shepherd for the meeting;
+* As this has been come up several times now, we agreed that we should always prefer to hold meetings with one member doing some preparation (even if only watching some lectures on the topic, etc.) and, if no one is available, we flag this up as early as possible so that we can adjust our approach to the meeting;
+* We also noted that some of our best meetings have been when we use the chapter as a springboard for a topic: almost all of Paul's materials for this meeting came from an MIT lecture and not from the book itself but it was still valuable;
+* With this in mind, we decided to relax the CfP process and our approach to the book so that we can discuss wider topics in Computation and not be afraid to go "off-book".
