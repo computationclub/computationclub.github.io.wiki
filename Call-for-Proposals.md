@@ -95,7 +95,7 @@ Proposed by: Chris Patuzzo
 
 For those who don't know, I've been working on an experimental programming language that "compiles" into an instance of the Boolean Satisfiability Problem. I occasionally update the club on where this is at, but I'm aware this is usually lacking in context and comes across as inane ramblings on my part!
 
-Therefore, I'd like to propose a structured meeting that I will explain what I've been building in a practical, hands on session. We can go through what SAT is and how to represent problems in SAT. We could have a go at introducing an abstract that unties us from the strict input a SAT solver expects and allows us to represent a problem in a (slightly) more convenient way.
+Therefore, I'd like to propose a structured meeting in which I will explain what I've been building in a practical, hands on session. We can go through what SAT is and how to represent problems in SAT. We could have a go at introducing an abstract that unties us from the strict input a SAT solver expects and allows us to represent a problem in a (slightly) more convenient way.
 
 Finally, we could look through some of the code I've written and I could share my reckons.
 
