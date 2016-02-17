@@ -87,6 +87,27 @@ This chapter could also be a way of doing a different style of meeting.  Game of
 
 ---
 
+**Sentient (related to Chapter 34: Satisfiability)**
+
+Proposed by: Chris Patuzzo
+
+- Why do you want the club to discuss this topic?
+
+For those who don't know, I've been working on an experimental programming language that "compiles" into an instance of the Boolean Satisfiability Problem. I occasionally update the club on where this is at, but I'm aware this is usually lacking in context and comes across as inane ramblings on my part!
+
+Therefore, I'd like to propose a structured meeting that I will explain what I've been building in a practical, hands on session. We can go through what SAT is and how to represent problems in SAT. We could have a go at introducing an abstract that unties us from the strict input a SAT solver expects and allows us to represent a problem in a (slightly) more convenient way.
+
+Finally, we could look through some of the code I've written and I could share my reckons.
+
+- Are there any prerequisites to be aware of?
+
+You should be fluent in [Sentient Machine Code, Version 1.0](https://github.com/tuzz/sentient.js/blob/gh-pages/spec/sentient/compiler/level1Compiler/codeWriterSpec.js#L122-L139) before attending. (Not really!)
+
+- Is there anything you could do to convince the group to pick this topic?
+
+As mentioned, I'd put some kind of plan together with some exercises.
+---
+
 ## Example proposal
 
 > **(EXAMPLE PROPOSAL) Chapter 8: Random Numbers**
