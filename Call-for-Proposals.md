@@ -97,7 +97,7 @@ For those who don't know, I've been working on an experimental programming langu
 
 Therefore, I'd like to propose a structured meeting in which I will explain what I've been building in a practical, hands on session. We can go through what SAT is and how to represent problems in SAT. We could have a go at introducing an abstraction that unties us from the strict input a SAT solver expects and allows us to represent a problem in a (slightly) more convenient way.
 
-Finally, we could look through some of the code I've written and I could share my reckons.
+Finally, we could look through some of the code I've written as you laugh at my JavaScript.
 
 - Are there any prerequisites to be aware of?
 
