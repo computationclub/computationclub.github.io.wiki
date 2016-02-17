@@ -1,44 +1,16 @@
-## Context
+As a club, we're interested in exploring all areas of computation and are currently reading the [New Turing Omnibus](http://www.amazon.co.uk/gp/product/0805071660/ref=as_li_tl?ie=UTF8&camp=1634&creative=19450&creativeASIN=0805071660&linkCode=as2&tag=computationclub-21) as a gateway to many topics in the field. To choose what we will discuss at our next meeting, we use this page to propose topics (perhaps [[from the book|New Turing Omnibus Chapters]] or from your own interests) on which we will then [vote](#voting).
 
-We're currently reading the [New Turing Omnibus](http://www.amazon.co.uk/gp/product/0805071660/ref=as_li_tl?ie=UTF8&camp=1634&creative=19450&creativeASIN=0805071660&linkCode=as2&tag=computationclub-21) and have been democratically voting on which chapter to read next. Up until now, there hasn't been an outlet for members to lobby for a particular chapter and influence people's decision before they vote.
+If you have a proposal for a topic, please [add it below](#proposals). If your topic isn't chosen this time, it may well be picked next time. When adding a proposal, it would be helpful if you could use the [example format](#example-proposal).
 
-**Changes**
-
-From now on, please use this page to propose a chapter to read next. **We will then link to this page when voting opens.** This means that if you want to propose a chapter you need to do that prior to the vote which normally happens two or three days after a meeting.
-
-**Proposals**
-
-If you have a proposal for a chapter, please add it below. If your chapter isn't chosen this time, it may well be picked next time. When adding a proposal, it would be helpful if you could use the example format.
-
-**Voting**
+### Voting
 
 To cast your vote, please join our [Slack channel](http://computationclub-slack.herokuapp.com/) and use emoji reactions to vote in the `#votes` channel. Alternatively you can vote by sending an email to [our mailing list](https://groups.google.com/forum/#!forum/london-computation-club).
 
-**Comments**
+### Comments
 
 If you have questions or comments about this process or any of the proposals, please speak to the relevant person on [Slack](http://computationclub-slack.herokuapp.com/). If this clarifies a proposal or changes it, please update this page.
 
-> **(EXAMPLE PROPOSAL) Chapter 8: Random Numbers**
-> 
-> Proposed by: Chris Patuzzo
-> 
-> - Why do you want the club to read this chapter?
-> 
-> I'm really interested in this topic and it's something I've always wondered about. How can a Computer generate random numbers when they're inherently deterministic.
->
-> - Are there any prerequisites to be aware of?
->
-> The chapter talks about Gödel's Incompleteness Theorem and some Complexity Theory. A background in those things might help. We might want to consider reading those chapters first.
->
-> - Is there anything you could do to convince the group to pick this chapter?
->
-> I'd be willing to prepare an exercise for the group to work through and I'd try implementing a random number generator myself ahead of the meeting, for discussion.
-
 ## Proposals
-
-**Note:** You can view the list of chapters [[here|New-Turing-Omnibus-Chapters]].
-
----
 
 **Chapter 5: Godel's Incompleteness Theorem**
 
@@ -55,24 +27,6 @@ I haven't read the chapter as I don't have the book yet. Although the maths requ
 - Is there anything you could do to convince the group to pick this chapter?
 
 I'd be happy to put some notes together on this and lead the session. It should be both interesting and topical!
-
----
-
-**Chapter 6: Game Trees**
-
-Proposed by: Paul Mucur
-
-- Why do you want the club to read this chapter?
-
-Skimming the chapter, it seems like it would lend itself well to us mob programming a game-playing program together to solve the example of a 4 x 4 game of checkers. The first problem asks us to work through a game entirely on paper which seems conducive to our love of whiteboard adventures.
-
-- Are there any prerequisites to be aware of?
-
-Not that I can see from skimming though there is a risk that--like other chapters we've tackled--its brevity obscures its density, particular around the Minimax algorithm itself.
-
-- Is there anything you could do to convince the group to pick this chapter?
-
-This might make for a fun, purely practical group exercise.
 
 ---
 
@@ -132,3 +86,21 @@ We might be able to implement a nifty Game of Life header for the club homepage.
 This chapter could also be a way of doing a different style of meeting.  Game of Life is the base problem used at [Code Retreats](http://coderetreat.org/) where over a day you implement a problem several times over, each time with a new constraint.  We could do something similar rather than our traditional "walk through the chapter" meeting.
 
 ---
+
+## Example proposal
+
+> **(EXAMPLE PROPOSAL) Chapter 8: Random Numbers**
+> 
+> Proposed by: Chris Patuzzo
+> 
+> - Why do you want the club to read this chapter?
+> 
+> I'm really interested in this topic and it's something I've always wondered about. How can a Computer generate random numbers when they're inherently deterministic.
+>
+> - Are there any prerequisites to be aware of?
+>
+> The chapter talks about Gödel's Incompleteness Theorem and some Complexity Theory. A background in those things might help. We might want to consider reading those chapters first.
+>
+> - Is there anything you could do to convince the group to pick this chapter?
+>
+> I'd be willing to prepare an exercise for the group to work through and I'd try implementing a random number generator myself ahead of the meeting, for discussion.
