@@ -338,5 +338,10 @@ As we slightly ran over, we held a brief retrospective in the pub:
 * Feelings were overall very positive with some saying this was one of our best meetings from The New Turing Omnibus;
 * Again, we placed a huge value on having a shepherd for the meeting;
 * As this has been come up several times now, we agreed that we should always prefer to hold meetings with one member doing some preparation (even if only watching some lectures on the topic, etc.) and, if no one is available, we flag this up as early as possible so that we can adjust our approach to the meeting;
+* In order to give shepherds as much preparation time as possible, we decided to closing voting as soon after the meeting as possible to ideally give members two weekends in which to prepare;
 * We also noted that some of our best meetings have been when we use the chapter as a springboard for a topic: almost all of Paul's materials for this meeting came from an MIT lecture and not from the book itself but it was still valuable;
 * With this in mind, we decided to relax the CfP process and our approach to the book so that we can discuss wider topics in Computation and not be afraid to go "off-book".
+
+## Thanks
+
+Thanks to Leo and Geckoboard for hosting and to Tom for commandeering the keyboard while we shouted bits of Ruby.
