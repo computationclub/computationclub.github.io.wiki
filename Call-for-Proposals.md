@@ -109,6 +109,24 @@ As mentioned, I'd put some kind of plan together with some exercises.
 
 ---
 
+**The Hindley–Milner type system**
+
+Proposed by: Tom Stuart
+
+- Why do you want the club to discuss this topic?
+
+Hindley–Milner is a very influential type system. In some sense it’s the simplest useful static type system for a functional language — it supports polymorphism without getting hopelessly complicated.
+
+- Are there any prerequisites to be aware of?
+
+It would be useful to be comfortable with functional programming, i.e. happy with the idea of first-class (and therefore higher-order) functions. Vague familiarity with language implementation details (e.g. abstract syntax trees) would help too.
+
+- Is there anything you could do to convince the group to pick this topic?
+
+If you’re interested in how type systems work in real programming languages, Hindley–Milner offers quite a lot of bang for the buck. I think a meeting would divide nicely between “let’s learn the theory” and “let’s mob-program an implementation”.
+
+---
+
 ## Example proposal
 
 > **(EXAMPLE PROPOSAL) Chapter 8: Random Numbers**
