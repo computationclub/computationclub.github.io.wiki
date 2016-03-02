@@ -91,7 +91,7 @@ As mentioned, I'd put some kind of plan together with some exercises.
 
 ---
 
-**The Hindley–Milner type system**
+~~**The Hindley–Milner type system**~~ (temporarily withdrawn, because I shepherded the last meeting)
 
 Proposed by: Tom Stuart
 
