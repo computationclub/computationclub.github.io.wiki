@@ -12,24 +12,6 @@ If you have questions or comments about this process or any of the proposals, pl
 
 ## Proposals
 
-**Chapter 5: Godel's Incompleteness Theorem**
-
-Proposed by: Tom Close
-
-- Why do you want the club to discuss this topic?
-
-There was some [exciting work](http://www.nature.com/news/paradox-at-the-heart-of-mathematics-makes-physics-problem-unanswerable-1.18983?WT.mc_id=FBK_NatureNews) that was published the other week that applied similar ideas to demonstrate that a physical property was unknowable. The idea that something can be shown to be unknowable seems pretty counter-intuitive, so it would be interesting to get some understanding of what's going on.
-
-- Are there any prerequisities to be aware of?
-
-I haven't read the chapter as I don't have the book yet. Although the maths required to formally state the theorems is very technical, the ideas behind them can be expressed informally in a way that is accessible to everyone.
-
-- Is there anything you could do to convince the group to pick this topic?
-
-I'd be happy to put some notes together on this and lead the session. It should be both interesting and topical!
-
----
-
 **Chapter 41: NP-Completeness**
 
 Proposed by: Paul Mucur
