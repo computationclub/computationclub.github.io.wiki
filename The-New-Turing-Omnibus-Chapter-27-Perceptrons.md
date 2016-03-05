@@ -1,6 +1,6 @@
 ## Preamble
 
-We began by welcoming some visiting members of the [Cambridge Programmers' Study Group](http://www.meetup.com/Cambridge-Programmers-Study-Group/) and circulating copies of the chapter and [Chris' notes](https://docs.google.com/document/d/1OXjPac6svPKT4y3YNayYN42HtTo6wAc1ifGfhxtLywg/edit?usp=sharing).
+We began by welcoming some visiting members of the [Cambridge Programmers' Study Group](http://www.meetup.com/Cambridge-Programmers-Study-Group/) and circulating copies of the chapter and [Chris' notes](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/notes/perceptrons.pdf).
 
 ## The Chapter
 

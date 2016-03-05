@@ -1,6 +1,6 @@
 ## The Chapter
 
-Murray kindly volunteered to shepherd this meeting so we began by discussing "The Big Picture" and talking through [his notes on the chapter](https://docs.google.com/document/d/1noQV5wtp85t_lD3H50eOcZaPPkTlDQ6uK7PCx02ych0/edit?usp=sharing&pref=2&pli=1).
+Murray kindly volunteered to shepherd this meeting so we began by discussing "The Big Picture" and talking through [his notes on the chapter](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/notes/public-key-cryptography.pdf).
 
 We briefly discussed the history of cryptography prior to Public Key Cryptography; in particular, the use of [frequency analysis](https://en.wikipedia.org/wiki/Frequency_analysis) to break [substitution ciphers](https://en.wikipedia.org/wiki/Substitution_cipher), recommending [Simon Singh's "The Code Book"](http://simonsingh.net/books/the-code-book/) and the historic vulnerability of key exchange.
 
