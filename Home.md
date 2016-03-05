@@ -21,6 +21,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 16: Genetic Algorithms|The New Turing Omnibus Chapter 16 Genetic Algorithms]]
 * [[Chapter 37: Public Key Cryptography|The New Turing Omnibus Chapter 37 Public Key Cryptography]]
 * [[Chapter 6: Game Trees|The New Turing Omnibus Chapter 6 Game Trees]]
+* [[Chapter 5: Gödel's Theorem|The New Turing Omnibus Chapter 5 Gödel's Theorem]]
 
 ### Elements of Computing Systems
 
