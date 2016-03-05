@@ -9,7 +9,7 @@ We began by discussing the "Big Picture" from [Tom's notes](https://raw.githubus
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-01/james-and-tom.jpg)
 
-With this context in mind, we discussed how [Kurt Gödel](https://en.wikipedia.org/wiki/Kurt_Gödel) proved Hilbert's program was impossible and the possible ramifications of this discovery.
+With this context in mind, we discussed how [Kurt Gödel](https://en.wikipedia.org/wiki/Kurt_Gödel) proved Hilbert's program was impossible and the possible ramifications of this discovery. We wondered how this related to the [halting problem](https://en.wikipedia.org/wiki/Halting_problem) and [Bertrand Russell and Alfred North Whitehead's idea of logicism](https://en.wikipedia.org/wiki/Logicism).
 
 We were careful to first understand that Gödel's findings (and Hilbert's ideas) were specifically about [formal systems](https://en.wikipedia.org/wiki/Formal_system) and James walked us through an example system from [Douglas Hofstadter's "Gödel, Escher, Bach: an Eternal Golden Braid"](https://en.wikipedia.org/wiki/Gödel,_Escher,_Bach):
 
