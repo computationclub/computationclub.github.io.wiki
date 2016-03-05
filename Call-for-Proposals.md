@@ -12,7 +12,7 @@ If you have questions or comments about this process or any of the proposals, pl
 
 ## Proposals
 
-**Chapter 41: NP-Completeness**
+### Chapter 41: NP-Completeness
 
 Proposed by: Paul Mucur
 
@@ -30,7 +30,7 @@ If we're looking for something a bit more theoretical and to clear up our occasi
 
 ---
 
-**Chapter 34: Satisfiability**
+### Chapter 34: Satisfiability
 
 Proposed by: Paul Mucur
 
@@ -48,7 +48,7 @@ As a lead up to NP-completeness, this might be a good balance between theory and
 
 ---
 
-**Chapter 44: Cellular Automata**
+### Chapter 44: Cellular Automata
 
 Proposed by: Paul Mucur
 
@@ -69,7 +69,7 @@ This chapter could also be a way of doing a different style of meeting.  Game of
 
 ---
 
-**Sentient (related to Chapter 34: Satisfiability)**
+### Sentient (related to Chapter 34: Satisfiability)
 
 Proposed by: Chris Patuzzo
 
@@ -91,7 +91,7 @@ As mentioned, I'd put some kind of plan together with some exercises.
 
 ---
 
-~~**The Hindley–Milner type system**~~ (temporarily withdrawn, because I shepherded the last meeting)
+### ~~The Hindley–Milner type system~~ (temporarily withdrawn, because I shepherded the last meeting)
 
 Proposed by: Tom Stuart
 
@@ -111,7 +111,7 @@ If you’re interested in how type systems work in real programming languages, H
 
 ## Example proposal
 
-> **(EXAMPLE PROPOSAL) Chapter 8: Random Numbers**
+> ### (EXAMPLE PROPOSAL) Chapter 8: Random Numbers
 > 
 > Proposed by: Chris Patuzzo
 > 
