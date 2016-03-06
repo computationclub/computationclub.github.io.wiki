@@ -30,7 +30,7 @@ If we're looking for something a bit more theoretical and to clear up our occasi
 
 ---
 
-### Chapter 34: Satisfiability
+### ~~Chapter 34: Satisfiability~~ (covered by Sentient below)
 
 Proposed by: Paul Mucur
 
