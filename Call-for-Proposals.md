@@ -30,24 +30,6 @@ If we're looking for something a bit more theoretical and to clear up our occasi
 
 ---
 
-### ~~Chapter 34: Satisfiability~~ (covered by Sentient below)
-
-Proposed by: Paul Mucur
-
-- Why do you want the club to discuss this topic?
-
-Mentioned in the NP-Completeness chapter as a potential prerequisite, it explores a topic that has come up in the past and looks like it combines both theory and a practical algorithm we could potentially implement.
-
-- Are there any prerequisites to be aware of?
-
-Like NP-completeness, this seems to be heavy on theory and a little predicate logic but the discussion of the Davis-Putnam algorithm might give us something practical to enhance our understanding.
-
-- Is there anything you could do to convince the group to pick this topic?
-
-As a lead up to NP-completeness, this might be a good balance between theory and practice.
-
----
-
 ### Chapter 44: Cellular Automata
 
 Proposed by: Paul Mucur
@@ -66,28 +48,6 @@ We might be able to implement a nifty Game of Life header for the club homepage.
 
 [Addition by Murray Steele]
 This chapter could also be a way of doing a different style of meeting.  Game of Life is the base problem used at [Code Retreats](http://coderetreat.org/) where over a day you implement a problem several times over, each time with a new constraint.  We could do something similar rather than our traditional "walk through the chapter" meeting.
-
----
-
-### Sentient (related to Chapter 34: Satisfiability)
-
-Proposed by: Chris Patuzzo
-
-- Why do you want the club to discuss this topic?
-
-For those who don't know, I've been working on an experimental programming language that "compiles" into an instance of the Boolean Satisfiability Problem. I occasionally update the club on where this is at, but I'm aware this is usually lacking in context and comes across as inane ramblings on my part!
-
-Therefore, I'd like to propose a structured meeting in which I will explain what I've been building in a practical, hands on session. We can go through what SAT is and how to represent problems in SAT. We could have a go at introducing an abstraction that unties us from the strict input a SAT solver expects and allows us to represent a problem in a (slightly) more convenient way.
-
-Finally, we could look through some of the code I've written as you laugh at my JavaScript.
-
-- Are there any prerequisites to be aware of?
-
-You should be fluent in [Sentient Machine Code, Version 1.0](https://github.com/tuzz/sentient.js/blob/gh-pages/spec/sentient/compiler/level1Compiler/codeWriterSpec.js#L122-L139) before attending. (Not really!)
-
-- Is there anything you could do to convince the group to pick this topic?
-
-As mentioned, I'd put some kind of plan together with some exercises.
 
 ---
 
