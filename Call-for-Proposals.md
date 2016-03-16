@@ -85,7 +85,7 @@ You'd probably need to have attended the initial Sentient meeting for some conte
 
 Think up some weird and wonderful problems to solve.
 
-**Note:** If someone is keen, I'm happy to step aside and let someone else think up some problems, etc.
+**Note:** If someone is keen, I'm happy to step aside and let someone else think up some problems. Now that we know what sorts of things it can do, it doesn't necessarily have to be me steering the ship.
 
 ---
 
