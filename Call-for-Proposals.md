@@ -69,6 +69,26 @@ If you’re interested in how type systems work in real programming languages, H
 
 ---
 
+### ~~Sentient, Practical Session~~ (temporarily withdrawn, because I'm burnt out)
+
+Proposed by: Chris Patuzzo
+
+- Why do you want the club to discuss this topic?
+
+We've now learned what Sentient is from a theoretical standpoint and we've been introduced to its syntax. There seemed to be some interest at the end of the meeting to look at solving some problems for ourselves. Perhaps something hands on where we can work in groups.
+
+- Are there any prerequisites to be aware of?
+
+You'd probably need to have attended the initial Sentient meeting for some context.
+
+- Is there anything you could do to convince the group to pick this topic?
+
+Think up some weird and wonderful problems to solve.
+
+**Note:** If someone is keen, I'm happy to step aside and let someone else think up some problems, etc.
+
+---
+
 ## Example proposal
 
 > ### (EXAMPLE PROPOSAL) Chapter 8: Random Numbers
