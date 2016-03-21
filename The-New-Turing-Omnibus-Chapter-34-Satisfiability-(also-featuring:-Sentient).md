@@ -17,6 +17,8 @@ solving these problems is by turning them into a boolean satisifiability problem
 and solving that instead. Chris has been building a programming language that
 compiles down to SAT.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/tom-and-chris.jpg)
+
 This meeting is about two things:
 
 1) The chapter, which is about the boolean satisfiability problem
@@ -60,6 +62,7 @@ which does not satisfy the formula and `x1, x2, x3, x4 = false, true, true, true
 which does.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/graph-colouring.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/graph-colouring-2.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/reduction.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/subset-sum.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/subset-sum-source.jpg)
@@ -67,6 +70,7 @@ which does.
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/three-colour-source.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/execution-model.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/stack.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/stack-2.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/arithmetic.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/exercise.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/exercise-solution.jpg)
