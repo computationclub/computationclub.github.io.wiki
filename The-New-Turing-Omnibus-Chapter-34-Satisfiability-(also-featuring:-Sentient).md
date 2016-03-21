@@ -1,25 +1,13 @@
-## Preamble
-
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/everyone-1.jpg)
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/everyone-2.jpg)
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/cnf.jpg)
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/graph-colouring.jpg)
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/reduction.jpg)
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/subset-sum.jpg)
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/subset-sum-source.jpg)
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/three-colour.jpg)
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/three-colour-source.jpg)
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/execution-model.jpg)
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/stack.jpg)
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/arithmetic.jpg)
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/exercise.jpg)
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/exercise-solution.jpg)
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/dimacs.jpg)
+
+## Preamble
 
 We welcomed lots of new faces to the club and struggled to make space for the
 20+ people who showed up. We distributed multi-coloured copies of the
 [notes](https://docs.google.com/document/d/1ZgHZgZe6MsAPzgCIPEJVJEdTMVccdl0YDi2gCEyW1dw).
 After an incredibly efficient round of everyone's names, we were ready to begin.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/everyone-2.jpg)
 
 ## Setting the scene
 
@@ -51,6 +39,8 @@ the book and talked about it using the whiteboard.
 
 > Add image here
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/cnf.jpg)
+
 Chris explained that a satisfiability problem is a boolean formula made up of
 some variables. These variables are ORed together and they are arranged into
 clauses that are ANDed together. This is called a 'product of sums'.
@@ -68,3 +58,16 @@ structure.
 We talked through the assignment of `x1, x2, x3, x4 = true, true, true, true`
 which does not satisfy the formula and `x1, x2, x3, x4 = false, true, true, true`
 which does.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/graph-colouring.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/reduction.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/subset-sum.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/subset-sum-source.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/three-colour.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/three-colour-source.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/execution-model.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/stack.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/arithmetic.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/exercise.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/exercise-solution.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/dimacs.jpg)
