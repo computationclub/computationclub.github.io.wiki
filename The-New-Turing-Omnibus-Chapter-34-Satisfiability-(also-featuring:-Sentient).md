@@ -1,5 +1,21 @@
 ## Preamble
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/everyone-1.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/everyone-2.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/cnf.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/graph-colouring.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/reduction.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/subset-sum.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/subset-sum-source.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/three-colour.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/three-colour-source.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/execution-model.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/stack.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/arithmetic.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/exercise.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/exercise-solution.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/dimacs.jpg)
+
 We welcomed lots of new faces to the club and struggled to make space for the
 20+ people who showed up. We distributed multi-coloured copies of the
 [notes](https://docs.google.com/document/d/1ZgHZgZe6MsAPzgCIPEJVJEdTMVccdl0YDi2gCEyW1dw).
