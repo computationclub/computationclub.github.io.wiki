@@ -134,4 +134,4 @@ We ended the meeting by squeezing in solutions to the first two exercises and th
 
 ## Thanks
 
-Thanks to Dan and Geckoboard for hosting and, of course, to Chris for the enormous effort he has both put into Sentient and into preparation for this meeting.
+Thanks to Dan and Geckoboard for hosting, Joel for organising the meeting and, of course, to Chris for the enormous effort he has both put into Sentient and into preparation for this meeting.
