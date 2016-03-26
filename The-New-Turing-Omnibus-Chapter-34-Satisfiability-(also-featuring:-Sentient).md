@@ -20,8 +20,8 @@ and using established techniques such as the [DPLL algorithm](https://en.wikiped
 
 This meeting centred around two main topics:
 
-1) The chapter, which is about the boolean satisfiability problem
-2) Sentient, which is the programming language Chris has been building
+1. The chapter, which is about the boolean satisfiability problem
+2. Sentient, which is the programming language Chris has been building
 
 ## What even is a SAT?
 
