@@ -4,7 +4,7 @@
 
 We welcomed lots of new faces to the club and struggled to make space for the
 20+ people who showed up. We distributed multi-coloured copies of the
-[notes](https://docs.google.com/document/d/1ZgHZgZe6MsAPzgCIPEJVJEdTMVccdl0YDi2gCEyW1dw).
+[notes](https://github.com/computationclub/computationclub.github.io/wiki/notes/sat-and-sentient.pdf).
 After an incredibly efficient round of everyone's names, we were ready to begin.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-03-15/everyone-2.jpg)
