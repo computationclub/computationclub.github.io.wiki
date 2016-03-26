@@ -33,7 +33,7 @@ the book and talked about it using the whiteboard.
 
 Chris explained that a satisfiability problem is a boolean formula made up of
 some variables. Typically, these variables are ORed together and arranged into
-clauses that are ANDed together. This is called a 'product of sums' or [conjunctive normal form](https://en.wikipedia.org/wiki/Conjunctive_normal_form) (also known as CNF).
+clauses that are ANDed together. This is called a "product of sums" or [conjunctive normal form](https://en.wikipedia.org/wiki/Conjunctive_normal_form) (also known as CNF).
 
 The goal is to find a set of true / false assignments for these variables that
 make the formula true. If a set of values exists (even if you don't know the exact values), this problem is said to be _satisfiable_.
@@ -44,14 +44,14 @@ which does.
 
 We discussed whether these satisfiability problems _had_ to be in conjunctive normal form to be a SAT problem but any boolean expression can be used, it's just that CNF is the standard format of expressions used as inputs to SAT solvers.
 
-> Q: Can any boolean expression be turned into this form?
+> Q: Can any boolean expression be turned into this form?  
 > A: Yes. That's a good point. A product of sums is quite a strict form. If you
 want to use anything richer, you have to figure out how to turn it into this
 structure.
 
 _Every_ boolean expression can be converted into CNF using rules of [logical equivalence](https://en.wikipedia.org/wiki/Logical_equivalence) such as [De Morgan's laws](https://en.wikipedia.org/wiki/De_Morgan%27s_laws).
 
-> Q: Can you convert any problem into SAT?
+> Q: Can you convert any problem into SAT?  
 > A: Probably not – the types of problem you can convert into SAT are decision
 problems. These are problems where you're looking for a yes / no answer.
 However, SAT is a little bit unique in that it does something constructive. It
