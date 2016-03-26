@@ -135,3 +135,7 @@ We ended the meeting by squeezing in solutions to the first two exercises and th
 ## Thanks
 
 Thanks to Dan and Geckoboard for hosting, Joel for organising the meeting and, of course, to Chris for the enormous effort he has both put into Sentient and into preparation for this meeting.
+
+## Post-meeting follow-up
+
+Following the meeting, Paul built [an implementation of ISBN-10s and ISBN-13s in Sentient](https://github.com/mudge/sentient-isbn) which can both convert and recover lost information from both formats of book identifiers.
