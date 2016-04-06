@@ -4,7 +4,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - 2: Finite Automata
 - 3: Systems of Logic
 - 4: Simulation
-- 5: Godel's Theorem
+- [[5: Godel's Theorem|The New Turing Omnibus Chapter 5 Gödel's Theorem]]
 - [[6: Game Trees|The-New-Turing-Omnibus-Chapter-6-Game-Trees]]
 - 7: The Chomsky Hierarchy
 - [[8: Random Numbers|The-New-Turing-Omnibus-Chapter-8-Random-Numbers]]
@@ -33,17 +33,17 @@ Here is a list of chapters in the New Turing Omnibus:
 - 31: Turing Machines
 - 32: The Fast Fourier Transform
 - 33: Analog Computing
-- 34: Satisfiability
+- [[34: Satisfiability|The New Turing Omnibus Chapter 34 Satisfiability (also featuring: Sentient)]]
 - [[35: Sequential Sorting|The-New-Turing-Omnibus-Chapter-35-Sequential-Sorting]]
 - 36: Neural Networks That Learn
 - [[37: Public Key Cryptography|The-New-Turing-Omnibus-Chapter-37-Public-Key-Cryptography]]
-- 38: Sequential Cirucits
-- 39: Noncomputerable Functions
+- 38: Sequential Circcits
+- 39: Noncomputable Functions
 - 40: Heaps and Merges
 - 41: NP-Completeness
 - 42: Number Systems for Computing
 - 43: Storage by Hashing
-- 44: Cellular Automata
+- [[44: Cellular Automata|The New Turing Omnibus Chapter 44 Cellular Automata]]
 - 45: Cook's Theorem
 - 46: Self-Replicating Computers
 - 47: Storing Images
