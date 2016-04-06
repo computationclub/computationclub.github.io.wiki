@@ -16,6 +16,8 @@ After 20 minutes of typing it was clear each pair was invested in getting furthe
 
 As we were close to the end of the meeting we decided 40 minutes for the session was enough so we stopped the coding and let each pair describe their implementation and constraint.  As it turns out most pairs chose a programming constraint, either "no arrays" or "no conditionals".  Hearing about the different approaches each team took to working around the same constraints gave us plenty of food for thought.
 
+You can find our implementations [in this repo](https://github.com/computationclub/game-of-life)
+
 We also had time for a quick retro about the code retreat process.  Many pairs found that they spent a lot of time getting the infrastructure of the game out of the way before they could focus on the logic of the game where they could really embrace (or avoid) their constraint.  We wondered if a test harness or incomplete implementation would have helped, or if these would have just acted as external constraints (e.g. that you had to use tests, or had to use the language they were written in).
 
 ## Thanks
