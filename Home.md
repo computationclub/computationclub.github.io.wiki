@@ -23,6 +23,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 6: Game Trees|The New Turing Omnibus Chapter 6 Game Trees]]
 * [[Chapter 5: Gödel's Theorem|The New Turing Omnibus Chapter 5 Gödel's Theorem]]
 * [[Chapter 34: Satisfiability (also featuring: Sentient)|The New Turing Omnibus Chapter 34 Satisfiability (also featuring: Sentient)]]
+* [[Chapter 44: Cellular Automata|The New Turing Omnibus Chapter 44 Cellular Automata]]
 
 
 ### Elements of Computing Systems
