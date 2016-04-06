@@ -30,27 +30,6 @@ If we're looking for something a bit more theoretical and to clear up our occasi
 
 ---
 
-### Chapter 44: Cellular Automata
-
-Proposed by: Paul Mucur
-
-- Why do you want the club to discuss this topic?
-
-We have an interactive cellular automaton on our homepage (and Tom covered them in [his book](http://computationbook.com/)) and many members seem familiar with the Game of Life but I've not implemented it myself and would be interested in exploring different algorithms (not necessarily given in the chapter) such as [Hashlife](https://en.wikipedia.org/wiki/Hashlife) and this would seem an important prerequisite.
-
-- Are there any prerequisites to be aware of?
-
-Not that I can see beyond reading pseudocode.
-
-- Is there anything you could do to convince the group to pick this topic?
-
-We might be able to implement a nifty Game of Life header for the club homepage.
-
-[Addition by Murray Steele]
-This chapter could also be a way of doing a different style of meeting.  Game of Life is the base problem used at [Code Retreats](http://coderetreat.org/) where over a day you implement a problem several times over, each time with a new constraint.  We could do something similar rather than our traditional "walk through the chapter" meeting.
-
----
-
 ### ~~The Hindley–Milner type system~~ (temporarily withdrawn, because I shepherded the last meeting)
 
 Proposed by: Tom Stuart
