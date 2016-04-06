@@ -30,6 +30,26 @@ If we're looking for something a bit more theoretical and to clear up our occasi
 
 ---
 
+### Introduction to JavaScript Canvas
+
+Proposed by: Chris P
+
+- Why do you want the club to discuss this topic?
+
+Joel suggested I put forward a proposal to explain some of the basics of drawing to a canvas. A few of us have used a canvas for mini projects that we've shared with the club. It's much easier to visit a web page to see what someone's been up to than to compile and run something that may not be in a language you know.
+
+I'd probably appreciate some help with this if this proposal is chosen as I don't claim to be very good at canvas or JavaScript, for that matter. This is evident in my questionable use of canvas to draw some arrows and boxes [here](http://tuzz.github.io/sentient.js/examples/executionModel/).
+
+- Are there any prerequisites to be aware of?
+
+A basic understanding of JavaScript would certainly help.
+
+- Is there anything you could do to convince the group to pick this topic?
+
+I could tease people [with](http://tuzz.github.io/new-turing-omnibus/27-perceptrons/index.html?animation=clouds) [some](http://tuzz.github.io/cellular-automata/) [flashy](http://tuzz.github.io/new-turing-omnibus/9-mathematical-research/index.html) [visuals](http://tuzz.github.io/new-turing-omnibus/16-genetic-algorithms/index.html).
+
+---
+
 ### ~~The Hindley–Milner type system~~ (temporarily withdrawn, because I shepherded the last meeting)
 
 Proposed by: Tom Stuart
