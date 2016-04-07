@@ -50,6 +50,24 @@ I could tease people [with](http://tuzz.github.io/new-turing-omnibus/27-perceptr
 
 ---
 
+### Chapter 47: Storing Images
+
+Proposed by: Michael Bruce
+
+- Why do you want the club to discuss this topic?
+
+This looks like a topic with good practical potential, there's room to explore different formats and approaches of image storage; Bitmap vs. vectors, postscript, image compression. I don't think this is directly related to the other topics covered so far and could be a nice way of branching out into other parts of the book like Shannon's/Information theory and text compression.
+
+- Are there any prerequisites to be aware of?
+
+Quad trees is the central idea of storing images that the chapter covers. It's not complex and can be summarised in notes for those who are not familiar.
+
+- Is there anything you could do to convince the group to pick this topic?
+
+Surprise everyone with some stored images I found on the internet. This topic is a good excuse to do some programming.
+
+---
+
 ### ~~The Hindley–Milner type system~~ (temporarily withdrawn, because I shepherded the last meeting)
 
 Proposed by: Tom Stuart
