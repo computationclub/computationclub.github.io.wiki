@@ -1,6 +1,12 @@
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-04-05/everyone.jpg)
+
 ## Practical evening
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-04-05/bread.jpg)
+
 As [Conway's Game of Life](http://www.conwaylife.com/) is the exercise suggested for use during a [Code retreat](http://coderetreat.org/) we ran this meeting as a practical event.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-04-05/challenge.jpg)
 
 First we talked through what cellular automata are and why they are interesting to give everyone a introduction to the topic if they hadn't read the chapter.  During this we mentioned [the "Simulating the World (In Emoji)" blog post by Nicky Case](http://ncase.me/simulating/) and the recent discovery of [a new kind of "spaceship"](https://niginsblog.wordpress.com/2016/03/07/new-spaceship-speed-in-conways-game-of-life/).
 
@@ -18,7 +24,19 @@ As we were close to the end of the meeting we decided 40 minutes for the session
 
 You can find our implementations [in this repo](https://github.com/computationclub/game-of-life).
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-04-05/team-data-structure.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-04-05/joel.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-04-05/chris-james-murray.jpg)
+
 We also had time for a quick retro about the code retreat process.  Many pairs found that they spent a lot of time getting the infrastructure of the game out of the way before they could focus on the logic of the game where they could really embrace (or avoid) their constraint.  We wondered if a test harness or incomplete implementation would have helped, or if these would have just acted as external constraints (e.g. that you had to use tests, or had to use the language they were written in).
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-04-05/team-rust.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-04-05/rust-life.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-04-05/rust-life-closeup.jpg)
 
 ## Thanks
 
