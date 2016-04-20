@@ -14,6 +14,7 @@
   * [[Chapter 5: Gödel's Theorem|The New Turing Omnibus Chapter 5 Gödel's Theorem]]
   * [[Chapter 34: Satisfiability (also featuring: Sentient)|The New Turing Omnibus Chapter 34 Satisfiability (also featuring: Sentient)]]
   * [[Chapter 44: Cellular Automata|The New Turing Omnibus Chapter 44 Cellular Automata]]
+  * [[Chapter 47: Storing Images|The New Turing Omnibus Chapter 47 Storing Images]]
 * Elements of Computing Systems
   * [Chapter 1](https://groups.google.com/forum/#!msg/london-computation-club/oiTVvGynzYs/sHX7SRVXy3IJ)
   * [[Chapter 2|Elements of Computing Systems Chapter 2]]
