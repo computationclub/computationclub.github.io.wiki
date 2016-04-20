@@ -5,6 +5,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Home]]
 * [[Call for Proposals]]
 * [[Things to read or do next]]
+* [[Meeting checklist]]
 
 ## Books
 
@@ -24,7 +25,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 5: Gödel's Theorem|The New Turing Omnibus Chapter 5 Gödel's Theorem]]
 * [[Chapter 34: Satisfiability (also featuring: Sentient)|The New Turing Omnibus Chapter 34 Satisfiability (also featuring: Sentient)]]
 * [[Chapter 44: Cellular Automata|The New Turing Omnibus Chapter 44 Cellular Automata]]
-
+* [[Chapter 47: Storing Images|The New Turing Omnibus Chapter 47 Storing Images]]
 
 ### Elements of Computing Systems
 
