@@ -46,7 +46,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - [[44: Cellular Automata|The New Turing Omnibus Chapter 44 Cellular Automata]]
 - 45: Cook's Theorem
 - 46: Self-Replicating Computers
-- 47: Storing Images
+- [[47: Storing Images|The New Turing Omnibus Chapter 47 Storing Images]]
 - 48: The SCRAM
 - 49: Shannon's Theory
 - 50: Detecting Primes
