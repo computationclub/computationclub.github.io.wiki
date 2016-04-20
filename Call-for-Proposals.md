@@ -56,6 +56,7 @@ If you have questions or comments about this process or any of the proposals, pl
   * Chapter 53: Disk Operating Systems
   * Chapter 54: NP-Complete Problems
   * Chapter 55: Iteration and Recursion
+    * Murray Steele: I haven't read this, and I don't know if we'd need to cover Chapter 24 first to bring everyone up to speed, but the idea that recursive algorithms can (always?) be re-written as an iterative one is something that I "know" but have no real understanding of.  I don't know if there's a mechanical process for doing it, or if you just have to squint at the problem long enough or what.  The chapter uses Towers of Hanoi to explore this idea and I think we could read it and then program (as a mob, or in groups) both flavours of solution to see what we learn about that process.
   * Chapter 56: VLSI Computers
   * Chapter 57: Linear Programming
   * Chapter 59: The Halting Problem
