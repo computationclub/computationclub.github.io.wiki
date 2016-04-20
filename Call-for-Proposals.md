@@ -12,6 +12,9 @@ If you have questions or comments about this process or any of the proposals, pl
 
 ## Proposals
 
+
+* *Multitouch gesture algorithms*
+  * **Alex S:** I recently managed to get my [Fingerworks Keyboard](http://ergocanada.com/products/keyboards/fingerworks_lp.html) working again by liberal application of mallet, and I was thinking about how I could use two of the [new magic trackpads](https://sixcolors.com/post/2015/10/apple-magic-trackpad-2-review/) which are very large, to make a keyboard like the touchstream. Is learning about multitouch gesture recognition algorithms of interest to anyone?
 * **The New Turing Omnibus**
   * Chapter 1: Algorithms
   * Chapter 2: Finite Automata
@@ -82,7 +85,3 @@ If you have questions or comments about this process or any of the proposals, pl
   * Chapter 64: Logic Programming
   * Chapter 65: Relational Data Bases
   * Chapter 66: Church's Thesis
-
-**Multitouch gesture algorithms**
-
-I recently managed to get my [Fingerworks Keyboard](http://ergocanada.com/products/keyboards/fingerworks_lp.html) working again by liberal application of mallet, and I was thinking about how I could use two of the [new magic trackpads](https://sixcolors.com/post/2015/10/apple-magic-trackpad-2-review/) which are very large, to make a keyboard like the touchstream. Is learning about multitouch gesture recognition algorithms of interest to anyone?
