@@ -14,7 +14,11 @@ TBC
 
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-04-19/cat.jpg)
 
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-04-19/catshead.jpg)
+
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-04-19/cats.jpg)
+
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-04-19/cats2.jpg)
 
 ## Show & Tell
 
