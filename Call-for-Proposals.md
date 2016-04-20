@@ -12,12 +12,6 @@ If you have questions or comments about this process or any of the proposals, pl
 
 ## Proposals
 
-* **Introduction to JavaScript Canvas (proposed by Chris P)**
-
-  Joel suggested I put forward a proposal to explain some of the basics of drawing to a canvas. A few of us have used a canvas for mini projects that we've shared with the club. It's much easier to visit a web page to see what someone's been up to than to compile and run something that may not be in a language you know.
-
-  I'd probably appreciate some help with this if this proposal is chosen as I don't claim to be very good at canvas or JavaScript, for that matter. This is evident in my questionable use of canvas to draw some arrows and boxes [here](http://tuzz.github.io/sentient.js/examples/executionModel/).
-
 * **Chapters from The New Turing Omnibus**
   * 1: Algorithms
   * 2: Finite Automata
