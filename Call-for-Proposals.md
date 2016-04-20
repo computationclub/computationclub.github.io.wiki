@@ -19,7 +19,7 @@ If you have questions or comments about this process or any of the proposals, pl
   * 4: Simulation
   * 7: The Chomsky Hierarchy
   * 10: Program Correctness
-  * 12: Error-Corecting Codes
+  * 12: Error-Correcting Codes
   * 13: Boolean Logic
   * 14: Regular Languages
   * 15: Time and Space Complexity
