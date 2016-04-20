@@ -11,7 +11,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - [[9: Mathematical Research|The-New-Turing-Omnibus-Chapter-9-Mathematical-Research]]
 - 10: Program Correctness
 - [[11: Search Trees|The-New-Turing-Omnibus-Chapter-11-Search-Trees]]
-- 12: Error-Corecting Codes
+- 12: Error-Correcting Codes
 - 13: Boolean Logic
 - 14: Regular Languages
 - 15: Time and Space Complexity
@@ -37,7 +37,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - [[35: Sequential Sorting|The-New-Turing-Omnibus-Chapter-35-Sequential-Sorting]]
 - 36: Neural Networks That Learn
 - [[37: Public Key Cryptography|The-New-Turing-Omnibus-Chapter-37-Public-Key-Cryptography]]
-- 38: Sequential Circcits
+- 38: Sequential Circuits
 - 39: Noncomputable Functions
 - 40: Heaps and Merges
 - 41: NP-Completeness
