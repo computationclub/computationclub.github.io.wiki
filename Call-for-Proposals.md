@@ -12,57 +12,57 @@ If you have questions or comments about this process or any of the proposals, pl
 
 ## Proposals
 
-* **Chapters from The New Turing Omnibus**
-  * 1: Algorithms
-  * 2: Finite Automata
-  * 3: Systems of Logic
-  * 4: Simulation
-  * 7: The Chomsky Hierarchy
-  * 10: Program Correctness
-  * 12: Error-Correcting Codes
-  * 13: Boolean Logic
-  * 14: Regular Languages
-  * 15: Time and Space Complexity
-  * 17: The Random Access Machine
-  * 18: Spline Curves
-  * 19: Computer Vision
-  * 20: Karnaugh Maps
-  * 21: The Newton-Raphson Method
-  * 22: Minimum Spanning Trees
-  * 23: Generative Grammars
-  * 24: Recursion
-  * 25: Fast Multiplication
-  * 26: Nondeterminism
-  * 28: Encoders and Multiplexers
-  * 29: CAT Scanning
-  * 30: The Partition Problem
-  * 31: Turing Machines
-  * 32: The Fast Fourier Transform
-  * 33: Analog Computing
-  * 36: Neural Networks That Learn
-  * 38: Sequential Circuits
-  * 39: Noncomputable Functions
-  * 40: Heaps and Merges
-  * 41: NP-Completeness
-  * 42: Number Systems for Computing
-  * 43: Storage by Hashing
-  * 45: Cook's Theorem
-  * 46: Self-Replicating Computers
-  * 48: The SCRAM
-  * 49: Shannon's Theory
-  * 50: Detecting Primes
-  * 51: Universal Turing Machines
-  * 52: Text Compression
-  * 53: Disk Operating Systems
-  * 54: NP-Complete Problems
-  * 55: Iteration and Recursion
-  * 56: VLSI Computers
-  * 57: Linear Programming
-  * 59: The Halting Problem
-  * 60: Computer Viruses
-  * 61: Searching Strings
-  * 62: Parallel Computing
-  * 63: The Word Problem
-  * 64: Logic Programming
-  * 65: Relational Data Bases
-  * 66: Church's Thesis
+* **The New Turing Omnibus**
+  * Chapter 1: Algorithms
+  * Chapter 2: Finite Automata
+  * Chapter 3: Systems of Logic
+  * Chapter 4: Simulation
+  * Chapter 7: The Chomsky Hierarchy
+  * Chapter 10: Program Correctness
+  * Chapter 12: Error-Correcting Codes
+  * Chapter 13: Boolean Logic
+  * Chapter 14: Regular Languages
+  * Chapter 15: Time and Space Complexity
+  * Chapter 17: The Random Access Machine
+  * Chapter 18: Spline Curves
+  * Chapter 19: Computer Vision
+  * Chapter 20: Karnaugh Maps
+  * Chapter 21: The Newton-Raphson Method
+  * Chapter 22: Minimum Spanning Trees
+  * Chapter 23: Generative Grammars
+  * Chapter 24: Recursion
+  * Chapter 25: Fast Multiplication
+  * Chapter 26: Nondeterminism
+  * Chapter 28: Encoders and Multiplexers
+  * Chapter 29: CAT Scanning
+  * Chapter 30: The Partition Problem
+  * Chapter 31: Turing Machines
+  * Chapter 32: The Fast Fourier Transform
+  * Chapter 33: Analog Computing
+  * Chapter 36: Neural Networks That Learn
+  * Chapter 38: Sequential Circuits
+  * Chapter 39: Noncomputable Functions
+  * Chapter 40: Heaps and Merges
+  * Chapter 41: NP-Completeness
+  * Chapter 42: Number Systems for Computing
+  * Chapter 43: Storage by Hashing
+  * Chapter 45: Cook's Theorem
+  * Chapter 46: Self-Replicating Computers
+  * Chapter 48: The SCRAM
+  * Chapter 49: Shannon's Theory
+  * Chapter 50: Detecting Primes
+  * Chapter 51: Universal Turing Machines
+  * Chapter 52: Text Compression
+  * Chapter 53: Disk Operating Systems
+  * Chapter 54: NP-Complete Problems
+  * Chapter 55: Iteration and Recursion
+  * Chapter 56: VLSI Computers
+  * Chapter 57: Linear Programming
+  * Chapter 59: The Halting Problem
+  * Chapter 60: Computer Viruses
+  * Chapter 61: Searching Strings
+  * Chapter 62: Parallel Computing
+  * Chapter 63: The Word Problem
+  * Chapter 64: Logic Programming
+  * Chapter 65: Relational Data Bases
+  * Chapter 66: Church's Thesis
