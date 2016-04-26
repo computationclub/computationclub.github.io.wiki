@@ -2,9 +2,15 @@
 
 ## The Chapter
 
-TBC
+We began the meeting by welcoming everyone and sharing copies of the chapter. Mike had kindly volunteered to shepherd this meeting and kicked off proceedings by asking how everyone had found the chapter.
 
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-04-19/mike.jpg)
+
+The [quadtree](https://en.wikipedia.org/wiki/Quadtree) data structure was new to some of us and we briefly touched on the power of it as an abstraction over images: affording operations such as scaling, rotation and translation due to its design.
+
+We wondered how the technique might apply to coloured images (rather than the entirely monochromatic examples given in the chapter) and how the difficulty of image operations compared with the manipulation of a raw bitmap.
+
+With everyone confident that we understood the concept, we decided to mob program a solution in Ruby, concentrating on getting to a point where we could explore image operations rather than converting images (as "[Encoding images as Quad Trees with Paul Battley](http://peertopeer.io/videos/7-paul-battley/)" already covers that).
 
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-04-19/quadtree.jpg)
 
