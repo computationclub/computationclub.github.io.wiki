@@ -9,6 +9,7 @@
 # Show & Tell
 
 * Leo's [visualisation of the Hadamard matrix](http://leocassarani.github.io/error-correcting-codes/)
+* Leo's [Reed-Muller encoder/decoder](https://github.com/leocassarani/error-correcting-codes)
 * Leo's [noisy](https://github.com/leocassarani/noisy): "a command-line utility that injects a customisable amount of random noise into a stream of bytes coming from standard input"
   ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/noisy.jpg)
 * James' [noise-proxy](https://github.com/jcoglan/noise_proxy): "a TCP proxy with configurable noise in both directions"
