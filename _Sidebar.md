@@ -15,6 +15,7 @@
   * [[Chapter 34: Satisfiability (also featuring: Sentient)|The New Turing Omnibus Chapter 34 Satisfiability (also featuring: Sentient)]]
   * [[Chapter 44: Cellular Automata|The New Turing Omnibus Chapter 44 Cellular Automata]]
   * [[Chapter 47: Storing Images|The New Turing Omnibus Chapter 47 Storing Images]]
+  * [[Chapter 12: Error-Correcting Codes|The New Turing Omnibus Chapter 12 Error-Correcting Codes]]
 * Elements of Computing Systems
   * [Chapter 1](https://groups.google.com/forum/#!msg/london-computation-club/oiTVvGynzYs/sHX7SRVXy3IJ)
   * [[Chapter 2|Elements of Computing Systems Chapter 2]]
