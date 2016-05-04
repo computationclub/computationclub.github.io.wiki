@@ -22,8 +22,6 @@ If you have questions or comments about this process or any of the proposals, pl
   * Chapter 4: Simulation
   * Chapter 7: The Chomsky Hierarchy
   * Chapter 10: Program Correctness
-  * Chapter 12: Error-Correcting Codes
-    * **Chris P:** I think this would be a fun chapter. I'd be keen to try and simulate a noisy channel and do some ECC to recover all of the information from that.
   * Chapter 13: Boolean Logic
   * Chapter 14: Regular Languages
   * Chapter 15: Time and Space Complexity
