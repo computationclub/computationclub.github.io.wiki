@@ -4,17 +4,31 @@
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/bread.jpg)
 
+Leo explains the [Hadamard matrix](https://en.wikipedia.org/wiki/Hadamard_matrix) and how to build successive ones from H<sub>1</sub> using the [Cartesian product](https://en.wikipedia.org/wiki/Cartesian_product):
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/cartesian-product.jpg)
 
+Leo explains why the Hadamard matrix is particularly well-suited for picking code words for use in error correction as each row has a large difference between all others:
+ 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/error-correction.jpg)
+
+Leo demonstrates [his browser-based visualisation of various Hadamard matrices](http://leocassarani.github.io/error-correcting-codes/):
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/hadamard.jpg)
 
+We then used the H<sub>3</sub> Hadamard matrix to pick a message (the number 5) and flip one bit and attempt to recover it.
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/leo-pointing-at-things.jpg)
+
+We counted the number of errors between our corrupted message and each row to determine the correct code:
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/hadamard-matrix.jpg)
 
+Leo explaining how many errors various Hadamard matrices can tolerate:
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/scoring.jpg)
+
+Our attempt to generate a matrix for 6-bit words:
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/maximum-error.jpg)
 
