@@ -12,6 +12,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - 10: Program Correctness
 - [[11: Search Trees|The-New-Turing-Omnibus-Chapter-11-Search-Trees]]
 - 12: Error-Correcting Codes
+- [[12: Error-Correcting Codes|The New Turing Omnibus Chapter 12 Error-Correcting Codes]]
 - 13: Boolean Logic
 - 14: Regular Languages
 - 15: Time and Space Complexity
