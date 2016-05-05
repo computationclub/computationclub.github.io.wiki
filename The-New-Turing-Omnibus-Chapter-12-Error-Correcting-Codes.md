@@ -24,17 +24,21 @@ We counted the number of errors between our corrupted message and each row to de
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/hadamard-matrix.jpg)
 
-Leo explaining how many errors various Hadamard matrices can tolerate:
-
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/scoring.jpg)
 
-Our attempt to generate a matrix for 6-bit words:
+Leo explaining how many errors various Hadamard matrices can tolerate:
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/maximum-error.jpg)
 
+Our attempt to generate a matrix for 6-bit words:
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/six-bits-wrong.jpg)
 
+Joel's proposed solution:
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/six-bits-right.jpg)
+
+James proposing a way to generate code words:
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/james.jpg)
 
