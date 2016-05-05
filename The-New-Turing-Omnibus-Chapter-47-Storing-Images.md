@@ -71,7 +71,7 @@ puts white.to_s(2)
 
 We also added this logic (and explicit `size`) to the `QuadTree` so that we could scale up an entire image.
 
-![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-04-19/catshead.jpg)
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-04-19/cathead.jpg)
 
 We achieved rotation by adding a `rotate` method to `QuadTree` which returned a new tree with its corners `rotate`d and placed in a different order (`rotate` being an identity method on `Leaf`).
 
