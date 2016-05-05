@@ -12,9 +12,48 @@ We wondered how the technique might apply to coloured images (rather than the en
 
 With everyone confident that we understood the concept, we decided to [mob program a solution in Ruby](https://github.com/computationclub/quad-trees/tree/master), concentrating on getting to a point where we could explore image operations rather than converting images (as "[Encoding images as Quad Trees with Paul Battley](http://peertopeer.io/videos/7-paul-battley/)" already covers that).
 
+Chris took to his laptop in a rare [Emacs](https://www.gnu.org/software/emacs/) sighting at the typically [Vim](http://www.vim.org/)-dominated club.
+
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-04-19/quadtree.jpg)
 
+We began by modelling a quad tree with simple Ruby objects. We debated whether to use domain terms from the chapter and how many different concepts we needed to represent: e.g. did we need separate leaves, branches and trees?
+
+We settled on:
+
+* `Leaf`: an object containing a single boolean value determining the colour of that node with the ability to represent itself as a string (we chose `#` for `true`, `.` for `false`);
+* `QuadTree`: an object with four corners (northeast, northwest, southwest and southeast) that could render itself as a string as with `Leaf`.
+
+We began with a `QuadTree` containing four `Leaf` objects and checked that it rendered itself correctly, e.g.
+
+```ruby
+white = Leaf.new(true)
+black = Leaf.new(false)
+
+puts white
+#
+
+puts black
+.
+
+tree = QuadTree.new(white, white, black, white)
+puts tree.to_s
+##
+.#
+```
+
+We then discussed how to deal with rendering nested quad trees by mapping out how the corners of different trees interleaved on the whiteboard:
+
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-04-19/lines-whiteboard.jpg)
+
+With some judicious use of Ruby's [`zip`](http://ruby-doc.org/core-2.2.0/Array.html#method-i-zip) we were able to combine `QuadTree` and `Leaf` to render successfully:
+
+```ruby
+puts QuadTree.new(tree, tree, tree, tree).to_s
+####
+.#.#
+####
+.#.#
+```
 
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-04-19/lines-code.jpg)
 
