@@ -5,6 +5,7 @@
 - [ ] Ensure someone is available to shepherd the topic at the next meeting (at least reading the chapter or some supplementary material)
 - [ ] Kick off a vote for proposals on Slack and announce it (on Slack, mailing list and Twitter)
 - [ ] Add the next meeting to the [series on Lanyrd](http://lanyrd.com/series/london-computation-club/)
+- [ ] Ask Tom Stuart to claim the newly created meeting so that he can set a custom URL
 - [ ] Double check that someone (Leo or Dan) at Geckoboard is able to host on the planned date and making other arrangements if need be
 - [ ] Close vote and announce results (on Slack, mailing list and Twitter) by end of Friday following the previous meeting, so that whoever is leading the discussion has two weekends to prepare
 - [ ] Add the next meeting to the [Computation Club website](https://github.com/computationclub/computationclub.github.io/)
