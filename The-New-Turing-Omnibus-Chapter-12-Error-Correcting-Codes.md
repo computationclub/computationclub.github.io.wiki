@@ -61,6 +61,57 @@ An early version of our Ruby program to generate solutions for the 6-bit problem
 * Tom's implementation of Hadamard matrices in Ruby
   ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/tom.jpg)
 
+```ruby
+>> hadamard_one = [[1, 1], [1, -1]]
+=> [[1, 1], [1, -1]]
+
+>> matrix = hadamard_one
+=> [
+     [1,  1],
+     [1, -1]
+   ]
+
+>> matrix = matrix.map { |row| row.map { |cell| hadamard_one.map { |one_row| one_row.map { |one_cell| one_cell * cell } } } }.flat_map { |row| row.transpose.map(&:flatten) }
+=> [
+     [1,  1,  1,  1],
+     [1, -1,  1, -1],
+     [1,  1, -1, -1],
+     [1, -1, -1,  1]
+   ]
+
+>> matrix = matrix.map { |row| row.map { |cell| hadamard_one.map { |one_row| one_row.map { |one_cell| one_cell * cell } } } }.flat_map { |row| row.transpose.map(&:flatten) }
+=> [
+     [1,  1,  1,  1,  1,  1,  1,  1],
+     [1, -1,  1, -1,  1, -1,  1, -1],
+     [1,  1, -1, -1,  1,  1, -1, -1],
+     [1, -1, -1,  1,  1, -1, -1,  1],
+     [1,  1,  1,  1, -1, -1, -1, -1],
+     [1, -1,  1, -1, -1,  1, -1,  1],
+     [1,  1, -1, -1, -1, -1,  1,  1],
+     [1, -1, -1,  1, -1,  1,  1, -1]
+   ]
+
+>> matrix = matrix.map { |row| row.map { |cell| hadamard_one.map { |one_row| one_row.map { |one_cell| one_cell * cell } } } }.flat_map { |row| row.transpose.map(&:flatten) }
+=> [
+     [1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1],
+     [1, -1,  1, -1,  1, -1,  1, -1,  1, -1,  1, -1,  1, -1,  1, -1],
+     [1,  1, -1, -1,  1,  1, -1, -1,  1,  1, -1, -1,  1,  1, -1, -1],
+     [1, -1, -1,  1,  1, -1, -1,  1,  1, -1, -1,  1,  1, -1, -1,  1],
+     [1,  1,  1,  1, -1, -1, -1, -1,  1,  1,  1,  1, -1, -1, -1, -1],
+     [1, -1,  1, -1, -1,  1, -1,  1,  1, -1,  1, -1, -1,  1, -1,  1],
+     [1,  1, -1, -1, -1, -1,  1,  1,  1,  1, -1, -1, -1, -1,  1,  1],
+     [1, -1, -1,  1, -1,  1,  1, -1,  1, -1, -1,  1, -1,  1,  1, -1],
+     [1,  1,  1,  1,  1,  1,  1,  1, -1, -1, -1, -1, -1, -1, -1, -1],
+     [1, -1,  1, -1,  1, -1,  1, -1, -1,  1, -1,  1, -1,  1, -1,  1],
+     [1,  1, -1, -1,  1,  1, -1, -1, -1, -1,  1,  1, -1, -1,  1,  1],
+     [1, -1, -1,  1,  1, -1, -1,  1, -1,  1,  1, -1, -1,  1,  1, -1],
+     [1,  1,  1,  1, -1, -1, -1, -1, -1, -1, -1, -1,  1,  1,  1,  1],
+     [1, -1,  1, -1, -1,  1, -1,  1, -1,  1, -1,  1,  1, -1,  1, -1],
+     [1,  1, -1, -1, -1, -1,  1,  1, -1, -1,  1,  1,  1,  1, -1, -1],
+     [1, -1, -1,  1, -1,  1,  1, -1, -1,  1,  1, -1,  1, -1, -1,  1]
+   ]
+```
+
 ## Thanks
 
 Thanks to Leo and Geckoboard for both hosting and shepherding the meeting, to everyone who brought snacks and to James C, Tom and Kevin for the software they wrote before the meeting.
