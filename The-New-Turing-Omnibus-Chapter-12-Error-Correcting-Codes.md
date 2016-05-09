@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/everyone.jpg)
 
-# The Chapter
+## The Chapter
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/bread.jpg)
 
@@ -48,7 +48,7 @@ An early version of our Ruby program to generate solutions for the 6-bit problem
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/detecting-strings.jpg)
 
-# Show & Tell
+## Show & Tell
 
 * Leo's [visualisation of the Hadamard matrix](http://leocassarani.github.io/error-correcting-codes/)
 * Leo's [Reed-Muller encoder/decoder](https://github.com/leocassarani/error-correcting-codes)
@@ -61,6 +61,6 @@ An early version of our Ruby program to generate solutions for the 6-bit problem
 * Tom's implementation of Hadamard matrices in Ruby
   ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/tom.jpg)
 
-# Thanks
+## Thanks
 
 Thanks to Leo and Geckoboard for both hosting and shepherding the meeting and to James C, Tom and Kevin for the software they wrote before the meeting.
