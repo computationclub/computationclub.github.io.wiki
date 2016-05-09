@@ -62,10 +62,7 @@ An early version of our Ruby program to generate solutions for the 6-bit problem
   ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/tom.jpg)
 
 ```ruby
->> hadamard_one = [[1, 1], [1, -1]]
-=> [[1, 1], [1, -1]]
-
->> matrix = hadamard_one
+>> matrix = hadamard_one = [[1, 1], [1, -1]]
 => [
      [1,  1],
      [1, -1]
