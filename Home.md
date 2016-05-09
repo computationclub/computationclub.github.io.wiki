@@ -27,6 +27,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 44: Cellular Automata|The New Turing Omnibus Chapter 44 Cellular Automata]]
 * [[Chapter 47: Storing Images|The New Turing Omnibus Chapter 47 Storing Images]]
 * [[Chapter 12: Error-Correcting Codes|The New Turing Omnibus Chapter 12 Error-Correcting Codes]]
+* [[Chapter 32: The Fast Fourier Transform|The New Turing Omnibus Chapter 32 The Fast Fourier Transform]]
 
 ### Elements of Computing Systems
 
