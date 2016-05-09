@@ -4,7 +4,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/bread.jpg)
 
-Leo explains the [Hadamard matrix](https://en.wikipedia.org/wiki/Hadamard_matrix) and how to build successive ones from H<sub>1</sub> using the [Cartesian product](https://en.wikipedia.org/wiki/Cartesian_product):
+Leo explains the [Hadamard matrix](https://en.wikipedia.org/wiki/Hadamard_matrix) and how to build successive matrices from previous ones using the [Cartesian product](https://en.wikipedia.org/wiki/Cartesian_product):
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/cartesian-product.jpg)
 
