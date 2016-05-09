@@ -44,6 +44,8 @@ James proposing a way to generate code words:
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/solution-tree.jpg)
 
+An early version of our Ruby program to generate solutions for the 6-bit problem:
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-03/detecting-strings.jpg)
 
 # Show & Tell
