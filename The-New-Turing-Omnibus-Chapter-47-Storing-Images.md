@@ -57,11 +57,13 @@ puts QuadTree.new(tree, tree, tree, tree).to_s
 
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-04-19/lines-code.jpg)
 
-We then decided to use the example image of a cat given in the book to explore scaling and rotating images through quadtree manipulation.
+As one of the benefits of quadtrees is their ability to compress images where entire quadrants are the same colour, we then tackled mixing both trees and leaves at the same time (where a leaf might be a single pixel or an entire quadrant). This introduced the notion of a tree and leaf having some given `size`.
+
+We decided to use the example image of a cat given in the book to explore this.
 
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-04-19/cat.jpg)
 
-We first explored scaling by changing how `Leaf` objects render themselves by taking an explicit `size`.
+We first explored rendering `Leaf` objects with an explicit `size`.
 
 ```ruby
 puts white.to_s(2)
@@ -69,7 +71,7 @@ puts white.to_s(2)
 ##
 ```
 
-We also added this logic (and explicit `size`) to the `QuadTree` so that we could scale up an entire image.
+We also added this logic (and explicit `size`) to the `QuadTree` so that we could render a tree with a mix of levels. This also allowed us to scale up an entire image for free by increasing the given `size`.
 
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-04-19/cathead.jpg)
 
