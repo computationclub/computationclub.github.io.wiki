@@ -63,4 +63,4 @@ An early version of our Ruby program to generate solutions for the 6-bit problem
 
 ## Thanks
 
-Thanks to Leo and Geckoboard for both hosting and shepherding the meeting and to James C, Tom and Kevin for the software they wrote before the meeting.
+Thanks to Leo and Geckoboard for both hosting and shepherding the meeting, to everyone who brought snacks and to James C, Tom and Kevin for the software they wrote before the meeting.
