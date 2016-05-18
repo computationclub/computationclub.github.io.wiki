@@ -21,3 +21,7 @@
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-05-17/dft-results.jpg)
 
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-05-17/fft-video.jpg)
+
+## References
+
+* Kalid Azad, "[An Interactive Guide To The Fourier Transform](http://betterexplained.com/articles/an-interactive-guide-to-the-fourier-transform/)"
