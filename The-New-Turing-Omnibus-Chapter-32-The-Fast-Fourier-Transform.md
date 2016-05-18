@@ -25,3 +25,4 @@
 ## References
 
 * Kalid Azad, "[An Interactive Guide To The Fourier Transform](http://betterexplained.com/articles/an-interactive-guide-to-the-fourier-transform/)"
+* Simon Xu, "[The FFT Algorithm - Simple Step by Step](https://www.youtube.com/watch?v=htCj9exbGo0)"
