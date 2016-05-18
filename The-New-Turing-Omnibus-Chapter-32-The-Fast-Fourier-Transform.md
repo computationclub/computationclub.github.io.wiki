@@ -1,3 +1,23 @@
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-05-17/everyone.jpg)
+
 ## Notes
 
 [Chris' notes](https://github.com/chrislo/new_turing_omnibus_fft/blob/master/notes.pdf).
+
+## The Chapter
+
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-05-17/images.jpg)
+
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-05-17/phase.jpg)
+
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-05-17/square-wave.jpg)
+
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-05-17/summation.jpg)
+
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-05-17/dft-equation.jpg)
+
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-05-17/dft-implementation.jpg)
+
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-05-17/dft-results.jpg)
+
+![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-05-17/fft-video.jpg)
