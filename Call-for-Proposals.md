@@ -42,9 +42,6 @@ If you have questions or comments about this process or any of the proposals, pl
   * Chapter 30: The Partition Problem
     * **Chris P:** Would be interested in this. I like discrete, well-defined problems to play with.
   * Chapter 31: Turing Machines
-  * Chapter 32: The Fast Fourier Transform
-    * **Chris P:** This chapter scares me, which is why I'd be hugely appreciative if the club muddled through it.
-    * **Paul M:** I studied this and the Fourier Transform at university as part of a "Signals & Systems" course but my memory of it is rusted beyond recognition so would be interested to revisit.
   * Chapter 33: Analog Computing
     * **Chris P:** Spaghetti Computers. Enough said.
   * Chapter 36: Neural Networks That Learn
