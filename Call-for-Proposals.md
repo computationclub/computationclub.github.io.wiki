@@ -54,8 +54,10 @@ If you have questions or comments about this process or any of the proposals, pl
     * **Paul M:** We keep using this phrase (and "NP-Hard") but I'd love to know more about it.
   * Chapter 42: Number Systems for Computing
   * Chapter 43: Storage by Hashing
+    * **Mike B:** Let's take a closer look at this often used data structure, The chapter is fairly math-lite but there's enough to keep it interesting. Knuth's AoP is referenced so it'd be a good excuse to look through it.
   * Chapter 45: Cook's Theorem
     * **Chris P:** Ties into some of my Sentient work, so would be keen to get the book's perspective (and the club's).
+    * **Mike B:** Seems fun, a closer look at SAT and the first theory to prove something NP-complete. We could cover some practical uses too such as resolving package manager dependencies. 
   * Chapter 46: Self-Replicating Computers
     * **Chris P:** This sounds fun.
   * Chapter 48: The SCRAM
