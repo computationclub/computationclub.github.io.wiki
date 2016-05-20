@@ -32,7 +32,6 @@ Here is a list of chapters in the New Turing Omnibus:
 - 29: CAT Scanning
 - 30: The Partition Problem
 - 31: Turing Machines
-- 32: The Fast Fourier Transform
 - 33: Analog Computing
 - [[34: Satisfiability|The New Turing Omnibus Chapter 34 Satisfiability (also featuring: Sentient)]]
 - [[35: Sequential Sorting|The-New-Turing-Omnibus-Chapter-35-Sequential-Sorting]]
