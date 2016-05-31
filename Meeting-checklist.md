@@ -1,5 +1,5 @@
 - [ ] Remove the proposal for the previous meeting from the [[Call for Proposals]]. CFPs that were previously proposed but have not been run yet should be left in the list
-- [ ] Remove the previous meeting’s chapter from Slack (if scanned)
+- [ ] Remove the previous meeting’s chapter from Slack (if scanned; you may need a Slack admin user to do this)
 - [ ] Encourage a write up of the previous meeting
 - [ ] Kick off a call for proposals giving people a day or so to make suggestions (announce on Slack, mailing list and Twitter. You’ll need access to the club’s buffer account for the latter - ask in Slack for help )
 - [ ] Ensure someone is available to shepherd the topic at the next meeting (at least reading the chapter or some supplementary material)
