@@ -28,6 +28,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 47: Storing Images|The New Turing Omnibus Chapter 47 Storing Images]]
 * [[Chapter 12: Error-Correcting Codes|The New Turing Omnibus Chapter 12 Error-Correcting Codes]]
 * [[Chapter 32: The Fast Fourier Transform|The New Turing Omnibus Chapter 32 The Fast Fourier Transform]]
+* [[Chapter 36: Neural Networks That Learn]]
 
 ### Elements of Computing Systems
 
