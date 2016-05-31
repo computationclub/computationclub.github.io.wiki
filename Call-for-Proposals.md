@@ -44,8 +44,6 @@ If you have questions or comments about this process or any of the proposals, pl
   * Chapter 31: Turing Machines
   * Chapter 33: Analog Computing
     * **Chris P:** Spaghetti Computers. Enough said.
-  * Chapter 36: Neural Networks That Learn
-    * **Chris P:** I've never fully understood how you teach neural networks things. Would be interested in this.
   * Chapter 38: Sequential Circuits
   * Chapter 39: Noncomputable Functions
   * Chapter 40: Heaps and Merges
