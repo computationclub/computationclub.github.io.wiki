@@ -33,21 +33,21 @@ Here you can find write-ups of our past meetings and propose topics for future o
 
 ### Elements of Computing Systems
 
-* [Chapter 1](https://groups.google.com/forum/#!msg/london-computation-club/oiTVvGynzYs/sHX7SRVXy3IJ)
-* [[Chapter 2|Elements of Computing Systems Chapter 2]]
-* [[Chapter 3|Elements of Computing Systems Chapter 3]]
-* [[Chapter 4|Elements of Computing Systems Chapter 4]]
-* [[Chapter 5|Elements of Computing Systems Chapter 5]]
+* [Chapter 1: Boolean Logic](https://groups.google.com/forum/#!msg/london-computation-club/oiTVvGynzYs/sHX7SRVXy3IJ)
+* [[Chapter 2: Boolean Arithmetic|Elements of Computing Systems Chapter 2]]
+* [[Chapter 3: Sequential Logic|Elements of Computing Systems Chapter 3]]
+* [[Chapter 4: Machine Language|Elements of Computing Systems Chapter 4]]
+* [[Chapter 5: Computer Architecture|Elements of Computing Systems Chapter 5]]
 * [[Chapter 5b|Elements of Computing Systems Chapter 5b]]
-* [[Chapter 6|Elements of Computing Systems Chapter 6]]
-* [[Chapter 7|Elements of Computing Systems Chapter 7]]
+* [[Chapter 6: Assembler|Elements of Computing Systems Chapter 6]]
+* [[Chapter 7: VM I: Stack Arithmetic|Elements of Computing Systems Chapter 7]]
 * [[Chapter 7b|Elements of Computing Systems Chapter 7b]]
-* [[Chapter 8|Elements of Computing Systems Chapter 8]]
-* [[Chapter 9|Elements of Computing Systems Chapter 9]]
-* [[Chapter 10|Elements of Computing Systems Chapter 10]]
+* [[Chapter 8: VM II: Program Control|Elements of Computing Systems Chapter 8]]
+* [[Chapter 9: High-Level Language|Elements of Computing Systems Chapter 9]]
+* [[Chapter 10: Compiler I: Syntax Analysis|Elements of Computing Systems Chapter 10]]
 * [[Chapter 10b|Elements of Computing Systems Chapter 10b]]
-* [[Chapter 11|Elements of Computing Systems Chapter 11]]
+* [[Chapter 11: Compiler II: Code Generation|Elements of Computing Systems Chapter 11]]
 * [[Chapter 11b|Elements of Computing Systems Chapter 11b]]
 * [[Chapter 11c|Elements of Computing Systems Chapter 11c]]
-* [[Chapter 12|Elements of Computing Systems Chapter 12]]
+* [[Chapter 12: Operating System|Elements of Computing Systems Chapter 12]]
 * [[Retrospective|Elements of Computing Systems Retrospective]]
