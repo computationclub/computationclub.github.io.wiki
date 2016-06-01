@@ -10,4 +10,4 @@
 * [Visualisation of the training process](http://tomstuart.github.io/neural-network/) by Tom Stuart
 * [Automatic differentiation in Ruby](http://codon.com/automatic-differentiation-in-ruby) by Tom Stuart
 * [Automatic differentiation applied to Ruby neural network](https://github.com/computationclub/neural-networks/compare/dual-numbers) by Tom Stuart
-* Mind: How to Build a Neural Network [Part One](http://stevenmiller888.github.io/mind-how-to-build-a-neural-network/) | [Part Two](https://stevenmiller888.github.io/mind-how-to-build-a-neural-network-part-2/) by Steven Miller
+* Mind: How to Build a Neural Network ([Part One](http://stevenmiller888.github.io/mind-how-to-build-a-neural-network/) & [Part Two](https://stevenmiller888.github.io/mind-how-to-build-a-neural-network-part-2/)) by Steven Miller
