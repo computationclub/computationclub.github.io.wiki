@@ -29,7 +29,6 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 12: Error-Correcting Codes|The New Turing Omnibus Chapter 12 Error-Correcting Codes]]
 * [[Chapter 32: The Fast Fourier Transform|The New Turing Omnibus Chapter 32 The Fast Fourier Transform]]
 * [[Chapter 36: Neural Networks That Learn|The-New-Turing-Omnibus-Chapter-36-Neural-Networks-That-Learn]]
-
 * [[Errata|The-New-Turing-Omnibus-Errata]]
 
 ### Elements of Computing Systems
