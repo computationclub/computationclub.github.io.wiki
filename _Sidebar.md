@@ -2,6 +2,7 @@
 * [[Call for Proposals]]
 * [[Things to read or do next]]
 * The New Turing Omnibus
+  * [[Errata|The New Turing Omnibus Errata]]
   * [[Chapter 11: Search Trees|The New Turing Omnibus Chapter 11 Search Trees]]
   * [[Chapter 8: Random Numbers|The New Turing Omnibus Chapter 8 Random Numbers]]
   * [[Chapter 35: Sequential Sorting|The New Turing Omnibus Chapter 35 Sequential Sorting]]
