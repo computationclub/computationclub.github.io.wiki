@@ -30,6 +30,8 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 32: The Fast Fourier Transform|The New Turing Omnibus Chapter 32 The Fast Fourier Transform]]
 * [[Chapter 36: Neural Networks That Learn|The-New-Turing-Omnibus-Chapter-36-Neural-Networks-That-Learn]]
 
+* [[Errata|The-New-Turing-Omnibus-Errata]]
+
 ### Elements of Computing Systems
 
 * [Chapter 1](https://groups.google.com/forum/#!msg/london-computation-club/oiTVvGynzYs/sHX7SRVXy3IJ)
