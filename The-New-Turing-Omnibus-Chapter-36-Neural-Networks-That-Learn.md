@@ -4,6 +4,14 @@
 * Venue: Geckoboard
 * Sherpherded by James Adam
 
+## Photos
+
+![James Adam](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-31/james-adam.jpg)
+
+![Tom Stuart 1](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-31/tom-stuart-1.jpg)
+
+![Tom Stuart 2](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-05-31/tom-stuart-2.jpg)
+
 ## References
 
 * [Activation function](https://en.wikipedia.org/wiki/Activation_function) on Wikipedia
