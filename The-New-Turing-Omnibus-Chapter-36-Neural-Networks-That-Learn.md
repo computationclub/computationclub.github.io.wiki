@@ -1,5 +1,7 @@
 ## Notes
 
+* Date: 31st May, 2016
+* Venue: Geckoboard
 * Sherpherded by James Adam
 
 ## References
