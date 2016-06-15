@@ -47,9 +47,6 @@ If you have questions or comments about this process or any of the proposals, pl
   * Chapter 38: Sequential Circuits
   * Chapter 39: Noncomputable Functions
   * Chapter 40: Heaps and Merges
-  * Chapter 41: NP-Completeness
-    * **Chris P:** Ties into some of my Sentient work, so would be keen to get the book's perspective (and the club's).
-    * **Paul M:** We keep using this phrase (and "NP-Hard") but I'd love to know more about it.
   * Chapter 42: Number Systems for Computing
   * Chapter 43: Storage by Hashing
     * **Mike B:** Let's take a closer look at this often used data structure, The chapter is fairly math-lite but there's enough to keep it interesting. Knuth's AoP is referenced so it'd be a good excuse to look through it.
