@@ -18,6 +18,8 @@
   * [[Chapter 47: Storing Images|The New Turing Omnibus Chapter 47 Storing Images]]
   * [[Chapter 12: Error-Correcting Codes|The New Turing Omnibus Chapter 12 Error-Correcting Codes]]
   * [[Chapter 32: The Fast Fourier Transform|The New Turing Omnibus Chapter 32 The Fast Fourier Transform]]
+  * [[Chapter 36: Neural Networks That Learn|The New Turing Omnibus Chapter 32 The Fast Fourier Transform]]
+  * [[Chapter 41: NP-Completeness|The New Turing Omnibus Chapter 41 NP-Completeness]]
 * Elements of Computing Systems
   * [Chapter 1](https://groups.google.com/forum/#!msg/london-computation-club/oiTVvGynzYs/sHX7SRVXy3IJ)
   * [[Chapter 2|Elements of Computing Systems Chapter 2]]
