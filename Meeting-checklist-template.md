@@ -1,0 +1,48 @@
+### As soon as you're assigned
+- [ ] Assign yourself this issue!
+- [ ] Make sure you have access to the Buffer account for the club - this is how you'll tweet.
+- [ ] Make sure you can commit to the computation club website repository
+
+
+### A few hours after the meeting
+- [ ] [Edit the Call for Proposals page](https://github.com/computationclub/computationclub.github.io/wiki/Call-for-Proposals/_edit) to remove the proposal for the previous meeting. CFPs that were previously proposed but have not been run yet should be left in the list
+- [ ] Remove the previous meeting’s chapter from Slack (if scanned; you may need a Slack admin user to do this)
+
+### The next day
+- [ ] Encourage a write up of the previous meeting in Slack
+- [ ] Kick off a call for proposals giving people a day or so to make suggestions
+  * [ ] Slack
+  * [ ] The mailing list
+  * [ ] Twitter
+
+
+### A few days later (but not too long!)
+- [ ] Kick off a vote for proposals on Slack and announce it on
+  * [ ] Slack
+  * [ ] The mailing list
+  * [ ] Twitter
+- [ ] Double check that someone (Leo or Dan) at Geckoboard is able to host on the planned date and making other arrangements if need be
+
+
+### A few days after that...
+- [ ] Close the vote!
+- [ ] Add the next meeting to the [series on Lanyrd](http://lanyrd.com/series/london-computation-club/) (currently we meet fortnightly on a Tuesday 6.30-8.30pm)
+- [ ] Ask Tom Stuart to claim the newly created meeting so that he can set a custom URL. You don't need to wait for this to use the default URL though
+- [ ] announce results!
+  * [ ] Slack
+  * [ ] The mailing list
+  * [ ] Twitter
+- [ ] Ensure someone is available to shepherd the topic at the next meeting (at least reading the chapter or some supplementary material)
+- [ ] Add the next meeting to the Computation Club website by [editing the meetings.yml file](https://github.com/computationclub/computationclub.github.io/edit/master/_data/meetings.yml). Make sure your YAML is well-formatted - don't leave any colons in titles, for example!
+- [ ] Try to get a copy of the chapter scanned and put on Slack
+
+
+### A day or two before the meeting
+- [ ] Remind people about the next meeting
+  * [ ] Slack
+  * [ ] The mailing list
+  * [ ] Twitter
+
+### After the meeting
+- [ ] Copy the source of this issue to a new issue, called "Organise next meeting". The Shepherd will organise the person who's going to actually work on it, so don't worry about assigning it.
+- [ ] Relax! You are a champion, ascended to Valhalla.
