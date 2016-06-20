@@ -42,7 +42,8 @@
   * [ ] Slack
   * [ ] The mailing list
   * [ ] Twitter
+- [ ] [Update the meeting checklist template](https://github.com/computationclub/computationclub.github.io/wiki/Meeting-checklist-template/_edit) based on your experiences using it. Maybe we've missed something, or the timings need to be improved?
+- [ ] Copy [the source of meeting checklist template](https://github.com/computationclub/computationclub.github.io/wiki/Meeting-checklist-template/_edit) to a new issue, called "Organise next meeting". The Shepherd will organise the person who's going to actually work on it, so don't worry about assigning it.
 
-### After the meeting
-- [ ] Copy the source of this issue to a new issue, called "Organise next meeting". The Shepherd will organise the person who's going to actually work on it, so don't worry about assigning it.
-- [ ] Relax! You are a champion, ascended to Valhalla.
+### Finally
+- [ ] Mark this issue as done! Excellently executed!
