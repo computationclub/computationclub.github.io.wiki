@@ -43,7 +43,12 @@
   * [ ] The mailing list
   * [ ] Twitter
 - [ ] [Update the meeting checklist template](https://github.com/computationclub/computationclub.github.io/wiki/Meeting-checklist-template/_edit) based on your experiences using it. Maybe we've missed something, or the timings need to be improved?
-- [ ] Copy [the source of meeting checklist template](https://github.com/computationclub/computationclub.github.io/wiki/Meeting-checklist-template/_edit) to a new issue, called "Organise next meeting". The Shepherd will organise the person who's going to actually work on it, so don't worry about assigning it.
+- [ ] Copy [the source of meeting checklist template](https://github.com/computationclub/computationclub.github.io/wiki/Meeting-checklist-template/_edit) to a new issue, called "Organise next meeting".
+
+
+### At the meeting
+- [ ] Tell the shepherd that they need to select and assign someone to manage the checking in the new issue you created.
+
 
 ### Finally
 - [ ] Mark this issue as done! Excellently executed!
