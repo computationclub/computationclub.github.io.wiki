@@ -1,13 +1,1 @@
-- [ ] Remove the proposal for the previous meeting from the [[Call for Proposals]]. CFPs that were previously proposed but have not been run yet should be left in the list
-- [ ] Remove the previous meeting’s chapter from Slack (if scanned; you may need a Slack admin user to do this)
-- [ ] Encourage a write up of the previous meeting
-- [ ] Kick off a call for proposals giving people a day or so to make suggestions (announce on Slack, mailing list and Twitter. You’ll need access to the club’s buffer account for the latter - ask in Slack for help )
-- [ ] Ensure someone is available to shepherd the topic at the next meeting (at least reading the chapter or some supplementary material)
-- [ ] Kick off a vote for proposals on Slack and announce it (on Slack, mailing list and Twitter)
-- [ ] Add the next meeting to the [series on Lanyrd](http://lanyrd.com/series/london-computation-club/) (currently we meet fortnightly on a Tuesday 6.30-8.30pm)
-- [ ] Ask Tom Stuart to claim the newly created meeting so that he can set a custom URL
-- [ ] Double check that someone (Leo or Dan) at Geckoboard is able to host on the planned date and making other arrangements if need be
-- [ ] Close vote and announce results (on Slack, mailing list and Twitter) by end of Friday following the previous meeting, so that whoever is leading the discussion has two weekends to prepare
-- [ ] Add the next meeting to the [Computation Club website](https://github.com/computationclub/computationclub.github.io/)
-- [ ] Try to get a copy of the chapter scanned and put on Slack
-- [ ] Remind people about the next meeting (on Slack, mailing list and Twitter) a day or two in advance
+The meeting checklist is a [Github Issue Template found her](https://github.com/computationclub/computationclub.github.io/wiki/Meeting-checklist-template). The idea is that each meeting uses a copy of that checklist stored in a Github issue, which means the checklist can actually be "checked off" as it's done.
