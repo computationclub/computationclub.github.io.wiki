@@ -1,6 +1,6 @@
 ### As soon as you're assigned
 - [ ] Assign yourself this issue!
-- [ ] Make sure you have access to the Buffer account for the club - this is how you'll tweet.
+- [ ] Make sure you have access to the Buffer account for the club - this is how you'll tweet. (Ask on #general in Slack and someone will DM you the credentials.)
 - [ ] Make sure you can commit to the computation club website repository
 
 
@@ -10,6 +10,7 @@
 
 ### The next day
 - [ ] Encourage a write up of the previous meeting in Slack
+- [ ] Add a link to the previous meeting’s write up to [the meetings.yml file](https://github.com/computationclub/computationclub.github.io/edit/master/_data/meetings.yml)
 - [ ] Kick off a call for proposals giving people a day or so to make suggestions
   * [ ] Slack
   * [ ] The mailing list
@@ -27,7 +28,7 @@
 ### A few days after that...
 - [ ] Close the vote!
 - [ ] Add the next meeting to the [series on Lanyrd](http://lanyrd.com/series/london-computation-club/) (currently we meet fortnightly on a Tuesday 6.30-8.30pm)
-- [ ] Ask Tom Stuart to claim the newly created meeting so that he can set a custom URL. You don't need to wait for this to use the default URL though
+- [ ] Ask Tom Stuart to claim the newly created meeting so that he can set a custom URL. You don't need to wait for this to use the default URL though — it will redirect automatically
 - [ ] announce results!
   * [ ] Slack
   * [ ] The mailing list
