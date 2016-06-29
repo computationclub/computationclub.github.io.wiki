@@ -20,6 +20,7 @@
   * [[Chapter 32: The Fast Fourier Transform|The New Turing Omnibus Chapter 32 The Fast Fourier Transform]]
   * [[Chapter 36: Neural Networks That Learn|The New Turing Omnibus Chapter 36 Neural Networks That Learn]]
   * [[Chapter 41: NP-Completeness|The New Turing Omnibus Chapter 41 NP-Completeness]]
+  * [[Chapter 55: Iteration and Recursion|The New Turing Omnibus Chapter 55 Iteration and Recursion]]
 * Elements of Computing Systems
   * [Chapter 1](https://groups.google.com/forum/#!msg/london-computation-club/oiTVvGynzYs/sHX7SRVXy3IJ)
   * [[Chapter 2|Elements of Computing Systems Chapter 2]]
