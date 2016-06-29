@@ -29,9 +29,11 @@ Tom guided us through the recursive algorithm on the board.
 
 We noted that recursive structure of the problem produced a tree. We reasoned
 that when the leaf nodes are ignored, this is a binary tree, which explains
-where the `2^n - 1` steps comes from. We also noted that the recursive algorithm
+where the 2<sup>n</sup> - 1 steps comes from. We also noted that the recursive algorithm
 would move disks in an order corresponding to a depth-first traversal of the
 tree.
+
+We tackled the first problem in the chapter to produce a proof by induction that there must be at least 2<sup>n</sup> -1 moves for the given Hanoi algorithm:
 
 ![Proof that the solution is 2^n - 1](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-06-28/proof-by-induction.jpg)
 
@@ -43,6 +45,76 @@ work".
 Going in the other direction wasn't so obvious. Tom walked us through a set of
 mechanical steps that could (more-or-less) be followed to carry out this
 conversion.
+
+Starting with the following iterative code:
+
+```ruby
+def sum(array)
+  total = 0
+  i = 0
+
+  while i < array.length
+    total = total + array[i]
+    i = i + 1
+  end
+
+  total
+end
+```
+
+1. Turn local variables into default arguments (chop off head):
+
+    ```ruby
+    def sum(array, total = 0, i = 0)
+      while i < array.length
+        total = total + array[i]
+        i = i + 1
+      end
+    
+      total
+    end
+    ```
+
+2. Turn loop condition into a conditional return (chop off tail)
+
+    ```ruby
+    def sum(array, total = 0, i = 0)
+      loop do
+        if i < array.length
+          total = total + array[i]
+          i = i + 1
+        else
+          return total
+        end
+      end
+    end
+    ```
+
+3. Replace next loop iteration with recursive call
+
+    ```ruby
+    def sum(array, total = 0, i = 0)
+      if i < array.length
+        total = total + array[i]
+        i = i + 1
+        return sum(array, total, i)
+      else
+        return total
+      end
+    end
+    ```
+
+4. Refactor
+
+    ```ruby
+    def sum(array, total = 0, i = 0)
+      if i < array.length
+        sum(array, total + array[i], i + 1)
+      else
+        total
+      end
+    end
+    ```
 
 ![Tom showing how to convert an iterative solution into recursion](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-06-28/iteration-to-recursion.jpg)
 
