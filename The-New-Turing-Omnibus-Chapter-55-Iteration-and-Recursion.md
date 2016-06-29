@@ -144,7 +144,7 @@ We then worked through Tom's steps to convert the algorithm to a recursive one.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-06-28/tower-final.jpg)
 
-* [Our iteration and recursion code](https://github.com/computationclub/iteration-and-recursion/)
+
 
 ##Retrospective
 
@@ -155,3 +155,8 @@ this often feels hurried.
 To address this, we decided to decouple the CFP/voting process from the meeting
 organisation process and have a persistent #topics channel in Slack that allows
 people to vote at any time for a chapter (or other proposal).
+
+##Links to code
+
+* [Our iteration and recursion code from the meeting](https://github.com/computationclub/iteration-and-recursion/)
+* [Chris's implementation using a single array](https://github.com/tuzz/new-turing-omnibus/tree/gh-pages/55-iteration-and-recursion)
