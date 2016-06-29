@@ -29,6 +29,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 12: Error-Correcting Codes|The New Turing Omnibus Chapter 12 Error-Correcting Codes]]
 * [[Chapter 32: The Fast Fourier Transform|The New Turing Omnibus Chapter 32 The Fast Fourier Transform]]
 * [[Chapter 36: Neural Networks That Learn|The New Turing Omnibus Chapter 36 Neural Networks That Learn]]
+* [[Chapter 41: NP-Completeness|The New Turing Omnibus Chapter 41 NP-Completeness]]
 * [[Chapter 55: Iteration and Recursion|The New Turing Omnibus Chapter 55 Iteration and Recursion]]
 * [[Errata|The-New-Turing-Omnibus-Errata]]
 
