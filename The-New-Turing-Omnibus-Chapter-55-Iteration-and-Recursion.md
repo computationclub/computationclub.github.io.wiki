@@ -160,4 +160,4 @@ people to vote at any time for a chapter (or other proposal).
 
 * [Our iteration and recursion code from the meeting](https://github.com/computationclub/iteration-and-recursion/)
 * [Chris's implementation using a single array](https://github.com/tuzz/new-turing-omnibus/tree/gh-pages/55-iteration-and-recursion)
-* [James’s Haskell and Ruby implementations](https://gist.github.com/jcoglan/f4f487745f4109514900dc550aefa470)
+* [James’s recursive Haskell and Ruby implementations](https://gist.github.com/jcoglan/f4f487745f4109514900dc550aefa470)
