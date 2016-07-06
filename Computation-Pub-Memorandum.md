@@ -9,6 +9,6 @@ serve as a reminder for those exuberant occasions.
 
 Things people mentioned:
 
-- James mentioned the book [House of Leaves](https://www.amazon.co.uk/House-Leaves-Mark-Z-Danielewski/dp/038560310X)
+- James C mentioned the book [House of Leaves](https://www.amazon.co.uk/House-Leaves-Mark-Z-Danielewski/dp/038560310X)
 - Tom mentioned [`Capybara::Server`](https://github.com/jnicklas/capybara/blob/master/lib/capybara/server.rb)
-- ???
+- Chris L mentioned [the userR! conference](http://user2016.org/)
