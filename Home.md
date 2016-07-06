@@ -6,6 +6,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Call for Proposals]]
 * [[Things to read or do next]]
 * [[Meeting checklist]]
+* [[Computation Pub Memorandum]]
 
 ## Books
 
