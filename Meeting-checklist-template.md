@@ -5,20 +5,21 @@
 
 
 ### A few hours after the meeting
-- [ ] [Edit the Call for Proposals page](https://github.com/computationclub/computationclub.github.io/wiki/Call-for-Proposals/_edit) to remove the proposal for the previous meeting. CFPs that were previously proposed but have not been run yet should be left in the list
+- [ ] [Edit the Call for Proposals page](https://github.com/computationclub/computationclub.github.io/wiki/Call-for-Proposals/_edit) to remove the proposal for the previous meeting. CFPs that were previously proposed but have not been run yet should be left in the list. (This step may get deleted depending on how we decide to run future votes.)
+- [ ] Remove the previous meeting’s proposal from the #votes Slack channel
 - [ ] Remove the previous meeting’s chapter from Slack (if scanned; you may need a Slack admin user to do this)
 
 ### The next day
 - [ ] Encourage a write up of the previous meeting in Slack
 - [ ] Add a link to the previous meeting’s write up to [the meetings.yml file](https://github.com/computationclub/computationclub.github.io/edit/master/_data/meetings.yml)
-- [ ] Kick off a call for proposals giving people a day or so to make suggestions
+- [ ] Remind people to propose any new topics or comment on existing ones if they’re interested, giving people a day or so to make suggestions
   * [ ] Slack
   * [ ] The mailing list
   * [ ] Twitter
 
 
 ### A few days later (but not too long!)
-- [ ] Kick off a vote for proposals on Slack and announce it on
+- [ ] Remind people to add/update their votes for proposals on Slack and announce it on
   * [ ] Slack
   * [ ] The mailing list
   * [ ] Twitter
@@ -26,7 +27,7 @@
 
 
 ### A few days after that...
-- [ ] Close the vote!
+- [ ] Find the most popular proposal and pick it as the winner
 - [ ] Add the next meeting to the [series on Lanyrd](http://lanyrd.com/series/london-computation-club/) (currently we meet fortnightly on a Tuesday 6.30-8.30pm)
 - [ ] Ask Tom Stuart to claim the newly created meeting so that he can set a custom URL. You don't need to wait for this to use the default URL though — it will redirect automatically
 - [ ] announce results!
