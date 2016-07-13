@@ -19,7 +19,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - [[16: Genetic Algorithms|The-New-Turing-Omnibus-Chapter-16-Genetic-Algorithms]]
 - 17: The Random Access Machine
 - 18: Spline Curves
-- 19: Computer Vision
+- [[19: Computer Vision|The-New-Turing-Omnibus-Chapter-19-Computer-Vision]]
 - 20: Karnaugh Maps
 - 21: The Newton-Raphson Method
 - 22: Minimum Spanning Trees
@@ -32,15 +32,16 @@ Here is a list of chapters in the New Turing Omnibus:
 - 29: CAT Scanning
 - 30: The Partition Problem
 - 31: Turing Machines
+- [[32: The Fast Fourier Transform|The-New-Turing-Omnibus-Chapter-32-The-Fast-Fourier-Transform]]
 - 33: Analog Computing
 - [[34: Satisfiability|The New Turing Omnibus Chapter 34 Satisfiability (also featuring: Sentient)]]
 - [[35: Sequential Sorting|The-New-Turing-Omnibus-Chapter-35-Sequential-Sorting]]
-- 36: Neural Networks That Learn
+- [[36: Neural Networks That Learn|The-New-Turing-Omnibus-Chapter-36-Neural-Networks-That-Learn]]
 - [[37: Public Key Cryptography|The-New-Turing-Omnibus-Chapter-37-Public-Key-Cryptography]]
 - 38: Sequential Circuits
 - 39: Noncomputable Functions
 - 40: Heaps and Merges
-- 41: NP-Completeness
+- [[41: NP-Completeness|The-New-Turing-Omnibus-Chapter-41-NP-Completeness]]
 - 42: Number Systems for Computing
 - 43: Storage by Hashing
 - [[44: Cellular Automata|The New Turing Omnibus Chapter 44 Cellular Automata]]
@@ -54,7 +55,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - 52: Text Compression
 - 53: Disk Operating Systems
 - 54: NP-Complete Problems
-- 55: Iteration and Recursion
+- [[55: Iteration and Recursion|The-New-Turing-Omnibus-Chapter-55-Iteration-and-Recursion]]
 - 56: VLSI Computers
 - 57: Linear Programming
 - [[58: Predicate Calculus|The-New-Turing-Omnibus-Chapter-58-Predicate-Calculus]]
