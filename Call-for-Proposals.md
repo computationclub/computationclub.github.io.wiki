@@ -30,8 +30,6 @@ If you have questions or comments about this process or any of the proposals, pl
     * **Chris P:** This might not be the most fun chapter, but I think it would probably broaden our understanding of other things, like algorithms and some of the terminology in the book.
   * Chapter 17: The Random Access Machine
   * Chapter 18: Spline Curves
-  * Chapter 19: Computer Vision
-    * **Chris P:** Very interested in this chapter. I did a module in this at university and I've been meaning to revisit at some point.
   * Chapter 20: Karnaugh Maps
   * Chapter 21: The Newton-Raphson Method
   * Chapter 22: Minimum Spanning Trees
