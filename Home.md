@@ -32,6 +32,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 36: Neural Networks That Learn|The New Turing Omnibus Chapter 36 Neural Networks That Learn]]
 * [[Chapter 41: NP-Completeness|The New Turing Omnibus Chapter 41 NP-Completeness]]
 * [[Chapter 55: Iteration and Recursion|The New Turing Omnibus Chapter 55 Iteration and Recursion]]
+* [[Chapter 19: Computer Vision|The-New-Turing-Omnibus-Chapter-19-Computer-Vision]]
 * [[Errata|The-New-Turing-Omnibus-Errata]]
 
 ### Elements of Computing Systems
