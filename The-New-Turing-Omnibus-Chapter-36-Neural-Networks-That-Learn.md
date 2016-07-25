@@ -2,7 +2,7 @@
 
 * Date: 31st May, 2016
 * Venue: Geckoboard
-* Sherpherded by James Adam
+* Shepherded by James Adam
 
 ## Photos
 
