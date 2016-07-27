@@ -69,7 +69,6 @@ If you have questions or comments about this process or any of the proposals, pl
     * **Paul M:** Tom covered this in his [Impossible Programs](http://codon.com/impossible-programs) talk but it might be valuable to discuss as a group (particularly after whetting our appetite with Gödel's work).
   * Chapter 60: Computer Viruses
     * **Chris P:** If this has anything to do with quines and Kleene's theorem, then yes. Otherwise, probably not.
-  * Chapter 61: Searching Strings
   * Chapter 62: Parallel Computing
   * Chapter 63: The Word Problem
   * Chapter 64: Logic Programming
