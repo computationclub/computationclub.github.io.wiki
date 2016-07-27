@@ -61,7 +61,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - [[58: Predicate Calculus|The-New-Turing-Omnibus-Chapter-58-Predicate-Calculus]]
 - 59: The Halting Problem
 - 60: Computer Viruses
-- 61: Searching Strings
+- [[61: Searching Strings|The-New-Turing-Omnibus-Chapter-61-Searching-Strings]]
 - 62: Parallel Computing
 - 63: The Word Problem
 - 64: Logic Programming
