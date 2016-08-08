@@ -11,14 +11,19 @@
 
 ### The next day
 - [ ] Encourage a write up of the previous meeting in Slack
-- [ ] Add a link to the previous meeting’s write up to [the meetings.yml file](https://github.com/computationclub/computationclub.github.io/edit/master/_data/meetings.yml)
+- [ ] Add a link to the previous meeting’s write up to the: 
+  * [ ] [wiki homepage](https://github.com/computationclub/computationclub.github.io/wiki/Home/_edit)
+  * [ ] [wiki sidebar](https://github.com/computationclub/computationclub.github.io/wiki/_Sidebar/_edit)
+  * [ ] [meetings.yml file](https://github.com/computationclub/computationclub.github.io/edit/master/_data/meetings.yml)
+  * [ ] the books chapter listing, currently [NTO](https://github.com/computationclub/computationclub.github.io/wiki/New-Turing-Omnibus-Chapters/_edit)
 - [ ] Remind people to propose any new topics or comment on existing ones if they’re interested, giving people a day or so to make suggestions
   * [ ] Slack
   * [ ] The mailing list
   * [ ] Twitter
 
 
-### A few days later (but not too long!)
+### Same day / A few days later (but not too long!)
+[note: voting/proposals is now an ongoing process, so the separation should only be necessary if there's a real lack of stuff available to vote on]
 - [ ] Remind people to add/update their votes for proposals on Slack and announce it on
   * [ ] Slack
   * [ ] The mailing list
