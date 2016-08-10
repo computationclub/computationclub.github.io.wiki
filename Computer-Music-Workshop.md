@@ -13,3 +13,4 @@
 * [Alex Speller's "A gentle introduction to music theory (in Ruby)"](https://skillsmatter.com/skillscasts/5511-a-gentle-introduction-to-music-theory-in-ruby)
 * [Matt McKegg's "Web Audio School"](http://mmckegg.github.io/web-audio-school/)
 * [Max Mathews](https://en.wikipedia.org/wiki/Max_Mathews) and [MUSIC](https://en.wikipedia.org/wiki/MUSIC-N)
+* [Chris Lowis' implementation of MUSIC-N in JavaScript](https://github.com/chrislo/musicn.js)
