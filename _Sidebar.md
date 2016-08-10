@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Call for Proposals]]
 * [[Things to read or do next]]
+* [[Computer Music Workshop]]
 * The New Turing Omnibus
   * [[Errata|The New Turing Omnibus Errata]]
   * [[Chapter 11: Search Trees|The New Turing Omnibus Chapter 11 Search Trees]]
