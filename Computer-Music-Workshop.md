@@ -4,6 +4,10 @@
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-08-09/pairing.jpg)
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-08-09/whiteboard-notes.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-08-09/chris-summing-up.jpg)
+
 ## References
 
 * [Alex Speller's "A gentle introduction to music theory (in Ruby)"](https://skillsmatter.com/skillscasts/5511-a-gentle-introduction-to-music-theory-in-ruby)
