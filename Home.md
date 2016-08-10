@@ -9,7 +9,9 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Computation Pub Memorandum]]
 * [[Hosting a conference]]
 
-## Books
+## Meetings
+
+* [[Computer Music Workshop]]
 
 ### The New Turing Omnibus
 
