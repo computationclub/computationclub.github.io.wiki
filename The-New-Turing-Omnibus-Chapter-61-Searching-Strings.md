@@ -1,10 +1,10 @@
-# The Chapter
+## The Chapter
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-07-27/abeer.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-07-27/chris.jpg)
 
-# References
+## References
 
 * [Boyer-Moore string search algorithm](https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_string_search_algorithm)
 * [A Fast String Searching Algorithm](http://www.cs.utexas.edu/~moore/publications/fstrpos.pdf)
@@ -18,3 +18,7 @@
 * [Code from the ADS1 videos](https://github.com/BenLangmead/comp-genomics-class?files=1)
 * [Boyer-Moore algorithm](http://www.iti.fh-flensburg.de/lang/algorithmen/pattern/bmen.htm)
 * [What are the shift rules for Boyer-Moore string search algorithm?](http://stackoverflow.com/a/13176775)
+
+## Thanks
+
+Thanks to Leo and Geckboard for hosting and Abeer for shepherding.
