@@ -26,3 +26,7 @@
 
 * Kalid Azad, "[An Interactive Guide To The Fourier Transform](http://betterexplained.com/articles/an-interactive-guide-to-the-fourier-transform/)"
 * Simon Xu, "[The FFT Algorithm - Simple Step by Step](https://www.youtube.com/watch?v=htCj9exbGo0)"
+
+## Thanks
+
+Thanks to Leo and Geckoboard for hosting the meeting and to Chris Lowis for shepherding the meeting.
