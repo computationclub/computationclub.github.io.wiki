@@ -1,13 +1,13 @@
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-06-28/everyone.jpg)
 
-##Preamble
+## Preamble
 
 We christened the new Sheffield Steel breadknife and tucked into some snacks on
 a rather gloomy Tuesday evening.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-06-28/bread-knife.jpg)
 
-##The Meeting
+## The Meeting
 
 We began by discussing what we should do in the meeting. Tom suggested it might
 be useful to begin by going through the Towers of Hanoi problem mentioned in the
@@ -144,9 +144,7 @@ We then worked through Tom's steps to convert the algorithm to a recursive one.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-06-28/tower-final.jpg)
 
-
-
-##Retrospective
+## Retrospective
 
 We held a short retrospective at the end of the meeting. We discussed the CFP
 and voting process and noted that there isn't much time between meetings and
@@ -156,8 +154,12 @@ To address this, we decided to decouple the CFP/voting process from the meeting
 organisation process and have a persistent #topics channel in Slack that allows
 people to vote at any time for a chapter (or other proposal).
 
-##Links to code
+## Links to code
 
 * [Our iteration and recursion code from the meeting](https://github.com/computationclub/iteration-and-recursion/)
 * [Chris's implementation using a single array](https://github.com/tuzz/new-turing-omnibus/tree/gh-pages/55-iteration-and-recursion)
 * [James’s recursive Haskell and Ruby implementations](https://gist.github.com/jcoglan/f4f487745f4109514900dc550aefa470)
+
+## Thanks
+
+Thanks to Leo and Geckoboard for hosting and Tom for preparing his steps to convert an algorithm from iterative to recursive.
