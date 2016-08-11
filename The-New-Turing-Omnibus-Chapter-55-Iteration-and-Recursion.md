@@ -162,4 +162,4 @@ people to vote at any time for a chapter (or other proposal).
 
 ## Thanks
 
-Thanks to Leo and Geckoboard for hosting and Tom for preparing his steps to convert an algorithm from iterative to recursive.
+Thanks to Leo and Geckoboard for hosting, Richard for working through the proof by induction and Tom for preparing his steps to convert an algorithm from iterative to recursive.
