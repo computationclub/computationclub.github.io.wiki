@@ -7,6 +7,12 @@
   * Known as [Steganography](https://en.wikipedia.org/wiki/Steganography) (steganos = covered, graphein = to write)
   * Works quite well but has a fundamental weakness: if the message is discovered, all information is revealed
 * So the development of Cryptography (kryptos = hidden), the message is not hidden but its _meaning_ is
+* Transposition and substitution:
+  * Transposition: where the letters retain their identity but change position, e.g. using a [scytale](https://en.wikipedia.org/wiki/Scytale)
+  * Substitution: where the letters retain their position but change their identity, e.g. the [Caesar cipher](https://en.wikipedia.org/wiki/Caesar_cipher)
+* To simplify sharing algorithms (e.g. a substitution alphabet), can introduce the idea of a key which helps generate the substitution, e.g. a key word/phrase for the Caesar cipher
+* Attack on substitution cipher if we know the language of the plain text: frequency analysis both of letters and their relative positions to one another (e.g. how vowels and consonants often appear)
+
 
 ### References
 
