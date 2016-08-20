@@ -12,6 +12,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 ## Meetings
 
 * [[Computer Music Workshop]]
+* [[Cryptography, Padding Oracles]]
 
 ### The New Turing Omnibus
 
