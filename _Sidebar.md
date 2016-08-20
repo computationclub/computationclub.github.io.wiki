@@ -1,7 +1,9 @@
 * [[Home]]
 * [[Call for Proposals]]
 * [[Things to read or do next]]
-* [[Computer Music Workshop]]
+* Miscellaneous
+  * [[Computer Music Workshop]]
+  * [[Cryptography, Padding Oracles]]
 * The New Turing Omnibus
   * [[Errata|The New Turing Omnibus Errata]]
   * [[Chapter 11: Search Trees|The New Turing Omnibus Chapter 11 Search Trees]]
