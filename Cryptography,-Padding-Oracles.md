@@ -11,10 +11,22 @@
   * Transposition: where the letters retain their identity but change position, e.g. using a [scytale](https://en.wikipedia.org/wiki/Scytale)
   * Substitution: where the letters retain their position but change their identity, e.g. the [Caesar cipher](https://en.wikipedia.org/wiki/Caesar_cipher)
 * To simplify sharing algorithms (e.g. a substitution alphabet), can introduce the idea of a key which helps generate the substitution, e.g. a key word/phrase for the Caesar cipher
-* Attack on substitution cipher if we know the language of the plain text: frequency analysis both of letters and their relative positions to one another (e.g. how vowels and consonants often appear)
-
+* Attack on substitution cipher if we know the language of the plain text: frequency analysis both of letters and pairs of letters (digrams), trigrams, etc.
+* No eavesdropping
+* No tampering
+* Symmetric encryption
+* E(k, m) = c
+* D(k, c) = m
+* E is the encryption cipher, k is the secret key, m is the plaintext
+* D is the decryption cipher, k is the secret key, c is the ciphertext
+* [Vigenère cipher](https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher) uses multiple Caesar ciphers
+* [One-Time Pad](https://en.wikipedia.org/wiki/One-time_pad): use key as long as message, XOR with the plaintext, produce a ciphertext, it has "perfect secrecy", it gives no information about the plaintext from the ciphertext apart from message length
+* Problem is, have to have a long key and how are you going to share that safely?
+* Stream ciphers
+* Pseudo-random number generators
 
 ### References
 
 * [Simon Singh, "The Code Book"](http://simonsingh.net/books/the-code-book/the-book/)
 * [Dan Boneh, Stanford University, "Cryptography I"](https://www.coursera.org/learn/crypto)
+* [Rob Heaton, "The Padding Oracle Attack - why crypto is terrifying"](http://robertheaton.com/2013/07/29/padding-oracle-attack/)
