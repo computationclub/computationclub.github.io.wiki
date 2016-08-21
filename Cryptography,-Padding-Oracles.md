@@ -30,6 +30,8 @@
   * Review CBC and how encryption and decryption works, concentrating on XOR
   * Padding errors
   * Guess the last byte of a block by exploiting padding checks
+  * What if there's no explicit padding error? Side-channel attacks still a possibility
+  * Real world examples of vulnerabilities
 
 ### References
 
