@@ -8,13 +8,14 @@
   * Transposition: where the letters retain their identity but change position, e.g. using a device such as a [scytale](https://en.wikipedia.org/wiki/Scytale)
   * Substitution: where the letters retain their position but change their identity, e.g. the [Caesar cipher](https://en.wikipedia.org/wiki/Caesar_cipher)
   * To simplify sharing algorithms (e.g. a substitution alphabet), can introduce the idea of a key which helps generate the substitution, e.g. a key word/phrase for the Caesar cipher
-  * Symmetric cipher (share the same key)
+  * [Symmetric-key encryption](https://en.wikipedia.org/wiki/Symmetric-key_algorithm) (share the same key)
   * Attack on substitution cipher if we know the language of the plain text: frequency analysis both of letters and pairs of letters (digrams), trigrams, etc.
 * [One-Time Pad](https://en.wikipedia.org/wiki/One-time_pad)
-  * XOR message with key of the same length (XOR is addition modulo 2)
+  * [XOR](https://en.wikipedia.org/wiki/Exclusive_or) message with key of the same length (XOR is addition modulo 2)
+  * Preserves the randomness completely
   * c = m ^ k
   * m = c ^ k
-  * Shannon's "Perfect secrecy"
+  * Shannon's ["Perfect secrecy"](https://en.wikipedia.org/wiki/One-time_pad#Perfect_secrecy)
   * Impractical in practice due to key length
 * Block ciphers
   * [Electronic Codebook](https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Electronic_Codebook_.28ECB.29)
