@@ -18,13 +18,13 @@
   * Impractical in practice due to key length
 * Block ciphers
   * [Electronic Codebook](https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Electronic_Codebook_.28ECB.29)
-    * ![ECB encryption](https://commons.wikimedia.org/wiki/File:ECB_encryption.svg#/media/File:ECB_encryption.svg)
-    * ![ECB decryption](https://commons.wikimedia.org/wiki/File:ECB_encryption.svg#/media/File:ECB_decryption.svg)
+    * ![ECB encryption](https://upload.wikimedia.org/wikipedia/commons/c/c4/Ecb_encryption.png)
+    * ![ECB decryption](https://upload.wikimedia.org/wikipedia/commons/6/66/Ecb_decryption.png)
   * Padding and [PKCS7](https://en.wikipedia.org/wiki/Padding_%28cryptography%29#PKCS7)
   * The problem with ECB: the same message produces the same ciphertext
   * [Cipher Block Chaining](https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Cipher_Block_Chaining_.28CBC.29)
-    * ![CBC encryption](https://commons.wikimedia.org/wiki/File:CBC_encryption.svg#/media/File:CBC_encryption.svg)
-    * ![CBC decryption](https://commons.wikimedia.org/wiki/File:CBC_decryption.svg#/media/File:CBC_decryption.svg)
+    * ![CBC encryption](https://upload.wikimedia.org/wikipedia/commons/d/d3/Cbc_encryption.png)
+    * ![CBC decryption](https://upload.wikimedia.org/wikipedia/commons/6/66/Cbc_decryption.png)
 * The Padding Oracle Attack
   * Review CBC and how encryption and decryption works, concentrating on XOR
   * Padding errors
