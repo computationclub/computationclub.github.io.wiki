@@ -24,9 +24,10 @@
   * Padding and [PKCS7](https://en.wikipedia.org/wiki/Padding_%28cryptography%29#PKCS7)
   * The problem with ECB: the same message produces the same ciphertext
   * [Cipher Block Chaining](https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Cipher_Block_Chaining_.28CBC.29)
-    * ![CBC encryption](https://upload.wikimedia.org/wikipedia/commons/d/d3/Cbc_encryption.png)
-    * ![CBC decryption](https://upload.wikimedia.org/wikipedia/commons/6/66/Cbc_decryption.png)
+    * ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-08-22/cbc.jpg)
+)
 * The Padding Oracle Attack
+  * ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-08-22/attack.jpg)
   * Review CBC and how encryption and decryption works, concentrating on XOR
   * Padding errors
   * Guess the last byte of a block by exploiting padding checks
