@@ -25,7 +25,6 @@
   * The problem with ECB: the same message produces the same ciphertext
   * [Cipher Block Chaining](https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Cipher_Block_Chaining_.28CBC.29)
     * ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-08-23/cbc.jpg)
-)
 * The Padding Oracle Attack
   * ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-08-23/attack.jpg)
   * Review CBC and how encryption and decryption works, concentrating on XOR
