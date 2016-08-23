@@ -1,11 +1,9 @@
 ### As soon as you're assigned
 - [ ] Assign yourself this issue!
 - [ ] Make sure you have access to the Buffer account for the club - this is how you'll tweet. (Ask on #general in Slack and someone will DM you the credentials.)
-- [ ] Make sure you can commit to the computation club website repository
-
+- [ ] Make sure you can commit to the Computation Club website repository
 
 ### A few hours after the meeting
-- [ ] [Edit the Call for Proposals page](https://github.com/computationclub/computationclub.github.io/wiki/Call-for-Proposals/_edit) to remove the proposal for the previous meeting. CFPs that were previously proposed but have not been run yet should be left in the list. (This step may get deleted depending on how we decide to run future votes.)
 - [ ] Remove the previous meeting’s proposal from the #votes Slack channel
 - [ ] Remove the previous meeting’s chapter from Slack (if scanned; you may need a Slack admin user to do this)
 
