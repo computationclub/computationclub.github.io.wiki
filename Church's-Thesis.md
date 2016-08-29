@@ -1,0 +1,1 @@
+This is a placeholder page for the upcoming meeting http://lanyrd.com/2016/london-computation-club-churchs-thesis
