@@ -6,6 +6,7 @@
   * [[Cryptography, Padding Oracles]]
 * The New Turing Omnibus
   * [[Errata|The New Turing Omnibus Errata]]
+  * [[Chapter 66: Church's Thesis|The New Turing Omnibus Chapter 66 Church's Thesis]]
   * [[Chapter 11: Search Trees|The New Turing Omnibus Chapter 11 Search Trees]]
   * [[Chapter 8: Random Numbers|The New Turing Omnibus Chapter 8 Random Numbers]]
   * [[Chapter 35: Sequential Sorting|The New Turing Omnibus Chapter 35 Sequential Sorting]]
