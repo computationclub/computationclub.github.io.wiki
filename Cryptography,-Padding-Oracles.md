@@ -39,3 +39,7 @@
 * [Dan Boneh, Stanford University, "Cryptography I"](https://www.coursera.org/learn/crypto)
 * [Rob Heaton, "The Padding Oracle Attack - why crypto is terrifying"](http://robertheaton.com/2013/07/29/padding-oracle-attack/)
 * [Bruce Barnett, "CBC Padding Oracle Attacks Simplified – Key concepts and pitfalls"](https://grymoire.wordpress.com/2014/12/05/cbc-padding-oracle-attacks-simplified-key-concepts-and-pitfalls/)
+
+## Ruby Implementation
+
+* An implementation of the padding oracle attack capable of decrypting a ciphertext encoded with DES and AES with cipher block chaining in Ruby: [`padding-oracles`](https://github.com/mudge/padding-oracles/)
