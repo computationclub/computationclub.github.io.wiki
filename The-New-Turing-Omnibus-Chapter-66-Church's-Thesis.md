@@ -12,4 +12,4 @@ http://lanyrd.com/2016/london-computation-club-churchs-thesis
 
 - [Annotated guide for Turing's 1936 paper](http://www.theannotatedturing.com/)
 - [Turing's 1936 paper](https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf)
-- [The Chomsky Hierarchy](https://en.m.wikipedia.org/wiki/Chomsky_hierarchy)
+- [The Chomsky Hierarchy](https://en.wikipedia.org/wiki/Chomsky_hierarchy)
