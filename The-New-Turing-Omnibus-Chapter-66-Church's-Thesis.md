@@ -1,5 +1,9 @@
 http://lanyrd.com/2016/london-computation-club-churchs-thesis
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-09-06/everyone.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-09-06/snacks.jpg)
+
 ![Tom explaining finite state machines](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-09-06/fsm.jpg)
 
 ![Tom explaining deterministic finite automata](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-09-06/dfa.jpg)
