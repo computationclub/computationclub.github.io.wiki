@@ -4,6 +4,8 @@ http://lanyrd.com/2016/london-computation-club-churchs-thesis
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-09-06/snacks.jpg)
 
+Thanks to everyone again for bringing snacks, and particularly James Coglan for some homemade focaccia!
+
 ![Tom explaining finite state machines](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-09-06/fsm.jpg)
 
 ![Tom explaining deterministic finite automata](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-09-06/dfa.jpg)
