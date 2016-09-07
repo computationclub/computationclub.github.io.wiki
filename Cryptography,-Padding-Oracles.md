@@ -39,7 +39,6 @@
   * ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-08-23/attack.jpg)
   * ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-08-23/padding-1.jpg)
   * ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-08-23/padding-2.jpg)
-  * ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-08-23/padding-attack.jpg)
   * Review CBC and how encryption and decryption works, concentrating on XOR
   * Padding errors
   * Guess the last byte of a block by exploiting padding checks
@@ -56,5 +55,5 @@
 ## Ruby Implementation
 
 * An implementation of the padding oracle attack capable of decrypting a ciphertext encoded with DES and AES with cipher block chaining in Ruby: [`padding-oracles`](https://github.com/mudge/padding-oracles/)
+  * ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-08-23/padding-attack.jpg)
   * ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-08-23/cipher.jpg)
-  * ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-08-23/)
