@@ -1,0 +1,1 @@
+We're holding a meeting on the Lambda Calculus on 20th September 2016. Details [here](http://lanyrd.com/2016/london-computation-club-lambda-calculus/).
