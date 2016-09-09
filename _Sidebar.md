@@ -4,6 +4,7 @@
 * Miscellaneous
   * [[Computer Music Workshop]]
   * [[Cryptography, Padding Oracles]]
+  * [[Lambda Calculus]]
 * The New Turing Omnibus
   * [[Errata|The New Turing Omnibus Errata]]
   * [[Chapter 66: Church's Thesis|The New Turing Omnibus Chapter 66 Church's Thesis]]
