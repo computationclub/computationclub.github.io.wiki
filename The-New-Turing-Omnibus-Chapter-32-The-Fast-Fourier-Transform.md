@@ -26,6 +26,7 @@
 
 * Kalid Azad, "[An Interactive Guide To The Fourier Transform](http://betterexplained.com/articles/an-interactive-guide-to-the-fourier-transform/)"
 * Simon Xu, "[The FFT Algorithm - Simple Step by Step](https://www.youtube.com/watch?v=htCj9exbGo0)"
+* Brad G Osgood, [Stanford University EE261 - The Fourier Transform and its Applications](https://see.stanford.edu/Course/EE261)
 
 ## Thanks
 
