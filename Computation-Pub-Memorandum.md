@@ -19,4 +19,10 @@ Things people mentioned:
 
 ## 13th September, 2016
 
-- TODO
+- Chris L recommended http://www.bbc.co.uk/programmes/b07lpgrq
+- Chris L recommended https://en.wikipedia.org/wiki/The_New_York_Trilogy
+- James A and Tom S recommended https://en.wikipedia.org/wiki/Stories_of_Your_Life_and_Others
+- James A recommended https://en.wikipedia.org/wiki/Southern_Reach_Trilogy
+- James C and Tom S recommended https://en.wikipedia.org/wiki/Victoria_(2015_film)
+- Everyone recommended https://en.wikipedia.org/wiki/Pi_(film) to Chris P
+- Tom S mentioned http://www.businessinsider.com/givedirectly-basic-income-experiment-unexpected-trouble-2016-9
