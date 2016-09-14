@@ -16,3 +16,7 @@ Things people mentioned:
   > also neat how the middleware increments and decrements a counter (inside a critical section) when requests go into and out of the underlying app, so that `#wait_for_pending_requests?` can spin until the counter becomes zero  
   > it’s all pretty nice
 - Chris L mentioned [the userR! conference](http://user2016.org/)
+
+## 13th September, 2016
+
+- TODO
