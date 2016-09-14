@@ -27,3 +27,4 @@ Things people mentioned:
 - Everyone recommended https://en.wikipedia.org/wiki/Pi_(film) to Chris P
 - Tom S recommended http://www.bbc.co.uk/iplayer/episode/p040trv9/fleabag-episode-1
 - Tom S mentioned http://www.businessinsider.com/givedirectly-basic-income-experiment-unexpected-trouble-2016-9
+- https://en.wikipedia.org/wiki/Permutation_City was recommended for anyone interested in computation
