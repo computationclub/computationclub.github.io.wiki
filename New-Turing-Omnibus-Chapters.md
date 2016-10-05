@@ -52,7 +52,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - 49: Shannon's Theory
 - 50: Detecting Primes
 - 51: Universal Turing Machines
-- 52: Text Compression
+- [[52: Text Compression|The New Turing Omnibus Chapter 52 Text Compression]]
 - 53: Disk Operating Systems
 - 54: NP-Complete Problems
 - [[55: Iteration and Recursion|The-New-Turing-Omnibus-Chapter-55-Iteration-and-Recursion]]
