@@ -28,6 +28,7 @@
   * [[Chapter 55: Iteration and Recursion|The New Turing Omnibus Chapter 55 Iteration and Recursion]]
   * [[Chapter 19: Computer Vision|The New Turing Omnibus Chapter 19 Computer Vision]]
   * [[Chapter 61: Searching Strings|The New Turing Omnibus Chapter 61 Searching Strings]]
+  * [[Chapter 52: Text Compression|The New Turing Omnibus Chapter 52 Text Compression]]
 * Elements of Computing Systems
   * [Chapter 1](https://groups.google.com/forum/#!msg/london-computation-club/oiTVvGynzYs/sHX7SRVXy3IJ)
   * [[Chapter 2|Elements of Computing Systems Chapter 2]]
