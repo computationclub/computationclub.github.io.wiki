@@ -16,6 +16,7 @@
 
 - [Wikipedia: Huffman coding](https://en.wikipedia.org/wiki/Huffman_coding)
 - [Scientific American Article on David A. Huffman](http://www.huffmancoding.com/my-uncle/scientific-american)
+- [Index of coincidence](https://en.wikipedia.org/wiki/Index_of_coincidence)
 
 ## Acknowledgements 
 
