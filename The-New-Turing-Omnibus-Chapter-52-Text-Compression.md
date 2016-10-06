@@ -1,4 +1,16 @@
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-10-04/everyone.jpg)
+
 ## The Chapter
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-10-04/frequencies.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-10-04/tree.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-10-04/error.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-10-04/te-symbol.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-10-04/en-symbol.jpg)
 
 ## References
 
