@@ -43,6 +43,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 19: Computer Vision|The-New-Turing-Omnibus-Chapter-19-Computer-Vision]]
 * [[Chapter 61: Searching Strings|The-New-Turing-Omnibus-Chapter-61-Searching-Strings]]
 * [[Chapter 52: Text Compression|The-New-Turing-Omnibus-Chapter-52-Text-Compression]]
+* [[Chapter 22: Minimum spanning trees|The New Turing Omnibus Chapter 22: Minimum spanning trees]]
 * [[Errata|The-New-Turing-Omnibus-Errata]]
 
 ### Elements of Computing Systems
