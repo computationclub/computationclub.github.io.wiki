@@ -29,6 +29,7 @@
   * [[Chapter 19: Computer Vision|The New Turing Omnibus Chapter 19 Computer Vision]]
   * [[Chapter 61: Searching Strings|The New Turing Omnibus Chapter 61 Searching Strings]]
   * [[Chapter 52: Text Compression|The New Turing Omnibus Chapter 52 Text Compression]]
+  * [[Chapter 22: Minimum spanning tree|The New Turing Omnibus Chapter 22: Minimum spanning trees]]
 * Elements of Computing Systems
   * [Chapter 1](https://groups.google.com/forum/#!msg/london-computation-club/oiTVvGynzYs/sHX7SRVXy3IJ)
   * [[Chapter 2|Elements of Computing Systems Chapter 2]]
