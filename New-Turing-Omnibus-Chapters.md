@@ -22,7 +22,7 @@ Here is a list of chapters in the New Turing Omnibus:
 - [[19: Computer Vision|The-New-Turing-Omnibus-Chapter-19-Computer-Vision]]
 - 20: Karnaugh Maps
 - 21: The Newton-Raphson Method
-- 22: Minimum Spanning Trees
+- [[22: Minimum Spanning Trees|The New Turing Omnibus Chapter 22: Minimum spanning trees]]
 - 23: Generative Grammars
 - 24: Recursion
 - 25: Fast Multiplication
