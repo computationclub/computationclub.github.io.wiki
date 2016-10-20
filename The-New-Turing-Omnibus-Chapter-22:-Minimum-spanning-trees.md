@@ -23,6 +23,8 @@
 ![Tom Stuart draws a steiner tree](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-10-19/tom-describes-a-steiner-tree.jpg)
 ![Tom Stuart describes a possible solution to the steiner tree problem](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-10-19/tom-describes-a-possible-steiner-tree-solution-approach.jpg)
 
+Tom also mentioned how seemingly similar minimum spanning tree and [travelling salesman](https://en.wikipedia.org/wiki/Travelling_salesman_problem) problems end up having very different complexities.
+
 ### Show'n'tell
 
 ![Dmitry Kandalov shows off Chris Patuzzo's Javascript implementation of the algorithm](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-10-19/dmitry-shows-chris-js-implementation.jpg)
