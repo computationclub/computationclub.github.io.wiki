@@ -34,8 +34,8 @@
 ### A few days after that...
 
 - [ ] Find the most popular proposal and pick it as the winner
-- [ ] Add the next meeting to the [series on Lanyrd](http://lanyrd.com/series/london-computation-club/) (currently we meet fortnightly on a Tuesday 6.30-8.30pm)
-- [ ] Ask Tom Stuart to claim the newly created meeting so that he can set a custom URL. You don't need to wait for this to use the default URL though — it will redirect automatically
+- [ ] Create an online event using an appropriate service that allows us to measure attendance.  We prefer to add it to the [series on Lanyrd](http://lanyrd.com/series/london-computation-club/), but the service seems increasingly unreliable.  Try something else like [Attending.io](https://attending.io).
+  * [ ] If using Lanyrd ask Tom Stuart to claim the newly created meeting so that he can set a custom URL. You don't need to wait for this to use the default URL though — it will redirect automatically
 - [ ] Announce results!
   * [ ] Slack
   * [ ] The [mailing list](https://groups.google.com/forum/#!forum/london-computation-club)
