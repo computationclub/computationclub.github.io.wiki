@@ -2,7 +2,7 @@ On Tuesday the 1st November 2016 we experienced the Sentient (almost) beta launc
 
 Sentient is a high-level, declarative programming language, created by Chris Patuzzo, that lets you describe what your problem is and not how to solve it. Sentient tries to figure that out for itself. 
 
-We paired up and worked through the examples at [[http://sentient-lang.org/tutorial/introduction]]
+We paired up and worked through the examples at [[http://sentient-lang.org/exercises.pdf]]. Brute force was applied sparingly. We were satisfied that we could find the smallest total for a 4x4 magic square. As far as I know, no one solved the magic cube during the meeting.
 
 ## Examples we worked through during the meeting
 
