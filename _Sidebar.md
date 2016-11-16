@@ -2,6 +2,7 @@
 * [[Call for Proposals]]
 * [[Things to read or do next]]
 * Miscellaneous
+  * [[Sentient Beta Launch]]
   * [[Computer Music Workshop]]
   * [[Cryptography, Padding Oracles]]
   * [[Lambda Calculus]]
