@@ -34,7 +34,7 @@
 ### A few days after that...
 
 - [ ] Find the most popular proposal and pick it as the winner
-- [ ] Create an online event using an appropriate service that allows us to measure attendance.  We prefer to add it to the [series on Lanyrd](http://lanyrd.com/series/london-computation-club/), but the service seems increasingly unreliable.  Try something else like [Attending.io](https://attending.io).
+- [ ] Create an online event using an appropriate service that allows us to measure attendance.  We prefer to add it to [Attending.io](https://attending.io) as Lanyrd is too unreliable.
   * [ ] If using Lanyrd ask Tom Stuart to claim the newly created meeting so that he can set a custom URL. You don't need to wait for this to use the default URL though — it will redirect automatically
 - [ ] Announce results!
   * [ ] Slack
