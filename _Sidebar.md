@@ -31,6 +31,7 @@
   * [[Chapter 61: Searching Strings|The New Turing Omnibus Chapter 61 Searching Strings]]
   * [[Chapter 52: Text Compression|The New Turing Omnibus Chapter 52 Text Compression]]
   * [[Chapter 22: Minimum spanning tree|The New Turing Omnibus Chapter 22: Minimum spanning trees]]
+  * [[Chapter 64: Logic Programming|The New Turing Omnibus Chapter 64: Logic Programming]]
 * Elements of Computing Systems
   * [Chapter 1](https://groups.google.com/forum/#!msg/london-computation-club/oiTVvGynzYs/sHX7SRVXy3IJ)
   * [[Chapter 2|Elements of Computing Systems Chapter 2]]
