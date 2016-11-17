@@ -1,0 +1,1 @@
+On Wednesday 16th November, we met to discuss Logic Programming.
