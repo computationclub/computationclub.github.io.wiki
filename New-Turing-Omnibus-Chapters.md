@@ -64,6 +64,6 @@ Here is a list of chapters in the New Turing Omnibus:
 - [[61: Searching Strings|The-New-Turing-Omnibus-Chapter-61-Searching-Strings]]
 - 62: Parallel Computing
 - 63: The Word Problem
-- 64: Logic Programming
+- [[64: Logic Programming|The-New-Turing-Omnibus-Chapter-64-Logic-Programming]]
 - 65: Relational Data Bases
 - [[66: Church's Thesis|The New Turing Omnibus Chapter 66 Church's Thesis]]
