@@ -45,6 +45,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 61: Searching Strings|The-New-Turing-Omnibus-Chapter-61-Searching-Strings]]
 * [[Chapter 52: Text Compression|The-New-Turing-Omnibus-Chapter-52-Text-Compression]]
 * [[Chapter 22: Minimum spanning trees|The New Turing Omnibus Chapter 22: Minimum spanning trees]]
+* [[Chapter 64: Logic Programming|The New Turing Omnibus Chapter 64: Logic Programming]]
 * [[Errata|The-New-Turing-Omnibus-Errata]]
 
 ### Elements of Computing Systems
