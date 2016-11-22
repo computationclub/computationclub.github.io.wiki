@@ -1,1 +1,1 @@
-On Wednesday 16th November, we met to discuss Logic Programming.
+On Wednesday 16th November, we met to discuss Logic Programming.![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-16/everyone-left.jpg)![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-16/everyone-right.jpg)![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-16/peano-arithmetic.jpg)
