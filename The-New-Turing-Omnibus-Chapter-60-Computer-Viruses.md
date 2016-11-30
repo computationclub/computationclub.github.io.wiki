@@ -12,3 +12,4 @@
 * [DDoS attacks that crippled GitHub linked to Great Firewall of China](http://arstechnica.com/security/2015/04/ddos-attacks-that-crippled-github-linked-to-great-firewall-of-china/)
 * [Fuzz testing](https://en.wikipedia.org/wiki/Fuzz_testing)
 * [Hypothesis](http://hypothesis.works/)
+* [American Fuzzy Lop](http://lcamtuf.coredump.cx/afl/)
