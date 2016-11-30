@@ -1,3 +1,15 @@
+## Photos
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/james-panorama.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/murray-bread.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/dmitry.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/pub.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/epiphany.gif)
+
 ## References
 
 * [Ken Thompson, "Reflections on Trusting Trust"](https://www.ece.cmu.edu/~ganger/712.fall02/papers/p761-thompson.pdf)
