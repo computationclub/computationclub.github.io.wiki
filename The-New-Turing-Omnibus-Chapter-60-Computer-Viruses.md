@@ -5,3 +5,6 @@
 * [An Unprecedented Look at Stuxnet, the World’s First Digital Weapon](https://www.wired.com/2014/11/countdown-to-zero-day-stuxnet/)
 * [Radiolab, "Darkode"](http://www.radiolab.org/story/darkode/)
 * [Why are the Microsoft Office file formats so complicated? (And some workarounds)](http://www.joelonsoftware.com/items/2008/02/19.html)
+* [System Integrity Protection](https://en.wikipedia.org/wiki/System_Integrity_Protection)
+* [Gatekeeper](https://en.wikipedia.org/wiki/Gatekeeper_(macOS))
+* [Address space layout randomization](https://en.wikipedia.org/wiki/Address_space_layout_randomization)
