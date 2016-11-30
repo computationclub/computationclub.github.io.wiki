@@ -1,6 +1,6 @@
 ## References
 
-* [Ken Thompson, "Reflections on Trusting Trust"](https://www.ece.cmu.edu/~ganger/712.fall02/papers/p761-thompson.pdf);
+* [Ken Thompson, "Reflections on Trusting Trust"](https://www.ece.cmu.edu/~ganger/712.fall02/papers/p761-thompson.pdf)
 * [Compromising a Linux desktop using... 6502 processor opcodes on the NES?!](http://scarybeastsecurity.blogspot.co.uk/2016/11/0day-exploit-compromising-linux-desktop.html?m=1)
 * [An Unprecedented Look at Stuxnet, the World’s First Digital Weapon](https://www.wired.com/2014/11/countdown-to-zero-day-stuxnet/)
 * [Radiolab, "Darkode"](http://www.radiolab.org/story/darkode/)
