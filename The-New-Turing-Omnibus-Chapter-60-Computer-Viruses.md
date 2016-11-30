@@ -4,3 +4,4 @@
 * [Compromising a Linux desktop using... 6502 processor opcodes on the NES?!](http://scarybeastsecurity.blogspot.co.uk/2016/11/0day-exploit-compromising-linux-desktop.html?m=1)
 * [An Unprecedented Look at Stuxnet, the World’s First Digital Weapon](https://www.wired.com/2014/11/countdown-to-zero-day-stuxnet/)
 * [Radiolab, "Darkode"](http://www.radiolab.org/story/darkode/)
+* [Why are the Microsoft Office file formats so complicated? (And some workarounds)](http://www.joelonsoftware.com/items/2008/02/19.html)
