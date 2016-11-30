@@ -6,10 +6,6 @@
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/murray-bread.jpg)
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/pub.jpg)
-
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/epiphany.gif)
-
 ## References
 
 * [Ken Thompson, "Reflections on Trusting Trust"](https://www.ece.cmu.edu/~ganger/712.fall02/papers/p761-thompson.pdf)
@@ -26,3 +22,9 @@
 * [Hypothesis](http://hypothesis.works/)
 * [American Fuzzy Lop](http://lcamtuf.coredump.cx/afl/)
 * [Hacking 27% of the Web via WordPress Auto-Update](https://www.wordfence.com/blog/2016/11/hacking-27-web-via-wordpress-auto-update/)
+
+## The Pub
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/pub.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/epiphany.gif)
