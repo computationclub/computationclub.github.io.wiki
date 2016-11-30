@@ -8,3 +8,4 @@
 * [System Integrity Protection](https://en.wikipedia.org/wiki/System_Integrity_Protection)
 * [Gatekeeper](https://en.wikipedia.org/wiki/Gatekeeper_(macOS))
 * [Address space layout randomization](https://en.wikipedia.org/wiki/Address_space_layout_randomization)
+* [Using Klee to automate discovery of errors](https://feliam.wordpress.com/2010/10/07/the-symbolic-maze/)
