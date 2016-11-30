@@ -2,9 +2,9 @@
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/james-panorama.jpg)
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/murray-bread.jpg)
-
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/dmitry.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/murray-bread.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/pub.jpg)
 
@@ -25,3 +25,4 @@
 * [Fuzz testing](https://en.wikipedia.org/wiki/Fuzz_testing)
 * [Hypothesis](http://hypothesis.works/)
 * [American Fuzzy Lop](http://lcamtuf.coredump.cx/afl/)
+* [Hacking 27% of the Web via WordPress Auto-Update](https://www.wordfence.com/blog/2016/11/hacking-27-web-via-wordpress-auto-update/)
