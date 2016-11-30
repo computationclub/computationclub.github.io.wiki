@@ -23,6 +23,11 @@
 * [American Fuzzy Lop](http://lcamtuf.coredump.cx/afl/)
 * [Hacking 27% of the Web via WordPress Auto-Update](https://www.wordfence.com/blog/2016/11/hacking-27-web-via-wordpress-auto-update/)
 
+## Retrospective
+
+* There were comments that the chapter seemed light on content and has not aged particularly well (especially relative to the other chapters we've discussed) and whether its selection betrayed a lack of enthusiasm for the book's remaining chapters
+* As there's only one more meeting this year, we decided to do one more chapter from the book and then start the new year by picking a new central theme for the club (see [[Things to read or do next]])
+
 ## The Pub
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-11-29/pub.jpg)
