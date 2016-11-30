@@ -9,3 +9,6 @@
 * [Gatekeeper](https://en.wikipedia.org/wiki/Gatekeeper_(macOS))
 * [Address space layout randomization](https://en.wikipedia.org/wiki/Address_space_layout_randomization)
 * [Using Klee to automate discovery of errors](https://feliam.wordpress.com/2010/10/07/the-symbolic-maze/)
+* [DDoS attacks that crippled GitHub linked to Great Firewall of China](http://arstechnica.com/security/2015/04/ddos-attacks-that-crippled-github-linked-to-great-firewall-of-china/)
+* [Fuzz testing](https://en.wikipedia.org/wiki/Fuzz_testing)
+* [Hypothesis](http://hypothesis.works/)
