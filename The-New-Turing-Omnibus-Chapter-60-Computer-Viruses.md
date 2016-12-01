@@ -22,6 +22,7 @@
 * [Hypothesis](http://hypothesis.works/)
 * [American Fuzzy Lop](http://lcamtuf.coredump.cx/afl/)
 * [Hacking 27% of the Web via WordPress Auto-Update](https://www.wordfence.com/blog/2016/11/hacking-27-web-via-wordpress-auto-update/)
+* [What is Apple’s new Secure Enclave and why is it important?](https://www.quora.com/What-is-Apple%E2%80%99s-new-Secure-Enclave-and-why-is-it-important)
 
 ## Retrospective
 
