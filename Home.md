@@ -22,7 +22,6 @@ Here you can find write-ups of our past meetings and propose topics for future o
 
 [[Table of Contents|New Turing Omnibus Chapters]]
 
-* [[Chapter 66: Church's Thesis|The New Turing Omnibus Chapter 66 Church's Thesis]]
 * [[Chapter 11: Search Trees|The New Turing Omnibus Chapter 11 Search Trees]]
 * [[Chapter 8: Random Numbers|The New Turing Omnibus Chapter 8 Random Numbers]]
 * [[Chapter 35: Sequential Sorting|The New Turing Omnibus Chapter 35 Sequential Sorting]]
@@ -43,6 +42,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 55: Iteration and Recursion|The New Turing Omnibus Chapter 55 Iteration and Recursion]]
 * [[Chapter 19: Computer Vision|The-New-Turing-Omnibus-Chapter-19-Computer-Vision]]
 * [[Chapter 61: Searching Strings|The-New-Turing-Omnibus-Chapter-61-Searching-Strings]]
+* [[Chapter 66: Church's Thesis|The New Turing Omnibus Chapter 66 Church's Thesis]]
 * [[Chapter 52: Text Compression|The-New-Turing-Omnibus-Chapter-52-Text-Compression]]
 * [[Chapter 22: Minimum spanning trees|The New Turing Omnibus Chapter 22: Minimum spanning trees]]
 * [[Chapter 64: Logic Programming|The New Turing Omnibus Chapter 64: Logic Programming]]
