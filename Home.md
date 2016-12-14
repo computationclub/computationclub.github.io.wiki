@@ -47,6 +47,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 22: Minimum spanning trees|The New Turing Omnibus Chapter 22: Minimum spanning trees]]
 * [[Chapter 64: Logic Programming|The New Turing Omnibus Chapter 64: Logic Programming]]
 * [[Chapter 60: Computer Viruses|The New Turing Omnibus Chapter 60 Computer Viruses]]
+* [[Show & Tell|The New Turing Omnibus Show & Tell]]
 * [[Errata|The-New-Turing-Omnibus-Errata]]
 
 ### Elements of Computing Systems
