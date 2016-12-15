@@ -51,6 +51,8 @@ Inspired in no small part by the amount of [Silicon Valley](https://en.wikipedia
 
 Chris then demonstrated a parser he'd written to work with a text-based file format using the [Parslet](http://kschiess.github.io/parslet/) gem.
 
+Finally, Tom demonstrated the latest version of his Lambda Calculus workshop which is now a [React](https://facebook.github.io/react/), browser-based application rather than being a command line tool as it was when he ran [the meeting for the club](https://github.com/computationclub/computationclub.github.io/wiki/Lambda-Calculus).
+
 ## What's Next?
 
 We decided to take a break over the Christmas holidays and return in the new year to start a new topic as voting for The New Turing Omnibus seemed to reveal that we were done with the book.
