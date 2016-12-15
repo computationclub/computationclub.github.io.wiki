@@ -2,7 +2,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/panorama.jpg)
 
-We began the meeting with an especially large glut of snacks with a vaguely festive theme (though Tom was disappointed not to find accidentally vegan mince pies in Tesco) and decided to work chronologically through our meetings since [our last retrospective](https://github.com/computationclub/computationclub.github.io/wiki/Elements-of-Computing-Systems-Retrospective), showing off any software we'd built.
+We began the meeting with an especially large glut of snacks with a vaguely festive theme (though Tom was disappointed not to find accidentally vegan mince pies in Tesco) and decided to work chronologically through our meetings since [our last retrospective](https://github.com/computationclub/computationclub.github.io/wiki/Elements-of-Computing-Systems-Retrospective), showing off any software we'd built along the way.
  
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/bread-slicing.jpg)
 
