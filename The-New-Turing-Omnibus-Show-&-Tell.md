@@ -6,7 +6,7 @@ We began the meeting with an especially large glut of snacks with a vaguely fest
  
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/bread-slicing.jpg)
 
-We started with [Search Trees](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-11-Search-Trees) but unfortunately [Jamie's visual implementation](http://nto.jgwhite.co.uk/search-trees) is no longer available though Paul struggled to remember [his implementation in Ruby](https://github.com/mudge/new-turing-omnibus/tree/master/search-trees) and the associated misadventures with [persistent data structures](https://en.wikipedia.org/wiki/Persistent_data_structure).
+We started with [Search Trees](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-11-Search-Trees) but unfortunately [Jamie's visual implementation](http://nto.jgwhite.co.uk/search-trees) is no longer available and Paul struggled to remember [his implementation in Ruby](https://github.com/mudge/new-turing-omnibus/tree/master/search-trees) and the associated misadventures with [persistent data structures](https://en.wikipedia.org/wiki/Persistent_data_structure).
  
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/chris-choosing-beer.jpg)
 
