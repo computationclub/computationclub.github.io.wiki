@@ -33,9 +33,27 @@ We moved onto [Public Key Cryptography](https://github.com/computationclub/compu
 
 We played a thrilling game of noughts and crosses against an intelligence of our own devising both [in Ruby](https://github.com/computationclub/noughts-and-crosses) and [in the browser](http://tuzz.github.io/new-turing-omnibus/6-game-trees/index.html) thanks to the [Game Trees](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-6-Game-Trees) meeting.
 
+Next was [Gödel's Theorem](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-5-G%C3%B6del%27s-Theorem) and [Chris' Gödel number encoder/decoder](http://tuzz.github.io/new-turing-omnibus/5-godels-theorem/index.html).
+
+Having seen Sentient develop over the course of the year, it was time to revisit a meeting (and one of our most popular at that) all about it: [Satisfiability](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-34-Satisfiability-%28also-featuring%3A-Sentient%29). We marvelled at [Chris' visualisation of Sentient's execution model](https://sentient-lang.github.io/sentient-lang/examples/executionModel/) and only mildly teased him about implementing so much layout logic in canvas, "if only the browser had some way to draw boxes with text in".
+
+We skimmed past [the code](https://github.com/computationclub/game-of-life) written by various pairs during our [Cellular Automata](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-44-Cellular-Automata) meeting and rediscovered a highlight of the year: [Chris' Quad Trees/Mandelbrot/Minimax mashup game](http://tuzz.github.io/new-turing-omnibus/47-storing-images/index.html).
+
+With little time left, Leo demonstrated his [noisy](https://github.com/leocassarani/noisy) command-line utility written for [Error Correcting Codes](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-12-Error-Correcting-Codes) and moved onto any software written _outside_ the meetings but inspired by the club.
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/matt-sneer.jpg)
 
+Paul demonstrated and explained a pagination technique he'd developed with the help of the club for use at [his day job](https://www.altmetric.com/) to optimise for users accessing pages at the beginning and end of very large ranges, e.g. to over 1 million pages.
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/altmetric.jpg)
+
+Inspired in no small part by the amount of [Silicon Valley](https://en.wikipedia.org/wiki/Silicon_Valley_(TV_series)) he was watching at the time, [this "middle-out" pagination](https://gist.github.com/mudge/070e099d7b942199be1aa724e06f6625) works by flipping the order, limit and offset of database queries around a central pivot in a range of rows. This is based on the assumption that the first page of a result set ordered in one direction (e.g. by score and primary key ascending) is the same as the last page ordered in the _opposite_ direction (e.g. by score and primary key _descending_). The club was instrumental in helping calculate the right limit and offset: specifically translating a page number which will always be incrementing into a limit and offset that might be coming from either end of the result set.
+
+Chris then demonstrated a parser he'd written to work with a text-based file format using the [Parslet](http://kschiess.github.io/parslet/) gem.
+
+## What's Next?
+
+We decided to take a break over the Christmas holidays and return in the new year to start a new topic as voting for The New Turing Omnibus seemed to reveal that we were done with the book.
 
 ## Thanks
 
