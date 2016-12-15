@@ -59,4 +59,4 @@ We decided to take a break over the Christmas holidays and return in the new yea
 
 ## Thanks
 
-Thanks to Leo and Geckoboard for hosting, to Tom for driving, Chris for demoing his parser, everyone who built things over the past year and to all those who contributed to the festive cornucopia of snacks we enjoyed.
+Thanks to Leo and Geckoboard for hosting, to Tom for driving and his photographs, Chris for demoing his parser, everyone who built things over the past year and to all those who contributed to the festive cornucopia of snacks we enjoyed.
