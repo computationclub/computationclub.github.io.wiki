@@ -1,6 +1,16 @@
 ## The Meeting
 
-TBD
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/panorama.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/bread-slicing.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/chris-choosing-beer.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/paul-mid-cheese.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/matt-sneer.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/altmetric.jpg)
 
 ## Thanks
 
