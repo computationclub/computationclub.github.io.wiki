@@ -6,11 +6,11 @@ We began the meeting with an especially large glut of snacks with a vaguely fest
  
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/bread-slicing.jpg)
 
-We started with [Search Trees](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-11-Search-Trees) but unfortunately [Jamie's visual implementation](http://nto.jgwhite.co.uk/search-trees) is no longer available and Paul struggled to remember [his implementation in Ruby](https://github.com/mudge/new-turing-omnibus/tree/master/search-trees) and the associated misadventures with [persistent data structures](https://en.wikipedia.org/wiki/Persistent_data_structure).
+We started with [Search Trees](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-11-Search-Trees) but unfortunately [Jamie's visual implementation](http://nto.jgwhite.co.uk/search-trees) is no longer available and Paul struggled to remember [his implementation in Ruby](https://github.com/mudge/new-turing-omnibus/tree/master/search-trees) and his associated misadventures with [persistent data structures](https://en.wikipedia.org/wiki/Persistent_data_structure).
  
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/chris-choosing-beer.jpg)
 
-We then moved onto [Random Numbers](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-8-Random-Numbers) and enjoyed rediscovering [a visualisation of the logistic function](https://jsfiddle.net/k8s23294/5/embedded/result/) that a few members of the club had built together to explore the chaotic behaviour of the function. We put Geckoboard's AirPlay to the test by [sharing Kevin's amazing visualisation of pseudo-randomness](http://ryman.github.io/new-turing-omnibus/8%20-%20Random%20Numbers/random_walks.html).
+We then moved onto [Random Numbers](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-8-Random-Numbers) and enjoyed rediscovering [a visualisation of the logistic function](https://jsfiddle.net/k8s23294/5/embedded/result/) that a few members of the club had built together to explore its chaotic behaviour. We put Geckoboard's AirPlay to the test by [sharing Kevin's amazing visualisation of pseudo-randomness](http://ryman.github.io/new-turing-omnibus/8%20-%20Random%20Numbers/random_walks.html).
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-12-13/paul-mid-cheese.jpg)
 
