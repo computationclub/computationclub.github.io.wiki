@@ -5,4 +5,4 @@ To propose new topics for an interstitial meeting, feel free to leave your sugge
 ## Proposals
 
 * **What Even Is A React (And So Can You!)**
-  * **Tom S:** React is conceptually simple but surprisingly difficult to understand from the outside. In this extremely hands-on workshop we’ll instead learn about React… from the INSIDE. I have written tests that explain the important bits of the React API; you will make each test pass by writing JavaScript. You’ll finish with your own toy version of React that does the main stuff that real React does, just without all the clever gubbins.
+  * **Tom S:** React is conceptually simple but surprisingly difficult to understand from the outside. In this extremely hands-on workshop we’ll instead learn about React… from the INSIDE. I have written tests that explain the important bits of the React API; you will make each test pass by writing JavaScript. Eventually you’ll have your own toy version of React that does the main stuff that real React does, just without all the clever gubbins.
