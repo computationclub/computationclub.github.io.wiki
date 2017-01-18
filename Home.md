@@ -4,12 +4,16 @@ Here you can find write-ups of our past meetings and propose topics for future o
 
 * [[Home]]
 * [[Call for Proposals]]
-* [[Things to read or do next]]
 * [[Meeting checklist]]
 * [[Computation Pub Memorandum]]
 * [[Hosting a conference]]
 
 ## Meetings
+
+## Choosing a Topic
+
+* [[17th January 2017|What Next? January 2017]]
+* [[8th September 2015|Things to read or do next]]
 
 ### Miscellaneous
 
