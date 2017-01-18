@@ -1,3 +1,3 @@
-As a club, we're interested in exploring all areas of computation and are currently reading the [New Turing Omnibus](http://www.amazon.co.uk/gp/product/0805071660/ref=as_li_tl?ie=UTF8&camp=1634&creative=19450&creativeASIN=0805071660&linkCode=as2&tag=computationclub-21) as a gateway to many topics in the field.
+As a club, we're interested in exploring all areas of computation and are currently reading the [Types and Programming Languages](http://amzn.to/2iPlwbj). Alongside regular meetings about the book, we hold regular "interstitial" meetings about other topics.
 
-To propose new topics for the club to discuss and to vote on existing proposals, please join our **[Slack channel](http://computationclub-slack.herokuapp.com/) and add posts and reactions in the `#votes` channel**.
+To propose new topics for an interstitial meeting, feel free to leave your suggestion below.
