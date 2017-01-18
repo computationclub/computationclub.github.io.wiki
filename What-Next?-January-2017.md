@@ -1,20 +1,20 @@
 # The Meeting
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-16/panorama.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-17/panorama.jpg)
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-16/leo.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-17/leo.jpg)
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-16/james.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-17/james.jpg)
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-16/tom-squinting.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-17/tom-squinting.jpg)
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-16/chris.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-17/chris.jpg)
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-16/board.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-17/board.jpg)
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-16/ben-and-joel.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-17/ben-and-joel.jpg)
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-16/down-the-stairs.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-17/down-the-stairs.jpg)
 
 # Suggestions
 
