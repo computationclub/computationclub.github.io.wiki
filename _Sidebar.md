@@ -1,6 +1,8 @@
 * [[Home]]
 * [[Call for Proposals]]
-* [[Things to read or do next]]
+* Choosing a Topic
+  * [[17th January 2017|What Next? January 2017]]
+  * [[8th September 2015|Things to read or do next]]
 * Miscellaneous
   * [[Sentient Beta Launch]]
   * [[Computer Music Workshop]]
