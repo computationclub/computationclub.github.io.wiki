@@ -2,6 +2,23 @@
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-17/panorama.jpg)
 
+We began the meeting by welcoming new attendees and introducing ourselves before taking a moment to discuss potential changes to the club before we suggested new topics.
+
+We discussed why many of us attend the club:
+
+* Practical stuff
+* Schedule
+* Bread
+* Conversations
+* Discipline
+* Help others understand/teaching
+* Get through book I'd struggle with on my own
+* Like-minded people
+* Things outside work
+* Joy in the reason we use computers in the first place
+* Theoretical rather than practical
+* Continuing education
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-17/leo.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-17/james.jpg)
