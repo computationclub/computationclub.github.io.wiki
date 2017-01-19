@@ -4,7 +4,7 @@
 
 We began the meeting by welcoming new attendees and introducing ourselves before taking a moment to discuss potential changes to the club before we suggested new topics.
 
-We discussed the difficulty of working through difficult books while still remaining enticing to newcomers. The struggle with books such as [Elements of Computing Systems](http://www.nand2tetris.org/) was that attendance of the club dwindled over the months as missing a single chapter made it difficult to get back on-board (let alone someone wishing to join part way through). This wasn't the case for The New Turing Omnibus due to it having much more discrete chapters but some of us missed the opportunity to really delve into a specific topic.
+We discussed the struggle of working through difficult books while still remaining enticing to newcomers. The struggle with books such as [Elements of Computing Systems](http://www.nand2tetris.org/) was that attendance of the club dwindled over the months as missing a single chapter made it difficult to get back on-board (let alone someone wishing to join part way through). This wasn't the case for The New Turing Omnibus due to it having much more discrete chapters but some of us missed the opportunity to really delve into a specific topic.
 
 To ensure we had a shared understanding of what people wanted out of the club, we discussed our motivations for attending at all:
 
