@@ -55,7 +55,7 @@ The following ideas were discussed in brief:
 
 We each then voted for topics we were interested in pursuing and the clear winner (with 10 votes) was Benjamin C. Pierce's ["Types and Programming Languages"](https://www.cis.upenn.edu/~bcpierce/tapl/) (aka TAPL).
 
-As this is an academic textbook, we agreed that we would also take up the suggestion to hold regular meetings about topics outside the book to break up the pace. A suggestion for this was to pick the runner-up: one of the books from the "Seven <Things> in Seven Weeks" series.
+As this is an academic textbook, we agreed that we would also take up the suggestion to hold regular meetings about topics outside the book to break up the pace. A suggestion for this was to pick the runner-up: one of the books from the "Seven `$Things` in Seven Weeks" series.
 
 With a larger book, we took the opportunity to plan several meetings ahead for the first time and decided on the following:
 
@@ -65,6 +65,8 @@ With a larger book, we took the opportunity to plan several meetings ahead for t
 * First interstitial meeting about another topic on Tuesday 21st March 2017
 
 We also proposed resurrecting a [London Computation Pub](http://london.computation.pub/) on Tuesday 31st January 2017 to fill the gap before the first TAPL meeting.
+
+We were conscious of the fact that, as a textbook, TAPL is much more expensive than other books we've tackled (at ~£50 [from Amazon](http://amzn.to/2iPlwbj)) so we decided to seek discounts and sponsorship to provide copies of the book for club members otherwise unable to acquire them.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-01-17/ben-and-joel.jpg)
 
