@@ -1,3 +1,5 @@
+## Questions about the chapter
+
 > research on typed lambda-calculi is usually concerned with systems in which every well-typed computation is guaranteed to terminate, whereas most programming languages sacrifice this property for the sake of features like recursive function definitions.
 
 1.) Why don't programming languages drop recursive function definitions so they're type systems can guarantee that every well typed computation will eventually terminate?
