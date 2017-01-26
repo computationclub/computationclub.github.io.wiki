@@ -10,15 +10,7 @@
 
 3.) Why can static type systems only prove the absence of bad program behaviour and not the presence? 
 
-> In practice, static typechecking exposes a surprisingly broad range of errors.
-Programmers working in richly typed languages often remark that their
-programs tend to “just work” once they pass the typechecker, much more
-often than they feel they have a right to expect. One possible explanation for
-this is that not only trivial mental slips (e.g., forgetting to convert a string to
-a number before taking its square root), but also deeper conceptual errors
-(e.g., neglecting a boundary condition in a complex case analysis, or confusing
-units in a scientific calculation), will often manifest as inconsistencies at
-the level of types.
+> In practice, static typechecking exposes a surprisingly broad range of errors.  Programmers working in richly typed languages often remark that their programs tend to “just work” once they pass the typechecker, much more often than they feel they have a right to expect. One possible explanation for this is that not only trivial mental slips (e.g., forgetting to convert a string to a number before taking its square root), but also deeper conceptual errors (e.g., neglecting a boundary condition in a complex case analysis, or confusing units in a scientific calculation), will often manifest as inconsistencies at the level of types.
 
 4.) Do Ruby programmers use TDD to mimick static typechecking? If I'm refactoring some code I rely on my test suite to tell me all places that need changing after I change a method or class. Do programmers working in such languages not rely on TDD as heavily as we do?
 
