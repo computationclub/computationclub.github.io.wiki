@@ -44,9 +44,7 @@ I think a type system* tries to give some guarantees about runtime behaviour. Fo
 
 (*) for some definition "type system". Not all type systems are about guarantees. Ruby, for example, uses types to control runtime behaviour, not predict it.
 
-Being static, type systems are necessarily also conservative: they can categorically
-prove the absence of some bad program behaviors, but they cannot
-prove their presence, and hence they must also sometimes reject programs that actually behave well at run time.
+> > Being static, type systems are necessarily also conservative: they can categorically prove the absence of some bad program behaviors, but they cannot prove their presence, and hence they must also sometimes reject programs that actually behave well at run time.
 
 > 3.) Why can static type systems only prove the absence of bad program behaviour and not the presence?
 
