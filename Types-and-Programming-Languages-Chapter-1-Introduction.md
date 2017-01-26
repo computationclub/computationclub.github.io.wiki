@@ -34,7 +34,7 @@ end
 
 7.) Static checks happen before a program is run. Do dynamic checks happen during runtime only and is that why dynamic languages are sometimes slower or less efficient? 
 
-@jcinnamond's reply to the questions above:
+## @jcinnamond's reply to the questions above:
 
 My thoughts on a couple of them:
 
@@ -88,13 +88,13 @@ Spot on. It's also why dynamic languages are considered less reliable, but there
 
 Interestingly, JITs work by using this runtime analysis to rewrite code into more efficient forms (e.g., by removing unnecessary runtime checks) which is how to achieve better performance after some startup time.
 
-@tuzz's reply to the questions above:
+## @tuzz's reply to the questions above:
 
 > 1. Why don't programming languages drop recursive function definitions
 
 Some programming languages do, but in general, recursion is a useful tool that lends itself well to certain kinds of problems. For example, we did a meeting once on the Towers of Hanoi problem which can be solved in just a few lines with recursion.
 
-@jcoglan's reply to the questions above:
+## @jcoglan's reply to the questions above:
 
 re: 1, if you can guarantee that a program will terminate, then it is not Turing-complete. it turns out you can still do many useful things with systems less powerful than Turing machines, but for general-purpose programming you’re going to need them
 
