@@ -22,6 +22,10 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Cryptography, Padding Oracles]]
 * [[Lambda Calculus]]
 
+### Types and Programming Languages
+
+* [[Chapter 1: Introduction|Types & Programming Languages Chapter 1 Introduction]]
+
 ### The New Turing Omnibus
 
 [[Table of Contents|New Turing Omnibus Chapters]]
