@@ -24,7 +24,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 
 ### Types and Programming Languages
 
-* [[Chapter 1: Introduction|Types & Programming Languages Chapter 1 Introduction]]
+* [[Chapter 1: Introduction|Types and Programming Languages Chapter 1 Introduction]]
 
 ### The New Turing Omnibus
 
