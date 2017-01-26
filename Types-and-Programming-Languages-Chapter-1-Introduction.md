@@ -26,7 +26,7 @@ the level of types.
 
 5.) For the above example should we think of modules and classes as ruby modules and classes?
 
-```
+```ruby
 module Rubby
   def interface
     puts "am I the interface the above passage is talking about?"
@@ -62,7 +62,7 @@ The key word here is 'some'. Types are less specific than runtime values, so som
 
 Consider a function in a statically typed language called findUser. This takes a numeric id and returns the corresponding user if the ID exists, or nil if it doesn't. Thus we can say that the return type of that function is (User OR null). Now imagine your code looks like this:
 
-```
+```ruby
 return if user.nil?
 
 print user.name
