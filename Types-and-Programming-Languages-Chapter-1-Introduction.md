@@ -1,6 +1,6 @@
-## 1.1 Types in Computer Science
+# 1.1 Types in Computer Science
 
-### Page 2
+## Page 2
 
 > research on typed lambda-calculi is usually concerned with systems in which every well-typed computation is guaranteed to terminate, whereas most programming languages sacrifice this property for the sake of features like recursive function definitions.
 
@@ -54,9 +54,9 @@
 
     (The statement should really be “type systems cannot prove the presence of bad behaviour IN GENERAL” — for some programs it’s easy to decide that they have bad behaviour.)
 
-## 1.2 What Type Systems Are Good For
+# 1.2 What Type Systems Are Good For
 
-### Page 4
+## Page 4
 
 > In practice, static typechecking exposes a surprisingly broad range of errors.  Programmers working in richly typed languages often remark that their programs tend to “just work” once they pass the typechecker, much more often than they feel they have a right to expect. One possible explanation for this is that not only trivial mental slips (e.g., forgetting to convert a string to a number before taking its square root), but also deeper conceptual errors (e.g., neglecting a boundary condition in a complex case analysis, or confusing units in a scientific calculation), will often manifest as inconsistencies at the level of types.
 
@@ -72,7 +72,7 @@
 
   * [@tomstuart](https://github.com/tomstuart): Yes. You can think of a type system as a set of tests that must pass for _every_ program you write in that language. TDD is a bit less popular in statically typed languages because the type system rules out certain errors automatically.
 
-### Page 5
+## Page 5
 
 > Types show up in the interfaces of modules (and related structures such as classes)
 
@@ -90,7 +90,7 @@
 
   * [@tomstuart](https://github.com/tomstuart): Yes. The “interface” of a module/class is the list of method names along with the argument/return types of each method (e.g. “`#foo` takes a boolean and a string and returns an integer”).
 
-### Page 7
+## Page 7
 
 > Run-time safety is not normally achievable by static typing alone. For example, all of the languages listed as safe in the table above actually perform array-bounds checking dynamically.
 
@@ -114,7 +114,7 @@
 
   * [@tomstuart](https://github.com/tomstuart): Advanced type systems _can_ check this, but they are complicated and restrictive, so most languages don’t try to do it.
 
-## Overall chapter
+# Overall chapter
 
 * [@mrageh](https://github.com/mrageh): Static and dynamic checks are mentioned a few times in the first chapter.
 
