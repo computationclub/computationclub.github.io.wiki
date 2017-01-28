@@ -42,6 +42,14 @@
 
     I think that the wording `absence of bad program behaviour` is awkward here. I think it's clearer to say something like `there are situations where code will be fine at runtime, but the type checker can't guarantee that so it might incorrectly reject valid programs`
 
+    * [@jcoglan](https://github.com/jcoglan): I like @jcinnamond’s findUser example because some type systems will accept that and some will reject it
+
+      e.g. Java’s type system allows calls to null, haskell’s does not
+
+      in Java, `user` would just have type `User`, the fact it can be `null` is not captured
+
+      in Haskell it would be a `Maybe User` and you’d have to explicitly handle that
+
   * [@tomstuart](https://github.com/tomstuart): Because of undecidability. If you write a program that says “if this complicated expression returns true then do something bad, else do something good”, it may not be possible to decide whether the complicated expression returns true without running it. In that case the type system will assume that it is possible for the bad behaviour to happen, even if it actually never happens when the program is run.
 
     (The statement should really be “type systems cannot prove the presence of bad behaviour IN GENERAL” — for some programs it’s easy to decide that they have bad behaviour.)
@@ -103,14 +111,6 @@
     so a database table list like a list of tuples of a certain type
 
     e.g. if your table has three columns of type `int`, `datetime`, and `string`, you can model the table as having type `[(Int, Datetime, String)]` in haskell — then haskell will let that list be any size, but every element will have 3 items of fixed types
-
-    I like @jcinnamond’s findUser example because some type systems will accept that and some will reject it
-
-    e.g. Java’s type system allows calls to null, haskell’s does not
-
-    in Java, `user` would just have type `User`, the fact it can be `null` is not captured
-
-    in Haskell it would be a `Maybe User` and you’d have to explicitly handle that
 
   * [@tomstuart](https://github.com/tomstuart): Advanced type systems _can_ check this, but they are complicated and restrictive, so most languages don’t try to do it.
 
