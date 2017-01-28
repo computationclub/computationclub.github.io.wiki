@@ -2,11 +2,11 @@
 
 > If `t` is in normal form, then `t` is a value.
 
-* [@tomstuart](https://github.com/tomstuart): Notice that this is only true because the language has booleans and nothing else, so it happens to be impossible to “make a mistake” when you write a term.
+* [@tomstuart](https://github.com/tomstuart): Notice that this is _only_ true because the language has booleans and nothing else, so it _happens_ to be impossible to “make a mistake” when you write a term.
 
     The condition in an `if` term inevitably evaluates to a boolean because that’s the only kind of thing there is, so either _E-IfTrue_ or _E-IfFalse_ must eventually apply, and both rules dismantle the `if` and replace it with a smaller expression.
 
-    If the language supported other kinds of thing (e.g. numbers) then this wouldn’t be true any more: a badly-written `if` term with a non-boolean condition doesn’t have an evaluation rule, so it’s in normal form, but it isn’t a value.
+    If the language supported other kinds of thing (e.g. numbers) then this wouldn’t be true any more: a badly-written `if` term with a non-boolean condition doesn’t have an evaluation rule, so it’s in normal form, but it _isn’t_ a value.
 
 # 3.5.12
 
