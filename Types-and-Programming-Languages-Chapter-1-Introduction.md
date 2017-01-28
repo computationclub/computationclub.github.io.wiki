@@ -162,3 +162,9 @@
         because it turns out the JVM is pretty amazing as a platform for your software
 
         e.g. it has a really interesting garbage collector for memory management and can do some impressive optimisations as your program runs
+
+  * [@tuzz](https://github.com/tuzz): My understanding is it’s an abstraction layer that sits between the computer hardware and one or more programming languages. It’s handy because:
+
+    1) If you’re building a new programming language, you gain all the benefits/tooling/performance of a mature VM implementation if you choose to target that. For example, Scala targets the JVM and gets loads of stuff for free like garbage collection and runtime optimisations.
+
+    2) If you’re building a new type of computer architecture, you can run a huge number of programs on that architecture by implementing the VM according to its specification. So if you invented a computer made of Spaghetti, you could run all your Clojure, Scala, JRuby on it by implementing the JVM.
