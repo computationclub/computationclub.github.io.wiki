@@ -10,9 +10,29 @@
 
 * @mrageh: 2.) Does this mean a type system tries to determine how a program would behave during runtime?
 
+  * @jcinnamond: I think a type system* tries to give some guarantees about runtime behaviour. For example you might run a function that returns the number 3. The runtime behaviour will be producing this value. The type system might be able to guarantee that the function produces a number, or that it produces a number greater than zero, or that it produces the value without modifying global state, or whatever. That is, the type system gives some approximation of the runtime behaviour without including all of the detail. In general, the more accurately the type system is able to describe runtime behaviour, the more complex the types involved.
+
+    (*) for some definition "type system". Not all type systems are about guarantees. Ruby, for example, uses types to control runtime behaviour, not predict it.
+
 > Being static, type systems are necessarily also _conservative_: they can categorically prove the _absence_ of some bad program behaviors, but they cannot prove their presence, and hence they must also sometimes reject programs that actually behave well at run time.
 
 * @mrageh: 3.) Why can static type systems only prove the absence of bad program behaviour and not the presence?
+
+  * @jcinnamond: The key word here is 'some'. Types are less specific than runtime values, so sometimes there is not enough information to decide whether or not the value that you will encounter at runtime will cause a problem.
+
+    Consider a function in a statically typed language called findUser. This takes a numeric id and returns the corresponding user if the ID exists, or nil if it doesn't. Thus we can say that the return type of that function is (User OR null). Now imagine your code looks like this:
+
+    ```ruby
+    return if user.nil?
+
+    print user.name
+    ```
+
+    The typechecker will look at the call to `user.name`, and then look at the type of user `(User OR null)` and be unable to guarantee that the call will succeed. So it will reject it because it doesn't know that the bad behaviour (calling `name` on `null`) is impossible in this code. (edited)
+
+    If, however, `findUser` was guaranteed to return a `User` object, or at least to return an object that responded to `name`, then the type checker could guarantee that the call to `user.name` will work. So in this case it will accept the program. (edited)
+
+    I think that the wording `absence of bad program behaviour` is awkward here. I think it's clearer to say something like `there are situations where code will be fine at runtime, but the type checker can't guarantee that so it might incorrectly reject valid programs`
 
 ## 1.2 What Type Systems Are Good For
 
@@ -21,6 +41,14 @@
 > In practice, static typechecking exposes a surprisingly broad range of errors.  Programmers working in richly typed languages often remark that their programs tend to “just work” once they pass the typechecker, much more often than they feel they have a right to expect. One possible explanation for this is that not only trivial mental slips (e.g., forgetting to convert a string to a number before taking its square root), but also deeper conceptual errors (e.g., neglecting a boundary condition in a complex case analysis, or confusing units in a scientific calculation), will often manifest as inconsistencies at the level of types.
 
 * @mrageh: 4.) Do Ruby programmers use TDD to mimic static typechecking? If I'm refactoring some code I rely on my test suite to tell me all places that need changing after I change a method or class. Do programmers working in such languages not rely on TDD as heavily as we do?
+
+  * @jcinnamond: Both tests and types can be used to solve the same problem: providing reassurance that a program operates correctly. Tests do this by running the code and checking that the resulting value is correct, given some specific setup. Types do this by evaluating (but not executing) the code and checking that any resulting value will have some interesting property.
+
+    Types are better than tests for providing guarantees insofar as you can accurately express the runtime behaviour that you are interested in, and be confident that your type is correct. As the behaviour gets harder to express with a type (e.g., "when running this on a Tuesday that is also a leap day and the customer signed up within the last 12 months then do this weird thing...") then tests become better than types.
+
+    You're correct that developers using languages with rich type systems tend to rely on tests less than those with less expressive types. Languages like Ruby that have no static type checking rely exclusively on tests.
+
+    Note also that both tests and types can be used for more than just correctness. In fact both Test Driven Development and Type Driven Development proponents would argue that correctness is the least interesting aspect - that in fact it's all about driving better structure in your code.
 
 ### Page 5
 
@@ -42,65 +70,21 @@
 
 * @mrageh: 6.) Why can't static type systems check for out of bound errors on arrays?
 
+  * @jcinnamond: Not all type systems!
+
+    The problem is that the size of an array, or the index used to access an element, are often unknown at a static analysis phase. So the type system can't express a concept like "this index is within the array bounds" because it doesn't know what the index is, or what the array bounds are.
+
+    Dependently typed languages such as Agda and Idris solve this by having a richer type than an array, typically a Vector that consists of both the array elements and the size of the array. But that is well outside of the scope of TAPL. (I think it comes up in ATITAPL but I haven't read that yet.)
+
 ## Overall chapter
 
 * @mrageh: Static and dynamic checks are mentioned a few times in the first chapter.
 
     7.) Static checks happen before a program is run. Do dynamic checks happen during runtime only and is that why dynamic languages are sometimes slower or less efficient?
 
-## @jcinnamond's reply to the questions above:
+  * @jcinnamond: Spot on. It's also why dynamic languages are considered less reliable, but there is a lack of documentation to support this assumption.
 
-My thoughts on a couple of them:
-
-> 2.) Does this mean a type system tries to determine how a program would behave during runtime?
-
-I think a type system* tries to give some guarantees about runtime behaviour. For example you might run a function that returns the number 3. The runtime behaviour will be producing this value. The type system might be able to guarantee that the function produces a number, or that it produces a number greater than zero, or that it produces the value without modifying global state, or whatever. That is, the type system gives some approximation of the runtime behaviour without including all of the detail. In general, the more accurately the type system is able to describe runtime behaviour, the more complex the types involved.
-
-(*) for some definition "type system". Not all type systems are about guarantees. Ruby, for example, uses types to control runtime behaviour, not predict it.
-
-> > Being static, type systems are necessarily also conservative: they can categorically prove the absence of some bad program behaviors, but they cannot prove their presence, and hence they must also sometimes reject programs that actually behave well at run time.
-
-> 3.) Why can static type systems only prove the absence of bad program behaviour and not the presence?
-
-The key word here is 'some'. Types are less specific than runtime values, so sometimes there is not enough information to decide whether or not the value that you will encounter at runtime will cause a problem.
-
-Consider a function in a statically typed language called findUser. This takes a numeric id and returns the corresponding user if the ID exists, or nil if it doesn't. Thus we can say that the return type of that function is (User OR null). Now imagine your code looks like this:
-
-```ruby
-return if user.nil?
-
-print user.name
-```
-
-The typechecker will look at the call to `user.name`, and then look at the type of user `(User OR null)` and be unable to guarantee that the call will succeed. So it will reject it because it doesn't know that the bad behaviour (calling `name` on `null`) is impossible in this code. (edited)
-
-If, however, `findUser` was guaranteed to return a `User` object, or at least to return an object that responded to `name`, then the type checker could guarantee that the call to `user.name` will work. So in this case it will accept the program. (edited)
-
-I think that the wording `absence of bad program behaviour` is awkward here. I think it's clearer to say something like `there are situations where code will be fine at runtime, but the type checker can't guarantee that so it might incorrectly reject valid programs`
-
-> 4.) Do Ruby programmers use TDD to mimick static typechecking? If I'm refactoring some code I rely on my test suite to tell me all places that need changing after I change a method or class. Do programmers working in such languages not rely on TDD as heavily as we do?
-
-Both tests and types can be used to solve the same problem: providing reassurance that a program operates correctly. Tests do this by running the code and checking that the resulting value is correct, given some specific setup. Types do this by evaluating (but not executing) the code and checking that any resulting value will have some interesting property.
-
-Types are better than tests for providing guarantees insofar as you can accurately express the runtime behaviour that you are interested in, and be confident that your type is correct. As the behaviour gets harder to express with a type (e.g., "when running this on a Tuesday that is also a leap day and the customer signed up within the last 12 months then do this weird thing...") then tests become better than types.
-
-You're correct that developers using languages with rich type systems tend to rely on tests less than those with less expressive types. Languages like Ruby that have no static type checking rely exclusively on tests.
-
-Note also that both tests and types can be used for more than just correctness. In fact both Test Driven Development and Type Driven Development proponents would argue that correctness is the least interesting aspect - that in fact it's all about driving better structure in your code.
-
-> 6.) Why can't static type sytems check for out of bound errors on arrays?
-
-Not all type systems!
-
-The problem is that the size of an array, or the index used to access an element, are often unknown at a static analysis phase. So the type system can't express a concept like "this index is within the array bounds" because it doesn't know what the index is, or what the array bounds are.
-
-Dependently typed languages such as Agda and Idris solve this by having a richer type than an array, typically a Vector that consists of both the array elements and the size of the array. But that is well outside of the scope of TAPL. (I think it comes up in ATITAPL but I haven't read that yet.)
-
-> 7.) Static checks happen before a program is run. Do dynamic checks happen during runtime only and is that why dynamic languages are sometimes slower or less efficient?
-
-Spot on. It's also why dynamic languages are considered less reliable, but there is a lack of documentation to support this assumption.
-
-Interestingly, JITs work by using this runtime analysis to rewrite code into more efficient forms (e.g., by removing unnecessary runtime checks) which is how to achieve better performance after some startup time.
+    Interestingly, JITs work by using this runtime analysis to rewrite code into more efficient forms (e.g., by removing unnecessary runtime checks) which is how to achieve better performance after some startup time.
 
 ## @tuzz's reply to the questions above:
 
