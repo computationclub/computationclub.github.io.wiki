@@ -10,6 +10,7 @@
   * [[Lambda Calculus]]
 * Types and Programming Languages
   * [[Chapter 1: Introduction|Types and Programming Languages Chapter 1 Introduction]]
+  * [[Chapter 3: Untyped Arithmetic Expressions|Types and Programming Languages Chapter 3 Untyped Arithmetic Expressions]]
 * The New Turing Omnibus
   * [[Errata|The New Turing Omnibus Errata]]
   * [[Chapter 11: Search Trees|The New Turing Omnibus Chapter 11 Search Trees]]
