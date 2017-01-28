@@ -35,6 +35,8 @@
     end
     ```
 
+    ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/tapl/ruby-terms-concretely.png)
+
     In which context, exercise 3.2.5 means “prove that this :point_up: program has the same output if you change line 12 to `terms +=`”.
 
 # 3.5.8
