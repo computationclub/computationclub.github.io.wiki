@@ -4,29 +4,29 @@
 
 > research on typed lambda-calculi is usually concerned with systems in which every well-typed computation is guaranteed to terminate, whereas most programming languages sacrifice this property for the sake of features like recursive function definitions.
 
-* @mrageh: Why don't programming languages drop recursive function definitions so their type systems can guarantee that every well typed computation will eventually terminate?
+* [@mrageh](https://github.com/mrageh): Why don't programming languages drop recursive function definitions so their type systems can guarantee that every well typed computation will eventually terminate?
 
-  * @tuzz: Some programming languages do, but in general, recursion is a useful tool that lends itself well to certain kinds of problems. For example, we did a meeting once on the Towers of Hanoi problem which can be solved in just a few lines with recursion.
+  * [@tuzz](https://github.com/tuzz): Some programming languages do, but in general, recursion is a useful tool that lends itself well to certain kinds of problems. For example, we did a meeting once on the Towers of Hanoi problem which can be solved in just a few lines with recursion.
 
-  * @jcoglan: if you can guarantee that a program will terminate, then it is not Turing-complete. it turns out you can still do many useful things with systems less powerful than Turing machines, but for general-purpose programming you’re going to need them
+  * [@jcoglan](https://github.com/jcoglan): if you can guarantee that a program will terminate, then it is not Turing-complete. it turns out you can still do many useful things with systems less powerful than Turing machines, but for general-purpose programming you’re going to need them
 
-  * @tomstuart: They can. These are called “total programming languages”, e.g. the Charity programming language. The downside is that they aren’t as powerful as languages that don’t provide this guarantee.
+  * [@tomstuart](https://github.com/tomstuart): They can. These are called “total programming languages”, e.g. the Charity programming language. The downside is that they aren’t as powerful as languages that don’t provide this guarantee.
 
 > A type system can be regarded as calculating a kind of _static_ approximation to the run-time behaviors of the terms in a program.
 
-* @mrageh: Does this mean a type system tries to determine how a program would behave during runtime?
+* [@mrageh](https://github.com/mrageh): Does this mean a type system tries to determine how a program would behave during runtime?
 
-  * @jcinnamond: I think a type system* tries to give some guarantees about runtime behaviour. For example you might run a function that returns the number 3. The runtime behaviour will be producing this value. The type system might be able to guarantee that the function produces a number, or that it produces a number greater than zero, or that it produces the value without modifying global state, or whatever. That is, the type system gives some approximation of the runtime behaviour without including all of the detail. In general, the more accurately the type system is able to describe runtime behaviour, the more complex the types involved.
+  * [@jcinnamond](https://github.com/jcinnamond): I think a type system* tries to give some guarantees about runtime behaviour. For example you might run a function that returns the number 3. The runtime behaviour will be producing this value. The type system might be able to guarantee that the function produces a number, or that it produces a number greater than zero, or that it produces the value without modifying global state, or whatever. That is, the type system gives some approximation of the runtime behaviour without including all of the detail. In general, the more accurately the type system is able to describe runtime behaviour, the more complex the types involved.
 
     (*) for some definition "type system". Not all type systems are about guarantees. Ruby, for example, uses types to control runtime behaviour, not predict it.
 
-  * @tomstuart: Yes, that’s the entire game we’re playing: what can you decide about a program’s runtime behaviour without actually running it?
+  * [@tomstuart](https://github.com/tomstuart): Yes, that’s the entire game we’re playing: what can you decide about a program’s runtime behaviour without actually running it?
 
 > Being static, type systems are necessarily also _conservative_: they can categorically prove the _absence_ of some bad program behaviors, but they cannot prove their presence, and hence they must also sometimes reject programs that actually behave well at run time.
 
-* @mrageh: Why can static type systems only prove the absence of bad program behaviour and not the presence?
+* [@mrageh](https://github.com/mrageh): Why can static type systems only prove the absence of bad program behaviour and not the presence?
 
-  * @jcinnamond: The key word here is 'some'. Types are less specific than runtime values, so sometimes there is not enough information to decide whether or not the value that you will encounter at runtime will cause a problem.
+  * [@jcinnamond](https://github.com/jcinnamond): The key word here is 'some'. Types are less specific than runtime values, so sometimes there is not enough information to decide whether or not the value that you will encounter at runtime will cause a problem.
 
     Consider a function in a statically typed language called findUser. This takes a numeric id and returns the corresponding user if the ID exists, or nil if it doesn't. Thus we can say that the return type of that function is (User OR null). Now imagine your code looks like this:
 
@@ -42,7 +42,7 @@
 
     I think that the wording `absence of bad program behaviour` is awkward here. I think it's clearer to say something like `there are situations where code will be fine at runtime, but the type checker can't guarantee that so it might incorrectly reject valid programs`
 
-  * @tomstuart: Because of undecidability. If you write a program that says “if this complicated expression returns true then do something bad, else do something good”, it may not be possible to decide whether the complicated expression returns true without running it. In that case the type system will assume that it is possible for the bad behaviour to happen, even if it actually never happens when the program is run.
+  * [@tomstuart](https://github.com/tomstuart): Because of undecidability. If you write a program that says “if this complicated expression returns true then do something bad, else do something good”, it may not be possible to decide whether the complicated expression returns true without running it. In that case the type system will assume that it is possible for the bad behaviour to happen, even if it actually never happens when the program is run.
 
     (The statement should really be “type systems cannot prove the presence of bad behaviour IN GENERAL” — for some programs it’s easy to decide that they have bad behaviour.)
 
@@ -52,9 +52,9 @@
 
 > In practice, static typechecking exposes a surprisingly broad range of errors.  Programmers working in richly typed languages often remark that their programs tend to “just work” once they pass the typechecker, much more often than they feel they have a right to expect. One possible explanation for this is that not only trivial mental slips (e.g., forgetting to convert a string to a number before taking its square root), but also deeper conceptual errors (e.g., neglecting a boundary condition in a complex case analysis, or confusing units in a scientific calculation), will often manifest as inconsistencies at the level of types.
 
-* @mrageh: Do Ruby programmers use TDD to mimic static typechecking? If I'm refactoring some code I rely on my test suite to tell me all places that need changing after I change a method or class. Do programmers working in such languages not rely on TDD as heavily as we do?
+* [@mrageh](https://github.com/mrageh): Do Ruby programmers use TDD to mimic static typechecking? If I'm refactoring some code I rely on my test suite to tell me all places that need changing after I change a method or class. Do programmers working in such languages not rely on TDD as heavily as we do?
 
-  * @jcinnamond: Both tests and types can be used to solve the same problem: providing reassurance that a program operates correctly. Tests do this by running the code and checking that the resulting value is correct, given some specific setup. Types do this by evaluating (but not executing) the code and checking that any resulting value will have some interesting property.
+  * [@jcinnamond](https://github.com/jcinnamond): Both tests and types can be used to solve the same problem: providing reassurance that a program operates correctly. Tests do this by running the code and checking that the resulting value is correct, given some specific setup. Types do this by evaluating (but not executing) the code and checking that any resulting value will have some interesting property.
 
     Types are better than tests for providing guarantees insofar as you can accurately express the runtime behaviour that you are interested in, and be confident that your type is correct. As the behaviour gets harder to express with a type (e.g., "when running this on a Tuesday that is also a leap day and the customer signed up within the last 12 months then do this weird thing...") then tests become better than types.
 
@@ -62,13 +62,13 @@
 
     Note also that both tests and types can be used for more than just correctness. In fact both Test Driven Development and Type Driven Development proponents would argue that correctness is the least interesting aspect - that in fact it's all about driving better structure in your code.
 
-  * @tomstuart: Yes. You can think of a type system as a set of tests that must pass for _every_ program you write in that language. TDD is a bit less popular in statically typed languages because the type system rules out certain errors automatically.
+  * [@tomstuart](https://github.com/tomstuart): Yes. You can think of a type system as a set of tests that must pass for _every_ program you write in that language. TDD is a bit less popular in statically typed languages because the type system rules out certain errors automatically.
 
 ### Page 5
 
 > Types show up in the interfaces of modules (and related structures such as classes)
 
-* @mrageh: For the above example should we think of modules and classes as ruby modules and classes?
+* [@mrageh](https://github.com/mrageh): For the above example should we think of modules and classes as ruby modules and classes?
 
     ```ruby
     module Rubby
@@ -78,23 +78,23 @@
     end
     ```
 
-  * @jcoglan: yes
+  * [@jcoglan](https://github.com/jcoglan): yes
 
-  * @tomstuart: Yes. The “interface” of a module/class is the list of method names along with the argument/return types of each method (e.g. “`#foo` takes a boolean and a string and returns an integer”).
+  * [@tomstuart](https://github.com/tomstuart): Yes. The “interface” of a module/class is the list of method names along with the argument/return types of each method (e.g. “`#foo` takes a boolean and a string and returns an integer”).
 
 ### Page 7
 
 > Run-time safety is not normally achievable by static typing alone. For example, all of the languages listed as safe in the table above actually perform array-bounds checking dynamically.
 
-* @mrageh: Why can't static type systems check for out of bound errors on arrays?
+* [@mrageh](https://github.com/mrageh): Why can't static type systems check for out of bound errors on arrays?
 
-  * @jcinnamond: Not all type systems!
+  * [@jcinnamond](https://github.com/jcinnamond): Not all type systems!
 
     The problem is that the size of an array, or the index used to access an element, are often unknown at a static analysis phase. So the type system can't express a concept like "this index is within the array bounds" because it doesn't know what the index is, or what the array bounds are.
 
     Dependently typed languages such as Agda and Idris solve this by having a richer type than an array, typically a Vector that consists of both the array elements and the size of the array. But that is well outside of the scope of TAPL. (I think it comes up in ATITAPL but I haven't read that yet.)
 
-  * @jcoglan: some can, it depends what structures the lang provides and what distinctions they have. e.g. Haskell has both “lists” which can be any size but all elements must be the same type, and “tuples” which are fixed-size but each element can be a different type. e.g. a list of `int`s has the type `[Int]`, and a tuple containing an `int`, `string`, `bool`, and a list of any type is `(Int, String, Bool, [a])`
+  * [@jcoglan](https://github.com/jcoglan): some can, it depends what structures the lang provides and what distinctions they have. e.g. Haskell has both “lists” which can be any size but all elements must be the same type, and “tuples” which are fixed-size but each element can be a different type. e.g. a list of `int`s has the type `[Int]`, and a tuple containing an `int`, `string`, `bool`, and a list of any type is `(Int, String, Bool, [a])`
 
     the type of tuples means their size is fixed at compile time: you can’t make a tuple with the wrong number of elements, or where some elements are the wrong type
 
@@ -112,16 +112,16 @@
 
     in Haskell it would be a `Maybe User` and you’d have to explicitly handle that
 
-  * @tomstuart: Advanced type systems _can_ check this, but they are complicated and restrictive, so most languages don’t try to do it.
+  * [@tomstuart](https://github.com/tomstuart): Advanced type systems _can_ check this, but they are complicated and restrictive, so most languages don’t try to do it.
 
 ## Overall chapter
 
-* @mrageh: Static and dynamic checks are mentioned a few times in the first chapter.
+* [@mrageh](https://github.com/mrageh): Static and dynamic checks are mentioned a few times in the first chapter.
 
     Static checks happen before a program is run. Do dynamic checks happen during runtime only and is that why dynamic languages are sometimes slower or less efficient?
 
-  * @jcinnamond: Spot on. It's also why dynamic languages are considered less reliable, but there is a lack of documentation to support this assumption.
+  * [@jcinnamond](https://github.com/jcinnamond): Spot on. It's also why dynamic languages are considered less reliable, but there is a lack of documentation to support this assumption.
 
     Interestingly, JITs work by using this runtime analysis to rewrite code into more efficient forms (e.g., by removing unnecessary runtime checks) which is how to achieve better performance after some startup time.
 
-  * @tomstuart: Yes, static means “before runtime” and dynamic means “during runtime”. And yes, that is one of the reasons why dynamic languages can be slower.
+  * [@tomstuart](https://github.com/tomstuart): Yes, static means “before runtime” and dynamic means “during runtime”. And yes, that is one of the reasons why dynamic languages can be slower.
