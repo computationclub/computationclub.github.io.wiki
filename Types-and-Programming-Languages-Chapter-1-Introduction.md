@@ -4,7 +4,7 @@
 
 > research on typed lambda-calculi is usually concerned with systems in which every well-typed computation is guaranteed to terminate, whereas most programming languages sacrifice this property for the sake of features like recursive function definitions.
 
-* @mrageh: 1.) Why don't programming languages drop recursive function definitions so their type systems can guarantee that every well typed computation will eventually terminate?
+* @mrageh: Why don't programming languages drop recursive function definitions so their type systems can guarantee that every well typed computation will eventually terminate?
 
   * @tuzz: Some programming languages do, but in general, recursion is a useful tool that lends itself well to certain kinds of problems. For example, we did a meeting once on the Towers of Hanoi problem which can be solved in just a few lines with recursion.
 
@@ -14,7 +14,7 @@
 
 > A type system can be regarded as calculating a kind of _static_ approximation to the run-time behaviors of the terms in a program.
 
-* @mrageh: 2.) Does this mean a type system tries to determine how a program would behave during runtime?
+* @mrageh: Does this mean a type system tries to determine how a program would behave during runtime?
 
   * @jcinnamond: I think a type system* tries to give some guarantees about runtime behaviour. For example you might run a function that returns the number 3. The runtime behaviour will be producing this value. The type system might be able to guarantee that the function produces a number, or that it produces a number greater than zero, or that it produces the value without modifying global state, or whatever. That is, the type system gives some approximation of the runtime behaviour without including all of the detail. In general, the more accurately the type system is able to describe runtime behaviour, the more complex the types involved.
 
@@ -24,7 +24,7 @@
 
 > Being static, type systems are necessarily also _conservative_: they can categorically prove the _absence_ of some bad program behaviors, but they cannot prove their presence, and hence they must also sometimes reject programs that actually behave well at run time.
 
-* @mrageh: 3.) Why can static type systems only prove the absence of bad program behaviour and not the presence?
+* @mrageh: Why can static type systems only prove the absence of bad program behaviour and not the presence?
 
   * @jcinnamond: The key word here is 'some'. Types are less specific than runtime values, so sometimes there is not enough information to decide whether or not the value that you will encounter at runtime will cause a problem.
 
@@ -52,7 +52,7 @@
 
 > In practice, static typechecking exposes a surprisingly broad range of errors.  Programmers working in richly typed languages often remark that their programs tend to “just work” once they pass the typechecker, much more often than they feel they have a right to expect. One possible explanation for this is that not only trivial mental slips (e.g., forgetting to convert a string to a number before taking its square root), but also deeper conceptual errors (e.g., neglecting a boundary condition in a complex case analysis, or confusing units in a scientific calculation), will often manifest as inconsistencies at the level of types.
 
-* @mrageh: 4.) Do Ruby programmers use TDD to mimic static typechecking? If I'm refactoring some code I rely on my test suite to tell me all places that need changing after I change a method or class. Do programmers working in such languages not rely on TDD as heavily as we do?
+* @mrageh: Do Ruby programmers use TDD to mimic static typechecking? If I'm refactoring some code I rely on my test suite to tell me all places that need changing after I change a method or class. Do programmers working in such languages not rely on TDD as heavily as we do?
 
   * @jcinnamond: Both tests and types can be used to solve the same problem: providing reassurance that a program operates correctly. Tests do this by running the code and checking that the resulting value is correct, given some specific setup. Types do this by evaluating (but not executing) the code and checking that any resulting value will have some interesting property.
 
@@ -68,7 +68,7 @@
 
 > Types show up in the interfaces of modules (and related structures such as classes)
 
-* @mrageh: 5.) For the above example should we think of modules and classes as ruby modules and classes?
+* @mrageh: For the above example should we think of modules and classes as ruby modules and classes?
 
     ```ruby
     module Rubby
@@ -86,7 +86,7 @@
 
 > Run-time safety is not normally achievable by static typing alone. For example, all of the languages listed as safe in the table above actually perform array-bounds checking dynamically.
 
-* @mrageh: 6.) Why can't static type systems check for out of bound errors on arrays?
+* @mrageh: Why can't static type systems check for out of bound errors on arrays?
 
   * @jcinnamond: Not all type systems!
 
@@ -118,7 +118,7 @@
 
 * @mrageh: Static and dynamic checks are mentioned a few times in the first chapter.
 
-    7.) Static checks happen before a program is run. Do dynamic checks happen during runtime only and is that why dynamic languages are sometimes slower or less efficient?
+    Static checks happen before a program is run. Do dynamic checks happen during runtime only and is that why dynamic languages are sometimes slower or less efficient?
 
   * @jcinnamond: Spot on. It's also why dynamic languages are considered less reliable, but there is a lack of documentation to support this assumption.
 
