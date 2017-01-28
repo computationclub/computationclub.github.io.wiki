@@ -168,3 +168,37 @@
     1) If you’re building a new programming language, you gain all the benefits/tooling/performance of a mature VM implementation if you choose to target that. For example, Scala targets the JVM and gets loads of stuff for free like garbage collection and runtime optimisations.
 
     2) If you’re building a new type of computer architecture, you can run a huge number of programs on that architecture by implementing the VM according to its specification. So if you invented a computer made of Spaghetti, you could run all your Clojure, Scala, JRuby on it by implementing the JVM.
+
+  * [@jcinnamond](https://github.com/jcinnamond): Ruby has a VM as well
+
+    So in principle the VM of YARV is the same kind of thing as the VM of the JVM - they're both virtual machines targeted by compilers/interpreters.
+
+    You can have interpreters that source code, parse it, and then try to run that code immediately using some implementation in another language. Ruby 1.8 is like this (I think...)
+
+    You can also have interpreters that take source code, parse it, convert it into another format, and then execute that new format
+
+    This is how Ruby 1.9 works
+
+    So the ruby interpreter is also a compiler at some point - maybe just a lazy one.
+
+    It's also a runtime for the ruby bytecode
+
+    This is really two separate concepts. There is the interpreter vs compiler idea, and then the VM verses native bytecode idea. They are orthogonal.
+
+    A compiler refers to a program that takes the full definition of a program in some source language and converts it into a corresponding executable format for some target, where the target can be a VM or an OS/architecture. It typically performs some kind of static analysis/optimisation up front because it has access to the full program.
+
+    An interpreter is a program that takes a possibly incomplete program and runs it straight away, without explicitly emitting some executable format. There are a couple of approaches to running the input code - it can take each statement and execute it immediately (Ruby 1.8), or it can convert the input into a new format (typically more efficient to execute) and then run that new format. This latter approach is usually done for efficiency*
+
+    Because interpreters don't usually have access to the whole program they typically can't do static analysis or up-front optimisations.
+
+    (*) except haskell and gchi, which produces a denotational form of the source code just to fuck with your understand of what 'interpreter' means :wink:
+
+    When gcc compiles a program it spits out a sequence of instructions for a specific CPU, where the instructions are things like 'load this sequence of bytes into this register' or 'run this opcode'.
+
+    When javac compiles a program it spits out a sequence of instructions for the JVM, where the instructions are things like 'load this value into this register' or 'run this instruction'. They're very similar ideas, but the JVM is like an idealised CPU for running java code.
+
+    When you run a compiled java file there is some code that takes these JVM instructions and converts them into one or more underlying CPU instructions. It also does some helpful things such as scheduling threads and garbage collection.
+
+    Something like the erlang or Go runtimes confuse this picture by compiling to native CPU instructions, but also providing a runtime (packaged into the executable) that do helpful things such as scheduling and garbage collection.
+
+    After a while you start to question where the code stops and the physical machine starts, and then you start to question the nature of reality, and then you just curl up in a ball in the corner and shout 'microcode' at anyone who gets too close
