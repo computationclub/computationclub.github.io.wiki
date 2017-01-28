@@ -8,6 +8,8 @@
 
   * @tuzz: Some programming languages do, but in general, recursion is a useful tool that lends itself well to certain kinds of problems. For example, we did a meeting once on the Towers of Hanoi problem which can be solved in just a few lines with recursion.
 
+  * @jcoglan: if you can guarantee that a program will terminate, then it is not Turing-complete. it turns out you can still do many useful things with systems less powerful than Turing machines, but for general-purpose programming you’re going to need them
+
 > A type system can be regarded as calculating a kind of _static_ approximation to the run-time behaviors of the terms in a program.
 
 * @mrageh: 2.) Does this mean a type system tries to determine how a program would behave during runtime?
@@ -66,6 +68,8 @@
     end
     ```
 
+  * @jcoglan: yes
+
 ### Page 7
 
 > Run-time safety is not normally achievable by static typing alone. For example, all of the languages listed as safe in the table above actually perform array-bounds checking dynamically.
@@ -78,6 +82,24 @@
 
     Dependently typed languages such as Agda and Idris solve this by having a richer type than an array, typically a Vector that consists of both the array elements and the size of the array. But that is well outside of the scope of TAPL. (I think it comes up in ATITAPL but I haven't read that yet.)
 
+  * @jcoglan: some can, it depends what structures the lang provides and what distinctions they have. e.g. Haskell has both “lists” which can be any size but all elements must be the same type, and “tuples” which are fixed-size but each element can be a different type. e.g. a list of `int`s has the type `[Int]`, and a tuple containing an `int`, `string`, `bool`, and a list of any type is `(Int, String, Bool, [a])`
+
+    the type of tuples means their size is fixed at compile time: you can’t make a tuple with the wrong number of elements, or where some elements are the wrong type
+
+    this is a bit like database tables vs rows: you know at boot time, from the schema, how many fields each record has and what their types are: that’s like a tuple. but, you don’t know how many records there will be because that changes at runtime, but you do know each record will conform to the schema
+
+    so a database table list like a list of tuples of a certain type
+
+    e.g. if your table has three columns of type `int`, `datetime`, and `string`, you can model the table as having type `[(Int, Datetime, String)]` in haskell — then haskell will let that list be any size, but every element will have 3 items of fixed types
+
+    I like @jcinnamond’s findUser example because some type systems will accept that and some will reject it
+
+    e.g. Java’s type system allows calls to null, haskell’s does not
+
+    in Java, `user` would just have type `User`, the fact it can be `null` is not captured
+
+    in Haskell it would be a `Maybe User` and you’d have to explicitly handle that
+
 ## Overall chapter
 
 * @mrageh: Static and dynamic checks are mentioned a few times in the first chapter.
@@ -87,30 +109,6 @@
   * @jcinnamond: Spot on. It's also why dynamic languages are considered less reliable, but there is a lack of documentation to support this assumption.
 
     Interestingly, JITs work by using this runtime analysis to rewrite code into more efficient forms (e.g., by removing unnecessary runtime checks) which is how to achieve better performance after some startup time.
-
-## @jcoglan's reply to the questions above:
-
-re: 1, if you can guarantee that a program will terminate, then it is not Turing-complete. it turns out you can still do many useful things with systems less powerful than Turing machines, but for general-purpose programming you’re going to need them
-
-re: 5, yes
-
-re: 6, some can, it depends what structures the lang provides and what distinctions they have. e.g. Haskell has both “lists” which can be any size but all elements must be the same type, and “tuples” which are fixed-size but each element can be a different type. e.g. a list of `int`s has the type `[Int]`, and a tuple containing an `int`, `string`, `bool`, and a list of any type is `(Int, String, Bool, [a])`
-
-the type of tuples means their size is fixed at compile time: you can’t make a tuple with the wrong number of elements, or where some elements are the wrong type
-
-this is a bit like database tables vs rows: you know at boot time, from the schema, how many fields each record has and what their types are: that’s like a tuple. but, you don’t know how many records there will be because that changes at runtime, but you do know each record will conform to the schema
-
-so a database table list like a list of tuples of a certain type
-
-e.g. if your table has three columns of type `int`, `datetime`, and `string`, you can model the table as having type `[(Int, Datetime, String)]` in haskell — then haskell will let that list be any size, but every element will have 3 items of fixed types
-
-I like @jcinnamond’s findUser example because some type systems will accept that and some will reject it
-
-e.g. Java’s type system allows calls to null, haskell’s does not
-
-in Java, `user` would just have type `User`, the fact it can be `null` is not captured
-
-in Haskell it would be a `Maybe User` and you’d have to explicitly handle that
 
 ## @tomstuart's reply to the questions above:
 
