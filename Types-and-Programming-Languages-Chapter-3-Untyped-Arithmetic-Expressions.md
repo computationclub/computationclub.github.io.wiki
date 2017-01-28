@@ -1,3 +1,42 @@
+# 3.2.3, page 27
+
+> For each natural number _i_, define a set _S<sub>i</sub>_ as follows…
+
+* [@tomstuart](https://github.com/tomstuart): Here’s a little Ruby interpretation of definition 3.2.3:
+
+    ```ruby
+    require 'set'
+
+    terms = Set.new
+    i = 0
+
+    loop do
+      puts "iteration #{i}"
+      puts "terms = #{terms.entries}"
+
+      gets # hit enter to continue
+
+      terms =
+        Set.new(['true', 'false', '0']) +
+
+        terms.flat_map { |t|
+          ["succ (#{t})", "pred (#{t})", "iszero (#{t})"]
+        } +
+
+        terms.flat_map { |t1|
+          terms.flat_map { |t2|
+            terms.flat_map { |t3|
+              "if #{t1} then #{t2} else #{t3}"
+            }
+          }
+        }
+
+      i += 1
+    end
+    ```
+
+    In which context, exercise 3.2.5 means “prove that this :point_up: program has the same output if you change line 12 to `terms +=`”.
+
 # 3.5.8
 
 > If `t` is in normal form, then `t` is a value.
