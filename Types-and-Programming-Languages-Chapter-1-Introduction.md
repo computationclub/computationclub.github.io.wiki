@@ -150,3 +150,15 @@
     so you get the benefits of a compiled language but it’s a bit more portable
 
     i can compile some bytecode on my Mac and you can run it on your Windows computer without recompiling it with `javac`
+
+    * [@mrageh](https://github.com/mrageh): that’s a great way of putting it, I’ve noticed one difference between an interpreter and a JVM is that the JVM is used by other languages like Clojure
+
+      is that because of the extra layer, the bytecode
+
+      * [@mudge](https://github.com/mudge): yeah so that’s a great point: other things can produce bytecode, not just Java
+
+        such as Clojure, Scala, JRuby
+
+        because it turns out the JVM is pretty amazing as a platform for your software
+
+        e.g. it has a really interesting garbage collector for memory management and can do some impressive optimisations as your program runs
