@@ -125,3 +125,13 @@
     Interestingly, JITs work by using this runtime analysis to rewrite code into more efficient forms (e.g., by removing unnecessary runtime checks) which is how to achieve better performance after some startup time.
 
   * [@tomstuart](https://github.com/tomstuart): Yes, static means “before runtime” and dynamic means “during runtime”. And yes, that is one of the reasons why dynamic languages can be slower.
+
+* [@mrageh](https://github.com/mrageh): C has a compiler like GCC and when we write a C program, we use GCC to produce a binary that we can execute.
+
+    Whereas Ruby is an interpreted language and it has an interpreter that we use to execute programs.
+
+    Do virtual machines like the JVM use a compiler or an interpreter to execute their programs?
+
+    As far as I understand the JVM is a program that can be installed on most OSes and it converts a Java program to instructions that a particular machine can understand. But what on earth is a JVM
+
+    it seems like it’s an interpreter to me ¯\\\_(ツ)\_/¯
