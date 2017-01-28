@@ -39,7 +39,7 @@
 
     In which context, exercise 3.2.5 means “prove that this :point_up: program has the same output if you change line 12 to `terms +=`”.
 
-# 3.5.8
+# 3.5.8, page 38
 
 > If `t` is in normal form, then `t` is a value.
 
@@ -49,7 +49,7 @@
 
     If the language supported other kinds of thing (e.g. numbers) then this wouldn’t be true any more: a badly-written `if … then … else …` term with a non-boolean condition doesn’t have an evaluation rule, so it’s in normal form, but it _isn’t_ a value.
 
-# 3.5.12
+# 3.5.12, page 39
 
 > First, we choose some well-founded set _S_ and give a function _f_ mapping “machine states” (here, terms) into _S_.
 
