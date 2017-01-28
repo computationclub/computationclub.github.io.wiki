@@ -1,6 +1,6 @@
 # 3.5.8
 
-> "If `t` is in normal form, then `t` is a value."
+> If `t` is in normal form, then `t` is a value.
 
 * [@tomstuart](https://github.com/tomstuart): Notice that this is only true because the language has booleans and nothing else, so it happens to be impossible to “make a mistake” when you write a term.
 
