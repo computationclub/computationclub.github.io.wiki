@@ -1,40 +1,52 @@
-## Questions about the chapter
+## 1.1 Types in Computer Science
+
+### Page 2
 
 > research on typed lambda-calculi is usually concerned with systems in which every well-typed computation is guaranteed to terminate, whereas most programming languages sacrifice this property for the sake of features like recursive function definitions.
 
-1.) Why don't programming languages drop recursive function definitions so they're type systems can guarantee that every well typed computation will eventually terminate?
+* @mrageh: 1.) Why don't programming languages drop recursive function definitions so their type systems can guarantee that every well typed computation will eventually terminate?
 
-> A type system can be regarded as calculating a kind of static approximation to the run-time behaviors of the terms in a program.
+> A type system can be regarded as calculating a kind of _static_ approximation to the run-time behaviors of the terms in a program.
 
-2.) Does this mean a type system tries to determine how a program would behave during runtime?
+* @mrageh: 2.) Does this mean a type system tries to determine how a program would behave during runtime?
 
-> Being static, type systems are necessarily also conservative: they can categorically prove the absence of some bad program behaviors, but they cannot prove their presence, and hence they must also sometimes reject programs that actually behave well at run time.
+> Being static, type systems are necessarily also _conservative_: they can categorically prove the _absence_ of some bad program behaviors, but they cannot prove their presence, and hence they must also sometimes reject programs that actually behave well at run time.
 
-3.) Why can static type systems only prove the absence of bad program behaviour and not the presence? 
+* @mrageh: 3.) Why can static type systems only prove the absence of bad program behaviour and not the presence?
+
+## 1.2 What Type Systems Are Good For
+
+### Page 4
 
 > In practice, static typechecking exposes a surprisingly broad range of errors.  Programmers working in richly typed languages often remark that their programs tend to “just work” once they pass the typechecker, much more often than they feel they have a right to expect. One possible explanation for this is that not only trivial mental slips (e.g., forgetting to convert a string to a number before taking its square root), but also deeper conceptual errors (e.g., neglecting a boundary condition in a complex case analysis, or confusing units in a scientific calculation), will often manifest as inconsistencies at the level of types.
 
-4.) Do Ruby programmers use TDD to mimick static typechecking? If I'm refactoring some code I rely on my test suite to tell me all places that need changing after I change a method or class. Do programmers working in such languages not rely on TDD as heavily as we do?
+* @mrageh: 4.) Do Ruby programmers use TDD to mimic static typechecking? If I'm refactoring some code I rely on my test suite to tell me all places that need changing after I change a method or class. Do programmers working in such languages not rely on TDD as heavily as we do?
 
-> Types show up in the interfaces of modules (and related structures such as classes);
+### Page 5
 
-5.) For the above example should we think of modules and classes as ruby modules and classes?
+> Types show up in the interfaces of modules (and related structures such as classes)
 
-```ruby
-module Rubby
-  def interface
-    puts "am I the interface the above passage is talking about?"
-  end
-end
-```
+* @mrageh: 5.) For the above example should we think of modules and classes as ruby modules and classes?
+
+    ```ruby
+    module Rubby
+      def interface
+        puts "am I the interface the above passage is talking about?"
+      end
+    end
+    ```
+
+### Page 7
 
 > Run-time safety is not normally achievable by static typing alone. For example, all of the languages listed as safe in the table above actually perform array-bounds checking dynamically.
 
-6.) Why can't static type sytems check for out of bound errors on arrays?
+* @mrageh: 6.) Why can't static type systems check for out of bound errors on arrays?
 
-> Static and dynamic checks are mentioned a few times in the first chapter.
+## Overall chapter
 
-7.) Static checks happen before a program is run. Do dynamic checks happen during runtime only and is that why dynamic languages are sometimes slower or less efficient? 
+* @mrageh: Static and dynamic checks are mentioned a few times in the first chapter.
+
+    7.) Static checks happen before a program is run. Do dynamic checks happen during runtime only and is that why dynamic languages are sometimes slower or less efficient?
 
 ## @jcinnamond's reply to the questions above:
 
