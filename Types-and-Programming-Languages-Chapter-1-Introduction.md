@@ -6,6 +6,8 @@
 
 * @mrageh: 1.) Why don't programming languages drop recursive function definitions so their type systems can guarantee that every well typed computation will eventually terminate?
 
+  * @tuzz: Some programming languages do, but in general, recursion is a useful tool that lends itself well to certain kinds of problems. For example, we did a meeting once on the Towers of Hanoi problem which can be solved in just a few lines with recursion.
+
 > A type system can be regarded as calculating a kind of _static_ approximation to the run-time behaviors of the terms in a program.
 
 * @mrageh: 2.) Does this mean a type system tries to determine how a program would behave during runtime?
@@ -85,12 +87,6 @@
   * @jcinnamond: Spot on. It's also why dynamic languages are considered less reliable, but there is a lack of documentation to support this assumption.
 
     Interestingly, JITs work by using this runtime analysis to rewrite code into more efficient forms (e.g., by removing unnecessary runtime checks) which is how to achieve better performance after some startup time.
-
-## @tuzz's reply to the questions above:
-
-> 1. Why don't programming languages drop recursive function definitions
-
-Some programming languages do, but in general, recursion is a useful tool that lends itself well to certain kinds of problems. For example, we did a meeting once on the Towers of Hanoi problem which can be solved in just a few lines with recursion.
 
 ## @jcoglan's reply to the questions above:
 
