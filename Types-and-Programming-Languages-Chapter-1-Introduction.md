@@ -135,3 +135,18 @@
     As far as I understand the JVM is a program that can be installed on most OSes and it converts a Java program to instructions that a particular machine can understand. But what on earth is a JVM
 
     it seems like it’s an interpreter to me ¯\\\_(ツ)\_/¯
+
+  * [@mudge](https://github.com/mudge): when you compile a Java program, it gets translated from the Java source code you’ve written (`System.out.println`, etc.) into another format called Java bytecode which is a sort of machine language _but for the JVM_, not for your CPU directly
+
+    the Java Virtual Machine is then, as you say, a runtime for that bytecode which translates that into instructions your particular platform understands
+
+    so yeah, it seems very like an interpreter in that sense
+
+    so you can think of there being an extra layer
+
+    Ruby: `lovely ruby code -> ruby interpreter -> instructions for your computer`  
+    Java: `lovely Java code -> javac -> Java bytecode -> JVM -> instructions for your computer`
+
+    so you get the benefits of a compiled language but it’s a bit more portable
+
+    i can compile some bytecode on my Mac and you can run it on your Windows computer without recompiling it with `javac`
