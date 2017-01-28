@@ -202,3 +202,5 @@
     Something like the erlang or Go runtimes confuse this picture by compiling to native CPU instructions, but also providing a runtime (packaged into the executable) that do helpful things such as scheduling and garbage collection.
 
     After a while you start to question where the code stops and the physical machine starts, and then you start to question the nature of reality, and then you just curl up in a ball in the corner and shout 'microcode' at anyone who gets too close
+
+  * [@tomstuart](https://github.com/tomstuart): A virtual machine works the same as an interpreter (more or less), but it runs something like bytecode instead of the source program directly. As others have said, this gets more complicated with something like the "Ruby interpreter", which is actually made from 2 pieces: a Ruby to bytecode compiler, and a bytecode virtual machine. But from outside the box, it looks and works like an interpreter, so that's really an implementation detail.
