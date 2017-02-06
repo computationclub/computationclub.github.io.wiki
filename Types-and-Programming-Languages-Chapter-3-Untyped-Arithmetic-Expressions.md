@@ -80,3 +80,5 @@ We can nominate certain kinds of terms (e.g. `true` and `false`) as “values”
     For example, the natural numbers are a well-founded set because zero is smaller than every other natural number. (An example of a non–well-founded set is the integers, because there is no smallest integer: -1 is smaller than 0, but -2 is even smaller, -3 is smaller again, and so on.)
 
     The termination proof assumes you realise that a) the size of a term is a natural number, and b) the natural numbers are well founded. In other words: if you can prove that evaluation always reduces the size of a term, then evaluation must eventually finish because the size can’t go below zero.
+
+* [@tuzz](https://github.com/tuzz): I watched [this video](https://www.youtube.com/watch?v=uWwUpEY4c8o) which helped me understand this idea, although I'm not sure if it's technically the same thing.
