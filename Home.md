@@ -25,6 +25,8 @@ Here you can find write-ups of our past meetings and propose topics for future o
 ### Types and Programming Languages
 
 * [[Chapter 1: Introduction|Types and Programming Languages Chapter 1 Introduction]]
+* [[Chapter 2: Mathematical Preliminaries|Types and Programming Languages Chapter 2 Mathematical Preliminaries]]
+* [[Chapter 3: Untyped Arithmetic Expressions|Types and Programming Languages Chapter 3 Untyped Arithmetic Expressions]]
 
 ### The New Turing Omnibus
 
