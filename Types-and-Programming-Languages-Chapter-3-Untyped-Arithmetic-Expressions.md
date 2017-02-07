@@ -1,10 +1,14 @@
 # Summary
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-02-07/bread.jpg)
+
 ## The big picture
 
 Programming languages are an engineering invention, but they can be studied mathematically. If we use mathematical language to describe the syntax and execution of a simple programming language. we can use mathematical techniques to investigate and analyse it.
 
 ## Syntax
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-02-07/tom.jpg)
 
 There are several mathematical ways to describe the possible expressions (“terms”) of a programming language. Unless the language is very simple, the set of all possible terms is infinitely large. That infinite set can either be indirectly characterised as containing all the terms that satisfy certain rules, or more directly constructed as the limit of an infinite sequence of explicit finite sets of terms.
 
@@ -17,6 +21,8 @@ There are several mathematical ways to describe the execution behaviour of a pro
 The machine’s rules are written as two-dimensional “inference rules” which describe both the prerequisites and the result of a particular machine step. We can arrange these rules into trees to show how a specific term is affected by a single step of the machine.
 
 We can nominate certain kinds of terms (e.g. `true` and `false`) as “values”, and say that it’s an error when the machine has a non-value as its current term but can’t take any more steps. (We will see later that the point of a type system is to allow us to predict these errors without actually running the machine.)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-02-07/evaluation.jpg)
 
 ---
 
