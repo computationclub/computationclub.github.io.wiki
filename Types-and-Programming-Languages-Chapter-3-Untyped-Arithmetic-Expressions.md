@@ -4,7 +4,22 @@
 
 ## The big picture
 
-Programming languages are an engineering invention, but they can be studied mathematically. If we use mathematical language to describe the syntax and execution of a simple programming language. we can use mathematical techniques to investigate and analyse it.
+Programming languages are an engineering invention, but they can be studied mathematically. If we use mathematical language to describe the syntax and execution of a simple programming language, we can use mathematical techniques to investigate and analyse it. By applying operational semantics, we can detect certain classes of errors in programs without running them.
+
+## Notation
+
+Familiarity with the following [set notation](https://en.wikipedia.org/wiki/Set_notation) is required for the chapter:
+
+* ∅
+  * the [empty set](https://en.wikipedia.org/wiki/Empty_set)
+* {foo, bar}
+  * the set containing two elements, foo and bar
+* t1 ∈ T
+  * t1 is an element of the set T
+* {foo, bar} ⊆ T
+  * the set containing foo and bar are a subset of the set T
+* {foo, bar} ∪ T
+  * the [union](https://en.wikipedia.org/wiki/Union_(set_theory)) of the set containing foo and bar and the set T
 
 ## Syntax
 
