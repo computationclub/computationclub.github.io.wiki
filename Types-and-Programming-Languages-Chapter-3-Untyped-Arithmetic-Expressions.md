@@ -12,14 +12,14 @@ Familiarity with the following [set notation](https://en.wikipedia.org/wiki/Set_
 
 * ∅
   * the [empty set](https://en.wikipedia.org/wiki/Empty_set)
-* {foo, bar}
-  * the set containing two elements, foo and bar
-* t1 ∈ T
-  * t1 is an element of the set T
-* {foo, bar} ⊆ T
-  * the set containing foo and bar are a subset of the set T
-* {foo, bar} ∪ T
-  * the [union](https://en.wikipedia.org/wiki/Union_(set_theory)) of the set containing foo and bar and the set T
+* {`foo`, `bar`}
+  * the set containing two elements, `foo` and `bar`
+* `t1` ∈ `T`
+  * `t1` is an element of the set `T`
+* {`foo`, `bar`} ⊆ `T`
+  * the set containing `foo` and `bar` is a [subset](https://en.wikipedia.org/wiki/Subset) of the set T (i.e. `foo` and `bar` are both members of T)
+* {`foo`, `bar`} ∪ `T`
+  * the [union](https://en.wikipedia.org/wiki/Union_(set_theory)) of the set containing `foo` and `bar` and the set `T`
 
 ## Syntax
 
