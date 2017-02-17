@@ -5,9 +5,11 @@
 * [@mudge]’s [Rust implementation](https://github.com/mudge/tapl/tree/master/chapter-4)
 * [@leocassarani]’s [Haskell implementation](https://github.com/leocassarani/types-and-programming-languages/tree/master/04-arithmetic-expressions)
 * [@dkandalov]’s [Kotlin implementation](https://github.com/dkandalov/katas/blob/master/kotlin/src/katas/kotlin/tapl/chapter3.kt)
+* [@richardcooper]’s [Python implementation](https://github.com/richardcooper/tapl/tree/master/chapter_04)
 
   [@beng]: https://github.com/techbelly
   [@urbanautomaton]: https://github.com/urbanautomaton
   [@mudge]: https://github.com/mudge
   [@leocassarani]: https://github.com/leocassarani
   [@dkandalov]: https://github.com/dkandalov
+  [@richardcooper]: https://github.com/richardcooper
