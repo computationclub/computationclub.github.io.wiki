@@ -6,6 +6,7 @@
 * [@leocassarani]’s [Haskell implementation](https://github.com/leocassarani/types-and-programming-languages/tree/master/04-arithmetic-expressions)
 * [@dkandalov]’s [Kotlin implementation](https://github.com/dkandalov/katas/blob/master/kotlin/src/katas/kotlin/tapl/chapter3.kt)
 * [@richardcooper]’s [Python implementation](https://github.com/richardcooper/tapl/tree/master/chapter_04)
+* [@tuzz]’s [Ruby implementation](https://github.com/tuzz/types-and-programming-languages/tree/master/chapter-4)
 
   [@beng]: https://github.com/techbelly
   [@urbanautomaton]: https://github.com/urbanautomaton
@@ -13,3 +14,4 @@
   [@leocassarani]: https://github.com/leocassarani
   [@dkandalov]: https://github.com/dkandalov
   [@richardcooper]: https://github.com/richardcooper
+  [@tuzz]: https://github.com/tuzz
