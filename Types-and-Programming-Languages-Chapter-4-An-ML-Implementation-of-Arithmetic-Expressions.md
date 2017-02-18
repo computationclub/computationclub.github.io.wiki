@@ -7,6 +7,7 @@
 * [@dkandalov]’s [Kotlin implementation](https://github.com/dkandalov/katas/blob/master/kotlin/src/katas/kotlin/tapl/chapter3.kt)
 * [@richardcooper]’s [Python implementation](https://github.com/richardcooper/tapl/tree/master/chapter_04)
 * [@tuzz]’s [Ruby implementation](https://github.com/tuzz/types-and-programming-languages/tree/master/chapter-4)
+* [@lsrus]’s [Racket implementation](https://github.com/lsrus/tapl)
 
   [@beng]: https://github.com/techbelly
   [@urbanautomaton]: https://github.com/urbanautomaton
@@ -15,3 +16,4 @@
   [@dkandalov]: https://github.com/dkandalov
   [@richardcooper]: https://github.com/richardcooper
   [@tuzz]: https://github.com/tuzz
+  [@lsrus]: https://github.com/lsrus
