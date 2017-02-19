@@ -7,6 +7,7 @@
 * [@dkandalov]’s [Kotlin implementation](https://github.com/dkandalov/katas/blob/master/kotlin/src/katas/kotlin/tapl/chapter3.kt)
 * [@richardcooper]’s [Python implementation](https://github.com/richardcooper/tapl/tree/master/chapter_04)
 * [@tuzz]’s [Ruby implementation](https://github.com/tuzz/types-and-programming-languages/tree/master/chapter-4)
+* [@tuzz]’s [Turing Machine implementation](http://morphett.info/turing/turing.html?5c8597ba8908a4e42c22c320ad2e7c9e)
 * [@lsrus]’s [Racket implementation](https://github.com/lsrus/tapl)
 * [@zetter]’s [Elixir implementation](https://github.com/zetter/tapl/tree/master/arith)
 
