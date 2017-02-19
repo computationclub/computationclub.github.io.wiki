@@ -8,6 +8,7 @@
 * [@richardcooper]’s [Python implementation](https://github.com/richardcooper/tapl/tree/master/chapter_04)
 * [@tuzz]’s [Ruby implementation](https://github.com/tuzz/types-and-programming-languages/tree/master/chapter-4)
 * [@lsrus]’s [Racket implementation](https://github.com/lsrus/tapl)
+* [@zetter]’s [Elixir implementation](https://github.com/zetter/tapl/tree/master/arith)
 
   [@beng]: https://github.com/techbelly
   [@urbanautomaton]: https://github.com/urbanautomaton
@@ -17,3 +18,4 @@
   [@richardcooper]: https://github.com/richardcooper
   [@tuzz]: https://github.com/tuzz
   [@lsrus]: https://github.com/lsrus
+  [@zetter]: https://github.com/zetter
