@@ -5,7 +5,7 @@ A set is written:
 -   ∅ for the empty set
 -   {𝑥, 𝑦, …} to enumerate elements
 -   {𝑥 ∈ 𝑆 | …} is a *comprehension*, meaning all the members of 𝑆 that
-    satisgy some condition given after the |
+    satisfy some condition given after the |
 
 𝑆 ∖ 𝑇 is the difference between two sets i.e. {𝑠 ∈ 𝑆 | 𝑠 ∉ 𝑇}.
 
@@ -119,7 +119,7 @@ natural number.
 #### 2.2.1 reflexivity, symmetry and transitivity
 
 𝑅 is *reflexive* if (𝑠, 𝑠) ∈ 𝑅 ∀ 𝑠 ∈ 𝑆, that is 𝑅 relates every member of 𝑆 to
-itself. It may also related members of 𝑆 to other members. For example the
+itself. It may also relate members of 𝑆 to other members. For example the
 *equals* function is reflexive, it only relates values to themselves (4 = 4, 4 ≠
 5), but also the *less-than-or-equal* function is reflexive, it relates members
 to themselves and to other values (4 ⩽ 4, 4 ⩽ 5).
