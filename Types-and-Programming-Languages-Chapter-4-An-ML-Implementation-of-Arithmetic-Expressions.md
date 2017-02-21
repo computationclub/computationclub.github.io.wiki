@@ -10,6 +10,11 @@
 * [@tuzz]’s [Turing Machine implementation](http://morphett.info/turing/turing.html?5c8597ba8908a4e42c22c320ad2e7c9e)
 * [@lsrus]’s [Racket implementation](https://github.com/lsrus/tapl)
 * [@zetter]’s [Elixir implementation](https://github.com/zetter/tapl/tree/master/arith)
+* [@SimonWoolf]’s [Elixir implementation](https://github.com/SimonWoolf/tapl/tree/master/elixir_implementation/lib/chapter4)
+* [@tomstuart]’s [Ruby implementation](https://github.com/tomstuart/inference-rules)
+* [@jcinnamond]’s [Parslet implementation](https://github.com/jcinnamond/tapl/tree/master/4)
+* [@h-lame]’s [Ruby implementation](https://github.com/h-lame/computationclub/tree/gh-pages/tapl/)
+* [@eightbitraptor]’s [Scheme implementation(https://github.com/eightbitraptor/tapl/blob/master/ch3/src/tapl.scm)
 
   [@beng]: https://github.com/techbelly
   [@urbanautomaton]: https://github.com/urbanautomaton
@@ -20,3 +25,8 @@
   [@tuzz]: https://github.com/tuzz
   [@lsrus]: https://github.com/lsrus
   [@zetter]: https://github.com/zetter
+  [@SimonWoolf]: https://github.com/SimonWoolf
+  [@tomstuart]: https://github.com/tomstuart
+  [@jcinnamond]: https://github.com/jcinnamond
+  [@h-lame]: https://github.com/h-lame
+  [@eightbitraptor]: https://github.com/eightbitraptor
