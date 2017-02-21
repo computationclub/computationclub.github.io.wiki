@@ -14,7 +14,7 @@
 * [@tomstuart]’s [Ruby implementation](https://github.com/tomstuart/inference-rules)
 * [@jcinnamond]’s [Parslet implementation](https://github.com/jcinnamond/tapl/tree/master/4)
 * [@h-lame]’s [Ruby implementation](https://github.com/h-lame/computationclub/tree/gh-pages/tapl/)
-* [@eightbitraptor]’s [Scheme implementation(https://github.com/eightbitraptor/tapl/blob/master/ch3/src/tapl.scm)
+* [@eightbitraptor]’s [Scheme implementation](https://github.com/eightbitraptor/tapl/blob/master/ch3/src/tapl.scm)
 
   [@beng]: https://github.com/techbelly
   [@urbanautomaton]: https://github.com/urbanautomaton
