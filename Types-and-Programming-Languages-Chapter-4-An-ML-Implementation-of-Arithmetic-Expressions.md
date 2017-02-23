@@ -71,6 +71,8 @@ We proceeded to fill in the remaining rules. We were approaching an hour into th
 - adding guard conditions around nested `eval1` calls for things where "no rule applies"
 - implementing `isNumericVal` and adding it as a condition to the appropriate rules e.g. `(pred (succ true))`
 
+A cleaned up version of our code is [available on GitHub](https://github.com/computationclub/arith-js).
+ 
 ## Show and tell
 
 (The implementations are listed at the top of this page.)
