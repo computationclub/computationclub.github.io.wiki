@@ -131,12 +131,6 @@ Finally, Rich explained that he'd used [Jupyter](http://jupyter.org/) which is a
 
 Laura used Racket. She was hesitant at first to demo her implementation, but Leo was keen to see some Racket code. She explained she'd used Racket's pattern matching features as well as guard clauses.
 
-**Simon**
-
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-02-21/simonw.jpg)
-
-Simon used Elixir to implement the `eval` function. He explained it was similar to some of the other implementations.
-
 **Chris P**
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-02-21/tuzz-ruby.jpg)
@@ -155,11 +149,13 @@ He explained that his Turing machine operated in a right-left direction of the i
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-02-21/zetter.jpg)
 
-Chris had also used Elixir and had made use of its pattern matching features and guard clauses. He'd tried to change `eval` to work without throwing exceptions.
+Chris used Elixir and had made use of its pattern matching features and guard clauses. He'd tried to change `eval` to work without throwing exceptions.
 
 **Simon**
 
-Simon implemented `eval` in Erlang. He explained he had to set the maximum recursion depth in order for the code to compile. He'd also written `eval` using big-step semantics and extracted a helper function for `isNumericVal`.
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-02-21/simonw.jpg)
+
+Simon has also used Elixir to implement the `eval` function. He explained he had to set the maximum recursion depth in order for the code to compile. He'd also written `eval` using big-step semantics and extracted a helper function for `isNumericVal`.
 
 **Tom**
 
@@ -190,7 +186,7 @@ Finally, we talked about when to hold the next meeting as some people are away. 
 
 ## Pub 
 
-A few of us went to the pub. (does anyone have a photo?)
+A few of us went to the pub.
 
   [@beng]: https://github.com/techbelly
   [@urbanautomaton]: https://github.com/urbanautomaton
