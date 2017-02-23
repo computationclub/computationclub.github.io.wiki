@@ -34,6 +34,14 @@ We decided we'd like to implement `eval` by figuring things out for ourselves, r
 t ::= true
       false
       if t then t else t
+
+if true then t₂ else t₃ → t₂
+
+if false then t₂ else t₃ → t₃
+
+                   t₁ → t₁′
+----------------------------------------------
+if t₁ then t₂ else t₃ → if t₁′ then t₂ else t₃
 ```
 
 We collectively came up with some test cases relating to these rules, e.g. `if true then true else false`. We'd use these test cases to drive out a solution in a TDD-esque manner. Paul offered to type.
