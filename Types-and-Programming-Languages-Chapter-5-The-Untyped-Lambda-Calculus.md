@@ -81,3 +81,12 @@ id = λx.x
    -------------
  → λz. id z
 ```
+
+## Church booleans
+
+```
+tru = λt. λf. t;
+fls = λt. λf. f;
+test = λl. λm. λn. l m n;
+and = λb. λc. b c fls;
+```
