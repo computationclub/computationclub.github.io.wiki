@@ -41,3 +41,37 @@ A term with no free variables is _closed_ (also called a _combinator_):
 ```
 id = λx.x
 ```
+
+## Beta reduction
+
+### Normal order strategy
+
+```
+   id (id (λz. id z))
+   ------------------
+ → id (λz. id z)
+   -------------
+ → λz. id z
+       ----
+ → λz.z
+```
+
+### Call by name
+
+```
+   id (id (λz. id z))
+   ------------------
+ → id (λz. id z)
+   -------------
+ → λz. id z
+```
+
+### Call by value
+
+```
+   id (id (λz. id z))
+      ---------------
+ → id (λz. id z)
+   -------------
+ → λz. id z
+```
