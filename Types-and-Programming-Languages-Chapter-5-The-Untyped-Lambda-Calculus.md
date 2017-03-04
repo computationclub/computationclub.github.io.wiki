@@ -46,6 +46,8 @@ id = λx.x
 
 ### Normal order strategy
 
+> Under the normal order strategy, the leftmost, outermost reducible expression is always reduced first.
+
 ```
    id (id (λz. id z))
    ------------------
@@ -58,6 +60,8 @@ id = λx.x
 
 ### Call by name
 
+> The call by name strategy is yet more restrictive, allowing no reductions inside abstractions.
+
 ```
    id (id (λz. id z))
    ------------------
@@ -67,6 +71,8 @@ id = λx.x
 ```
 
 ### Call by value
+
+> Most languages use a call by value strategy, in which only outermost reducible expressions are reduced and where a reducie expression is reduced only when its right-hand side has already been reduced to a value — a term that is finished computing and cannot be reduced any further.
 
 ```
    id (id (λz. id z))
