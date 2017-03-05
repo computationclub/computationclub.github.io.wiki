@@ -165,7 +165,7 @@ Chris used Elixir and had made use of its pattern matching features and guard cl
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-02-21/simonw.jpg)
 
-Simon has also used Elixir to implement the `eval` function. He explained he had to set the maximum recursion depth in order for the code to compile. He'd also written `eval` using big-step semantics and extracted a helper function for `isNumericVal`.
+Simon also used Elixir with a very simple [lexer](https://github.com/SimonWoolf/tapl/blob/master/elixir_implementation/src/ch4_lexer.xrl) and [parser](https://github.com/SimonWoolf/tapl/blob/master/elixir_implementation/src/ch4_parser.yrl) to parse a string input into nested tuples, and a [small step](https://github.com/SimonWoolf/tapl/blob/master/elixir_implementation/lib/chapter4/evaluator.ex) and [big step](https://github.com/SimonWoolf/tapl/blob/master/elixir_implementation/lib/chapter4/bigstep_evaluator.ex) evaluator. Each used a different workaround to the problem in Elixir of not being able to have arbitrary recursive functions in guard clauses for is_numeric etc. (the small-step [capped the maximum recursion depth](https://github.com/SimonWoolf/tapl/blob/master/elixir_implementation/lib/chapter4/guards.ex#L2-L12); the big-step used a [custom conditional macro](https://github.com/SimonWoolf/tapl/blob/master/elixir_implementation/lib/chapter4/guards.ex#L14-L30) rather than the built-in case clause).
 
 **Tom**
 
