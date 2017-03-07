@@ -7,6 +7,20 @@ t ::=
       t t   // application
 ```
 
+_Abstraction_ is analogous to a function _definition_:
+
+```
+function (n) { t }
+λn. t
+```
+
+_Application_ is analogous to a function _call_:
+
+```
+(function (n) { t }(x))
+(λn. t) x
+```
+
 ### Precedence
 
 ```
