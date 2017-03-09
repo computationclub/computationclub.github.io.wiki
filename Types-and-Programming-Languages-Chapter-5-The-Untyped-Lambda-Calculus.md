@@ -155,19 +155,19 @@ We applied it to a JavaScript example:
 function (x) { x * 2 }(21)
 ```
 
-```
+```javascript
     λx.
 ------------
 function (x) { x * 2 }(21)
 ```
 
-```
+```javascript
                 t12
              ---------
 function (x) { x * 2 }(21)
 ```
 
-```
+```javascript
                        t2
                       ----
 function (x) { x * 2 }(21)
