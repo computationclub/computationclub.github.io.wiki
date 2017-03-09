@@ -66,7 +66,7 @@ id = λx.x
 
 Tom lead us in a discussion of the notion of "free" and "bound" variables in terms of a graph where "bound" variable can be thought of as a pointer to an ancestor that declares an abstraction with that variable. In these cases, the _name_ of a variable (e.g. `x` or `y`) is irrelevant as it is only really useful for writing down the terms but they are better modelled as pointers to one another.
 
-"Free" variables on the other hand have no ancestor abstraction in the graph and might be considered as pointers to some unseen encapsulating abstraction (depicted by "Globals" in the photograph above).
+"Free" variables on the other hand have no ancestor abstraction in the graph and might be considered as pointers into some unseen global environment.
 
 ## Beta reduction
 
