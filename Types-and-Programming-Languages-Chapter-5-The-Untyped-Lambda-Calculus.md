@@ -1,5 +1,7 @@
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/tom-at-a-distance.jpg)
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/lambda-bread.jpg)
+
 ## Syntax
 
 ```
@@ -66,6 +68,8 @@ id = λx.x
 
 ### Normal order strategy
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/leo-normal-order.jpg)
+
 > Under the normal order strategy, the leftmost, outermost reducible expression is always reduced first.
 
 ```
@@ -114,6 +118,8 @@ and = λb. λc. b c fls;
 ## Substitution
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/substitution.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/james-substitution.jpg)
 
 ### Variable capture
 
