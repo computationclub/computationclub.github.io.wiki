@@ -64,7 +64,17 @@ id = λx.x
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/graph.jpg)
 
+Tom lead us in a discussion of the notion of "free" and "bound" variables in terms of a graph where "bound" variable can be thought of as a pointer to an ancestor that declares an abstraction with that variable. In these cases, the _name_ of a variable (e.g. `x` or `y`) is irrelevant as it is only really useful for writing down the terms but they are better modelled as pointers to one another.
+
+"Free" variables on the other hand have no ancestor abstraction in the graph and might be considered as pointers to some unseen encapsulating abstraction (depicted by "Globals" in the photograph above).
+
 ## Beta reduction
+
+We discussed beta reduction and several different strategies in some detail by working through the given example term (without the potentially confusing `id` shorthand given in the chapter):
+
+```
+(λx.x) ((λx.x) (λz. (λx.x) z))
+```
 
 ### Normal order strategy
 
@@ -73,12 +83,12 @@ id = λx.x
 > Under the normal order strategy, the leftmost, outermost reducible expression is always reduced first.
 
 ```
-   id (id (λz. id z))
-   ------------------
- → id (λz. id z)
-   -------------
- → λz. id z
-       ----
+   (λx.x) ((λx.x) (λz. (λx.x) z))
+   ------------------------------
+ → (λx.x) (λz. (λx.x) z)
+   ---------------------
+ → λz. (λx.x) z
+       --------
  → λz.z
 ```
 
@@ -87,37 +97,99 @@ id = λx.x
 > The call by name strategy is yet more restrictive, allowing no reductions inside abstractions.
 
 ```
-   id (id (λz. id z))
-   ------------------
- → id (λz. id z)
-   -------------
- → λz. id z
+   (λx.x) ((λx.x) (λz. (λx.x) z))
+   ------------------------------
+ → (λx.x) (λz. (λx.x) z)
+   ---------------------
+ → λz. (λx.x) z
 ```
 
 ### Call by value
 
-> Most languages use a call by value strategy, in which only outermost reducible expressions are reduced and where a reducible expression is reduced only when its right-hand side has already been reduced to a value — a term that is finished computing and cannot be reduced any further.
+> Most languages use a call by value strategy, in which only outermost reducible expressions are reduced and where a reducible expression is reduced only when its right-hand side has already been reduced to a value — a closed term that is finished computing and cannot be reduced any further.
 
 ```
-   id (id (λz. id z))
-      ---------------
- → id (λz. id z)
-   -------------
- → λz. id z
+   (λx.x) ((λx.x) (λz. (λx.x) z))
+          -----------------------
+ → (λx.x) (λz. (λx.x) z)
+   ---------------------
+ → λz. (λx.x) z
 ```
+
+A subtlety here is the notion of "value" which currently only describes _abstractions_ and no other types of term (that is, neither variables nor applications).
 
 ## Church booleans
 
 ```
 tru = λt. λf. t;
 fls = λt. λf. f;
-test = λl. λm. λn. l m n;
-and = λb. λc. b c fls;
 ```
+
+We briefly discussed defining the concept of the booleans `true` and `false` as functions that take two arguments and return the first if `true` and the second if `false`. This matches how we typically define the conditional `if`, e.g.
+
+```javascript
+function tru(t, f) { return t; }
+function fls(t, f) { return f; }
+
+if true then t else f
+if false then t else f
+```
+
+We discussed the lack of some sort of _input value_ into the Lambda Calculus and how that might explain the design of booleans: Tom made the point that the notions of `true` and `false` typically only exist in a program to eventually be used in some sort of function application, e.g. in an `if` statement to choose between two branches of a program.
 
 ## Substitution
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/substitution.jpg)
+
+We walked through the initially confusing substitution notation in the book and touched on how it adds significant power to our evaluation rules.
+
+Taking the following definition:
+
+```
+(λx.t12)t2 ⟶ [x ↦ t2]t12
+```
+
+We applied it to a JavaScript example:
+
+```javascript
+function (x) { x * 2 }(21)
+```
+
+```
+    λx.
+------------
+function (x) { x * 2 }(21)
+```
+
+```
+                t12
+             ---------
+function (x) { x * 2 }(21)
+```
+
+```
+                       t2
+                      ----
+function (x) { x * 2 }(21)
+```
+
+This means that:
+
+```
+[x ↦ t2]t12
+```
+
+Is equivalent to the following in our example:
+
+```
+[x ↦ 21]x * 2
+```
+
+Giving us:
+
+```javascript
+21 * 2
+```
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/james-substitution.jpg)
 
@@ -145,9 +217,9 @@ We then tried the exercise to re-write the inference rules to describe full beta
 
 Mostly this required us to replace references to values in the rules with references to terms and this showed us that we now had a choice of which rule to apply at any given moment.  The final rule we added was E-ABS:
 
-        t1 ⇒ t1ʹ
+        t1 → t1ʹ
     ----------------
-    λx. t1 ⇒ λx. t1ʹ
+    λx. t1 → λx. t1ʹ
 
 There was some confusion in the room about why this was neccessary, and we explained that this is because in `λx. x` the other rules don't apply because they apply to two terms next to each other, and `λx.` is not a term on it's own, so we need E-ABS to let us "go inside" the abstraction and work on the `x` (the function definition).
 
