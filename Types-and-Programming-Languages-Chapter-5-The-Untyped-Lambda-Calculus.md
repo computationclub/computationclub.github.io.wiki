@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/tom-at-a-distance.jpg)
+
 ## Syntax
 
 ```
@@ -30,6 +32,8 @@ s t u = (s t) u                    // application associates to the left
 
 ### Scope
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/free-and-bound.jpg)
+
 `x` is _free_ when it is not bound by an enclosing abstraction on `x`, e.g.
 
 ```
@@ -55,6 +59,8 @@ A term with no free variables is _closed_ (also called a _combinator_):
 ```
 id = λx.x
 ```
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/graph.jpg)
 
 ## Beta reduction
 
@@ -104,3 +110,15 @@ fls = λt. λf. f;
 test = λl. λm. λn. l m n;
 and = λb. λc. b c fls;
 ```
+
+## Substitution
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/substitution.jpg)
+
+### Variable capture
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/variable-capture.jpg)
+
+## Thanks
+
+Thanks to Leo and [Geckoboard](https://www.geckoboard.com/) for hosting and lending use of their bread knife. Thanks to all those who provided snacks, especially James for his homemade [Lambda Focaccia](https://www.instagram.com/p/BRW5DXbgXN9/?taken-by=jcoglan).
