@@ -2,6 +2,10 @@
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/lambda-bread.jpg)
 
+## The big picture
+
+In the previous chapter, when we wanted to enrich our language, we had to add an increasing number of specific evaluation rules. If, instead, we use the [Lambda Calculus](https://en.wikipedia.org/wiki/Lambda_calculus), we can use only a few evaluation rules and leverage the power of the calculus to express extremely powerful language features on top of this "computational substrate".
+
 ## Syntax
 
 ```
