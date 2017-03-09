@@ -225,7 +225,7 @@ Mostly this required us to replace references to values in the rules with refere
     ----------------
     λx. t1 → λx. t1ʹ
 
-There was some confusion in the room about why this was neccessary, and we explained that this is because in `λx. x` the other rules don't apply because they apply to two terms next to each other, and `λx.` is not a term on it's own, so we need E-ABS to let us "go inside" the abstraction and work on the `x` (the function definition).
+There was some confusion in the room about why this was necessary.  We explained that this is because the other rules do not apply to an abstraction like `λx. x`.  They only apply to two terms next to each other and `λx. x` is not two terms next to each other, it is a single term made of `λx.` (the function signature) and `x` (the function body).  We need E-ABS to explicitly break up this term and let us "go inside" the abstraction to work on the function body `x`.
 
 ## Thanks
 
