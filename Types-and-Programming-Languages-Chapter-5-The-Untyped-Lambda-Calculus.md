@@ -119,6 +119,32 @@ and = λb. λc. b c fls;
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/variable-capture.jpg)
 
+### Inference rules
+
+We finished the meeting by talking through the inference rules presented in the book that describe the call-by-value strategy for evaluating our programs.
+
+We worked through an example of identifiying the `values` and `terms` in an expression:
+
+```
+(λx. x) ((λx. x) (λz. (λx. x) z))
+```
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/inference-rules-call-by-value.jpg)
+
+Then applied the inference rules to reduce the expression.  We realised that it wasn't obvious on first reading, but the inference rules for call-by-value are mutually exclusive.  If you can apply any rule to an expression there is only one rule you can apply.
+
+We then tried the exercise to re-write the inference rules to describe full beta reduction.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-03-08/full-beta-reduction.jpg)
+
+Mostly this required us to replace references to values in the rules with references to terms and this showed us that we now had a choice of which rule to apply at any given moment.  The final rule we added was E-ABS:
+
+        t1 ⇒ t1ʹ
+    ----------------
+    λx. t1 ⇒ λx. t1ʹ
+
+There was some confusion in the room about why this was neccessary, and we explained that this is because in `λx. x` the other rules don't apply because they apply to two terms next to each other, and `λx.` is not a term on it's own, so we need E-ABS to let us "go inside" the abstraction and work on the `x` (the function definition).
+
 ## Thanks
 
 Thanks to Leo and [Geckoboard](https://www.geckoboard.com/) for hosting and lending use of their bread knife. Thanks to all those who provided snacks, especially James for his homemade [Lambda Focaccia](https://www.instagram.com/p/BRW5DXbgXN9/?taken-by=jcoglan).
