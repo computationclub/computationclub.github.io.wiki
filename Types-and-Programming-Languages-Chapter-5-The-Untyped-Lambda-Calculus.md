@@ -227,6 +227,13 @@ Mostly this required us to replace references to values in the rules with refere
 
 There was some confusion in the room about why this was necessary.  We explained that this is because the other rules do not apply to an abstraction like `λx. x`.  They only apply to two terms next to each other and `λx. x` is not two terms next to each other, it is a single term made of `λx.` (the function signature) and `x` (the function body).  We need E-ABS to explicitly break up this term and let us "go inside" the abstraction to work on the function body `x`.
 
+## Retrospective
+
+* There was concern that a few people dominated the conversation and that others might have been left behind: a quick temperature reading across the room revealed that people _were_ following along but that we must continue our focus on shared understanding over being completionist;
+* No one volunteered to be a dedicated notetaker this meeting as it is quite a big commitment and effectively takes that person out of the meeting for its duration;
+* We spent a lot of time going through the start of the chapter in detail but had to speed through the main bulk of it due to time constraints: could we better plan ahead of time how we want to spend our time in the meeting? There was an attempt on Slack to do this but there were no responses: perhaps formally voting for different tacks to take would help but requires someone choose multiple options ahead of time?
+* After the meeting, there was no agreement who would announce and arrange the next meeting, shall we bring back the role of volunteer organiser to handle creating an Attending.io page, announcing it to the mailing list and Twitter, etc.?
+
 ## Thanks
 
 Thanks to Leo and [Geckoboard](https://www.geckoboard.com/) for hosting and lending use of their bread knife. Thanks to all those who provided snacks, especially James for his homemade [Lambda Focaccia](https://www.instagram.com/p/BRW5DXbgXN9/?taken-by=jcoglan).
