@@ -14,6 +14,7 @@
   * [[Chapter 3: Untyped Arithmetic Expressions|Types and Programming Languages Chapter 3 Untyped Arithmetic Expressions]]
   * [[Chapter 4: An ML Implementation of Arithmetic Expressions|Types and Programming Languages Chapter 4 An ML Implementation of Arithmetic Expressions]]
   * [[Chapter 5: The Untyped Lambda-Calculus|Types and Programming Languages Chapter 5 The Untyped Lambda-Calculus]]
+  * [[Chapters 6 & 7: De Bruijn Indices and an ML Implementation of the Lambda-Calculus|Types and Programming Languages Chapters 6 & 7 An ML Implementation of the Lambda Calculus]]
 * The New Turing Omnibus
   * [[Errata|The New Turing Omnibus Errata]]
   * [[Chapter 11: Search Trees|The New Turing Omnibus Chapter 11 Search Trees]]
