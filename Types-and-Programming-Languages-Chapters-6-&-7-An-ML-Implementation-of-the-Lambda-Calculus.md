@@ -1,6 +1,6 @@
 ## Approximate Meeting Outline
 
-* 5 minutes of collective helplessness in the absence of @mudge
+* 5 minutes of collective helplessness in the absence of [@mudge]
 * 1 minute of collective resolve to persevere nonetheless
 * 20 mins on De Bruijn indices
 * 5 mins of deciding to mob an implementation without worrying about renaming at all
@@ -28,3 +28,4 @@ The implementations:
   [@jcoglan]: https://github.com/jcoglan
   [@zetter]: https://github.com/zetter
   [@tomstuart]: https://github.com/tomstuart
+  [@mudge]: https://github.com/mudge
