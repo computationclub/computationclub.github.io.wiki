@@ -51,7 +51,7 @@ The implementations:
 
 * [@leocassarani]'s [Haskell implementation](https://github.com/leocassarani/types-and-programming-languages/tree/master/07-lambda-calculus)
 
-  Leo demo'd *his* Haskell implementation, contrasting his renaming strategy with James's - James [cycled through the alphabet](https://github.com/jcoglan/tapl/blob/master/05-untyped-lambda-calculus/Lambda.hs#L63-L65) to pick new variable names, while Leo renamed using primes, e.g. `[a, a', a'', ...]`.
+  Leo demo'd *his* Haskell implementation, contrasting his renaming strategy with James's - James [cycled through the alphabet](https://github.com/jcoglan/tapl/blob/master/05-untyped-lambda-calculus/Lambda.hs#L63-L65) to pick new variable names, while Leo [renamed using primes](https://github.com/leocassarani/types-and-programming-languages/blob/master/07-lambda-calculus/Lambda.hs#L73-L76), e.g. `[a, a', a'', ...]`.
 
 * [@zetter]'s [Elixir implementation](https://github.com/zetter/tapl/tree/master/7_lambda_calculus)
 
