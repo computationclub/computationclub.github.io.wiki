@@ -27,7 +27,7 @@ We decided on a handful of basic test cases to exercise each of the evaluation r
 
 * **E-App1** ([commit](https://github.com/computationclub/tapl-lambda-calculus/commit/94691a643b909af956d179979d9748070b5de7c6)): ((λx. x) (λx. x)) (λz. z) -> (λx. x) (λz. z)
 
-  This again was fairly straightforward - with the LHS as an application, we eval'd the LHS and returned a new application using the result.
+  Now, having constructed an example where the LHS was an application, we eval'd the LHS and returned a new application using the result.
 
 * **Expanding substitution** ([code](https://github.com/computationclub/tapl-lambda-calculus/commit/94691a643b909af956d179979d9748070b5de7c6#diff-bbd2b11d7e5f9673fd335af3775f69abR52)): (λx. (λy. x y))(λz. z) -> λy. (λz. z) y
 
