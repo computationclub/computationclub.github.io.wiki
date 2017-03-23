@@ -13,7 +13,7 @@ If anyone can remember what we spent the missing 9 minutes on, please update acc
 
 ## Mobbing
 
-We decided (based on experiences of those who'd written an implementation before the meeting) that the most achievable goal would be to try a ruby implementation that used a conventional named representation of terms, but not worry about bound variable renaming to avoid capture.
+We decided (based on experiences of those who'd written an implementation before the meeting) that the most achievable goal would be to try a ruby implementation that used a conventional named representation of terms, but not worry about bound variable renaming to avoid capture. [@leocassarani] kindly volunteered to type, and proceeded to wow us with the joys of vim abbreviations to automatically turn `lambda` into `λ`.
 
 We decided on a handful of basic test cases to exercise each of the evaluation rule schemas, while avoiding the naming problems we'd deliberately decided to skirt:
 
@@ -37,7 +37,7 @@ We decided on a handful of basic test cases to exercise each of the evaluation r
 
   We wanted to try some more examples, so we implemented a "fully evaluate" method and started to plug in some of the boolean examples from earlier chapters.
 
-  I think we also tried some breaking examples that our absence of name-handling couldn't cope with, but we didn't commit them and I can't remember what they were. They were probably really good, though.
+I think we also tried some breaking examples that our absence of name-handling couldn't cope with, but we didn't commit them and I can't remember what they were. They were probably really good, though.
 
 ## Show and tell
 
