@@ -21,7 +21,7 @@ We decided on a handful of basic test cases to exercise each of the evaluation r
 
   For this rule we required an application of two values (i.e. lambda-abstractions), so this was the simplest test case we could construct. It required us to begin implementing substitution, in the first iteration simply matching on variable names.
 
-* **E-App2** ([commit](https://github.com/computationclub/tapl-lambda-calculus/commit/1d76c80a2cf24a5594b7bd88ca798cd2e1831097)): (λx. x) ((λx. x) (λz. (λx. x) z)) -> id (λz. id z)
+* **E-App2** ([commit](https://github.com/computationclub/tapl-lambda-calculus/commit/1d76c80a2cf24a5594b7bd88ca798cd2e1831097)): (λx. x) ((λx. x) (λz. (λx. x) z)) -> (λx. x) (λz. (λx. x) z)
 
   Not much to say here - now that the RHS of the application isn't a value, per the evaluation rule we just eval'd the RHS and returned a new application with the result. Our existing substitution logic was sufficient for this to work.
 
