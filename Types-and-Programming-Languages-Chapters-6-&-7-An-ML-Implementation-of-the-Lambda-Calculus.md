@@ -46,9 +46,22 @@ The implementations:
 * [@jcoglan]'s Haskell implementations:
   - using [variable renaming](https://github.com/jcoglan/tapl/tree/master/05-untyped-lambda-calculus)
   - using [nameless representation of terms](https://github.com/jcoglan/tapl/tree/master/06-nameless-representation-of-terms)
+
+  James demo'd his Haskell implementation, and showed us how, once you've implemented [beta reduction](https://github.com/jcoglan/tapl/blob/master/05-untyped-lambda-calculus/Lambda.hs#L79-L91), it's very easy to [vary the evaluation strategy](https://github.com/jcoglan/tapl/blob/master/05-untyped-lambda-calculus/Eval.hs#L13-L37), since the sole computation rule (E-AppAbs) is shared by all evaluation strategies.
+
 * [@leocassarani]'s [Haskell implementation](https://github.com/leocassarani/types-and-programming-languages/tree/master/07-lambda-calculus)
+
+  Leo demo'd *his* Haskell implementation, contrasting his renaming strategy with James's - James [cycled through the alphabet](https://github.com/jcoglan/tapl/blob/master/05-untyped-lambda-calculus/Lambda.hs#L63-L65) to pick new variable names, while Leo renamed using primes, e.g. `[a, a', a'', ...]`.
+
 * [@zetter]'s [Elixir implementation](https://github.com/zetter/tapl/tree/master/7_lambda_calculus)
+
+  We were running short of time so Chris didn't show us his implementation on screen, but said it was a relatively direct translation to Elixir of the book's implementation (but with `much_ImprovedNamingconventions`).
+
 * [@tomstuart]'s [Ruby implementation](https://github.com/tomstuart/hoas) using higher order abstract syntax
+
+  Finally, Tom showed us his ruby implementation using higher order abstract syntax, which, to the degree that I followed it, involves using metalanguage features (in this case, Ruby lambdas) to represent the object language's binding and scope rules, removing the need to model these explicitly.
+
+  [something about alpha equivalence of terms here]
 
   [@leocassarani]: https://github.com/leocassarani
   [@jcoglan]: https://github.com/jcoglan
