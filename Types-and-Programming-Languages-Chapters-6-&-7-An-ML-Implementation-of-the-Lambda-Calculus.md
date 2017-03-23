@@ -35,7 +35,7 @@ We decided on a handful of basic test cases to exercise each of the evaluation r
 
 * **Playing around** ([commit](https://github.com/computationclub/tapl-lambda-calculus/commit/bb7e2a546fa37105d771a80092b154425addfe08))
 
-  We wanted to try some more examples, so we implemented a "fully evaluate" method and started to plug in some of the boolean examples from earlier chapters.
+  We wanted to try some more examples, so we implemented a "fully evaluate" method and started to plug in some of the boolean examples from Chapter 5.
 
 I think we also tried some breaking examples that our absence of name-handling couldn't cope with, but we didn't commit them and I can't remember what they were. They were probably really good, though.
 
