@@ -4,7 +4,7 @@
 
 It needed to handle BASIC weirdness like arbitrary gotos, ubiquitous global state. Initially it used a `eval`-based strategy, where each line was converted into a ruby method that more-or-less eval'd the line contents in a specific context.
 
-This was great, but  monsters of galacticon was super tricky, a specific line preventing the eval strategy from working, and  stopped work for 6 years.
+This was great, but [Monsters of Galacticon](http://www.worldofspectrum.org/infoseekid.cgi?id=0019117) was super tricky, a specific line preventing the eval strategy from working, and  stopped work for 6 years.
 
 So eventually Ben wrote a proper expression parser, and this used the shunting-yard algo to turn BASIC expressions into an RPN form that could be evaluated with a stack-based VM.
 
