@@ -135,7 +135,7 @@ Reader, we implemented it using the stack-based approach.
 
 **All:** OMG THAT ACTUALLY WORKED
 
-**Simon:** but we've effectively set ')' to minus infinity prec, doesn't this clear the ENTIRE opstack instead of just up until the first '('?
+**Simon:** but we've effectively set ')' to minus infinity prec, doesn't this mean that when we encounter ')', we clear the ENTIRE opstack instead of just up until the first '('?
 
 **Mudge:** [SOUNDS OF TYPING]
 
