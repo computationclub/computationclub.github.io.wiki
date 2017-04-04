@@ -21,6 +21,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Computer Music Workshop]]
 * [[Cryptography, Padding Oracles]]
 * [[Lambda Calculus]]
+* [[The Shunting-Yard Algorithm]]
 
 ### Types and Programming Languages
 
