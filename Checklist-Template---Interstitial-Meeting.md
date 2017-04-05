@@ -21,6 +21,10 @@
   * [ ] Slack
   * [ ] The [mailing list](https://groups.google.com/forum/#!forum/london-computation-club)
   * [ ] Twitter
+- [ ] Announce the write-up!
+  * [ ] Slack
+  * [ ] The mailing list
+  * [ ] Twitter
 
 ### Same day / A few days later (but not too long!)
 
@@ -29,7 +33,12 @@
   * [ ] Slack
   * [ ] The [mailing list](https://groups.google.com/forum/#!forum/london-computation-club)
   * [ ] Twitter
-- [ ] Double check that someone (Leo or Dan) at Geckoboard is able to host on the planned date and making other arrangements if need be
+- [ ] Double check that someone (Leo or Dan) at Geckoboard is able to host on the planned date; if not:
+  * [ ] Make a Doodle poll with potential dates
+  * [ ] Announce the poll on Slack
+  * [ ] Announce the poll on the mailing list
+  * [ ] Announce the poll on Twitter
+  * [ ] Pick a date
 
 ### A few days after that...
 
