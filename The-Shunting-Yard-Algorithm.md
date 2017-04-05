@@ -2,7 +2,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/ben-laptop.jpg)
 
-@beng showed us his BASIC interpreter for which he eventually had to implement the shunting yard algorithm. It was written because he wanted to run old BASIC games like traitor's castle.
+[@beng](https://github.com/techbelly) showed us [his BASIC interpreter](https://github.com/techbelly/BASIC) for which he eventually had to implement the [shunting yard algorithm](https://en.wikipedia.org/wiki/Shunting-yard_algorithm). It was written because he wanted to run old BASIC games like traitor's castle.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/traitors-castle.jpg)
 
@@ -152,6 +152,8 @@ Reader, we implemented it using the stack-based approach.
 **Mudge:** [SOUNDS OF TYPING]
 
 **All:** OMG THAT ACTUALLY WORKED
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/james-board.jpg)
 
 **Simon:** but we've effectively set ')' to minus infinity prec, doesn't this mean that when we encounter ')', we clear the ENTIRE opstack instead of just up until the first '('?
 
