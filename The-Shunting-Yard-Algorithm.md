@@ -1,12 +1,21 @@
+
 ## Ben's BASIC interpreter
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/ben-laptop.jpg)
 
 @beng showed us his BASIC interpreter for which he eventually had to implement the shunting yard algorithm. It was written because he wanted to run old BASIC games like traitor's castle.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/traitors-castle.jpg)
+
 It needed to handle BASIC weirdness like arbitrary gotos, ubiquitous global state. Initially it used a `eval`-based strategy, where each line was converted into a ruby method that more-or-less eval'd the line contents in a specific context.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/generated-basic.jpg)
 
 This was great, but [Monsters of Galacticon](http://www.worldofspectrum.org/infoseekid.cgi?id=0019117) was super tricky, a specific line preventing the eval strategy from working, and  stopped work for 6 years.
 
 So eventually Ben wrote a proper expression parser, and this used the shunting-yard algo to turn BASIC expressions into an RPN form that could be evaluated with a stack-based VM.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/ben-pointing.jpg)
 
 [aside: Leo: why are the line numbers multiples of 10?  well, if you realise you need to insert a line between 10 and 20, you can define a new line 15 without renumbering everything (then use RENUMBER to print a rebased listing)]
 
@@ -17,6 +26,8 @@ Infix notation leads to ambiguities about evaluation order e.g.
     10 + 2 * 3 => (10 + 2) * 3 or 10 + (2 * 3) ?
 
 Operator precedence is a convention to standardise this without parentheses, so in the above example because `*` conventionally has a higher precedence than `+`, the second interpretation is used.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/mudge-pointing.jpg)
 
 RPN / postfix notation lets you express these unambiguously (assuming you know the operator arity):
 
@@ -47,9 +58,11 @@ L = literal
 O = operator
 ```
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/lololol.jpg)
+
 We were asked to believe that this key was accidental, but the reader can judge for themselves.
 
-The basic case of the algorith is simply:
+The basic case of the algorithm is simply:
 
 ```
 * for each input token
@@ -58,6 +71,8 @@ The basic case of the algorith is simply:
 ```
 
 This doesn't model precedence at all (or, I think, assumes all ops are of equal precedence).
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/tuzz-shunting.jpg)
 
 ## MULTIPLE PRECEDENCE LEVELS THEN
 
@@ -87,6 +102,8 @@ whereas 1 ^ 2 ^ 3 => 1 ^ (2 ^ 3) because ^ is (conventionally) right-associative
 
 This slightly modifies the precedence check when an operator is next in the input queue.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/tom-tree.jpg)
+
 ## BRACKETS THEN
 
 ## FUNCTIONS THEN
@@ -96,6 +113,8 @@ This slightly modifies the precedence check when an operator is next in the inpu
 ## THE MOBBING COMMENCES
 
 [GREAT AMOUNT OF PAUL DOING VIM STUFF CENSORED]
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/mudge-test-descriptions.jpg)
 
 Some discussion of our model ensued. After a false start we agreed to have an object that could carry some state (our stack and output queue).
 
@@ -143,9 +162,17 @@ Reader, we implemented it using the stack-based approach.
 
 **Tom:** I WANT TO PLAY WITH TRAINS
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/train.gif)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/infix-train.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/postfix-train.jpg)
+
 **All:** [MURMURED APPROVAL]
 
 ## MUDGEROSPECTIVE
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-04/meeting.jpg)
 
 **Mudge:** This meeting, then. How was it eh?
 
