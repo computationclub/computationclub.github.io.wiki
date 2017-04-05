@@ -16,7 +16,6 @@
   * [ ] [wiki homepage](https://github.com/computationclub/computationclub.github.io/wiki/Home/_edit)
   * [ ] [wiki sidebar](https://github.com/computationclub/computationclub.github.io/wiki/_Sidebar/_edit)
   * [ ] [meetings.yml file](https://github.com/computationclub/computationclub.github.io/edit/master/_data/meetings.yml)
-  * [ ] the books chapter listing, currently [NTO](https://github.com/computationclub/computationclub.github.io/wiki/New-Turing-Omnibus-Chapters/_edit)
 - [ ] Remind people to propose any new topics or comment on existing ones if they’re interested, giving people a day or so to make suggestions
   * [ ] Slack
   * [ ] The [mailing list](https://groups.google.com/forum/#!forum/london-computation-club)
@@ -49,10 +48,8 @@
   * [ ] Slack
   * [ ] The [mailing list](https://groups.google.com/forum/#!forum/london-computation-club)
   * [ ] Twitter
-- [ ] Ensure someone is available to shepherd the topic at the next meeting (at least reading the chapter or some supplementary material)
+- [ ] Ensure someone is available to shepherd the topic at the next meeting (at least reading the supplementary material)
 - [ ] Add the next meeting to the Computation Club website by [editing the meetings.yml file](https://github.com/computationclub/computationclub.github.io/edit/master/_data/meetings.yml). Make sure your YAML is well-formatted - don't leave any colons in titles, for example!
-- [ ] Try to get a copy of the chapter scanned and put it on Slack as a single .pdf file ([Office Lens](https://itunes.apple.com/gb/app/office-lens/id975925059?mt=8) app might be useful to "scan" chapters with your phone)
-
 
 ### A day or two before the meeting
 
