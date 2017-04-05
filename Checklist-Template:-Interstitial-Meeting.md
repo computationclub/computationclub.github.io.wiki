@@ -60,8 +60,8 @@
   * [ ] Slack
   * [ ] The [mailing list](https://groups.google.com/forum/#!forum/london-computation-club)
   * [ ] Twitter
-- [ ] [Update the meeting checklist template](https://github.com/computationclub/computationclub.github.io/wiki/Meeting-checklist-template/_edit) based on your experiences using it. Maybe we've missed something, or the timings need to be improved?
-- [ ] Copy [the source of meeting checklist template](https://github.com/computationclub/computationclub.github.io/wiki/Meeting-checklist-template/_edit) to a new issue, called "Organise next meeting".
+- [ ] [Update the meeting checklist template](https://github.com/computationclub/computationclub.github.io/wiki/Checklist-Template%3A-Interstitial-Meeting/_edit) based on your experiences using it. Maybe we've missed something, or the timings need to be improved?
+- [ ] Copy [the source of meeting checklist template](https://github.com/computationclub/computationclub.github.io/wiki/Checklist-Template%3A-Interstitial-Meeting/_edit) to a new issue, called "Organise next meeting".
 
 ### At the meeting
 
