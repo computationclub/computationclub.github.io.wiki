@@ -1,3 +1,9 @@
+## The Big Picture
+
+As [[mentioned in the introduction of the book|Types and Programming Languages Chapter 1 Introduction]], we wish to check the run-time behaviour of a program _without evaluating it_ in order to quickly spot potential bad behaviours. By introducing types into our language, we can express rules about those types (not entirely dissimilar to the evaluation rules we've seen in previous chapters) and check them statically before evaluating a program.
+
+If we can prove that every well-typed term is either a value or can be evaluated a single step (*"progress"*) and that evaluating a well-typed term also results in a well-typed term (*"preservation"*) then we can confident that our program will not get stuck (*"safety"*).
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-25/mudge.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-25/adam.jpg)
