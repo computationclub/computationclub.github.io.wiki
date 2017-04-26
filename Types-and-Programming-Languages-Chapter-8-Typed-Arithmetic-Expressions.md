@@ -62,7 +62,7 @@ If we can prove that every well-typed term is either a value or can be evaluated
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-25/wheeling.jpg)
 
-> Innovative new ways of moving circular tables are discovered.
+> Innovative new ways of moving circular tables are discovered by [@tuzz][] and [@jcoglan][].
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-25/pub.jpg)
 
@@ -78,3 +78,4 @@ Thanks to Leo and Geckoboard for hosting, to all those who contributed snacks an
 [@jcoglan]: https://github.com/jcoglan
 [@urbanautomaton]: https://github.com/urbanautomaton
 [@leocassarani]: https://github.com/leocassarani
+[@tuzz]: https://github.com/tuzz
