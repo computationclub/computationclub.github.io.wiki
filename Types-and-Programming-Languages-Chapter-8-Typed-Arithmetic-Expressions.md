@@ -29,3 +29,7 @@
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-25/wheeling.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-04-25/pub.jpg)
+
+## Thanks
+
+Thanks to Leo and Geckoboard for hosting, to all those who contributed snacks and to Abeer for organising the meeting (and last week's Computation Pub).
