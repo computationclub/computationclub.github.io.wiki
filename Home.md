@@ -32,6 +32,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 5: The Untyped Lambda-Calculus|Types and Programming Languages Chapter 5 The Untyped Lambda-Calculus]]
 * [[Chapters 6 & 7: De Bruijn Indices and an ML Implementation of the Lambda-Calculus|Types and Programming Languages Chapters 6 & 7 An ML Implementation of the Lambda Calculus]]
 * [[Chapter 8: Typed Arithmetic Expressions|Types and Programming Languages Chapter 8 Typed Arithmetic Expressions]]
+* [[Chapter 9: The Simply-Typed Lambda Calculus|Types and Programming Languages Chapter 9 Simply Typed Lambda Calculus]]
 
 ### The New Turing Omnibus
 
