@@ -44,8 +44,8 @@ trickier and we'll only get to that at chapter 22, some time in 2022.
 
 ## The typing relation then
 
-[crosstalk about the turnstile operator, which wasn't really introduced
-but just means x <turnstile> y means given x, we can infer y]
+[crosstalk about the ⊢ operator, which wasn't really introduced but
+just: x ⊢ y means given x, we can infer y]
 
 Leo: the grouping of this was really hard to parse:
 
@@ -61,7 +61,7 @@ out of an earlier stage of typing you need to carry that up.
 (e.g. λ.x:Bool iszero(x)) gets you x:Bool in the abstraction body, so
 for the subsequent typing of iszero(x), we add the assumption x:Bool:
 
-x:Bool |- iszero(x) : [what]?
+x:Bool ⊢ iszero(x) : [what]?
 
 So we start at the bottom with an empty type environment, and work
 upwards, accumulating assumptions
@@ -164,7 +164,7 @@ All: that's got nothing to do with bread, get out
 
 ## Attempt at ex 9.3.2
 
-Can we construct a Γ, T s.t. Γ |- x x : T ?
+Can we construct a Γ, T s.t. Γ ⊢ x x : T ?
 
 No! Not with our current type system anyway
 
