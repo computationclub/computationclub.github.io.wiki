@@ -1,28 +1,28 @@
 ## Typing functions
 
 So we know about typing values, what about functions? We can introduce a
-function type ->, but this isn't really useful
+function type →, but this isn't really useful
 
 Tom: it's too conservative - you're throwing away information that you
 could use, e.g. (λ.x true) will emit a Bool in an application, and you
 can't then check that
 
-e.g. λ.x iszero(x): ->
+e.g. λ.x iszero(x): →
 
 (λ.x iszero(x)) 0: [ought to be Bool]
--> Nat: we've got no means to infer that the type of the result should
+→ Nat: we've got no means to infer that the type of the result should
 be Bool, so we'd reject this even though intuitively it's totally fine
 
 Leo: having the function type still lets you type *some* things, though
 Tom: yep, any program that doesn't involve application. Not nothing, but
 we can do better
 
-Okay, so introduce T -> T, giving us an infinite number of types. -> is
+Okay, so introduce T → T, giving us an infinite number of types. → is
 a "type constructor" building a new type out of two other types.
 
-           ->
+           →
           / \
-        Bool ->
+        Bool →
             / \
           Bool Bool
 
@@ -94,7 +94,7 @@ James: I'm not sure why T-Var is even necessary - doesn't it directly
 follow with the turnstile that the LHS implies the RHS?
 
 Tom: so this membership operator is kind of a "native operator" not
-inherent to the language - a bit like substitution `[x -> s] t` was
+inherent to the language - a bit like substitution `[x → s] t` was
 previously used for the E-App evaluation rule.
 
 Leo/Tuzz in hive mind stylee: It's a bit like this rule is giving
@@ -135,13 +135,13 @@ for a particular branch of the derivation tree.
 
 The "pure" simply typed lambda calc defines types T as
 
-T ::= T -> T
+T ::= T → T
 
 But this results in the empty set, e.g. if we take the set-generation
 approach, we'd see:
 
 T1 = {}
-T2 = {} // all the members of T1 plugged in to T -> T
+T2 = {} // all the members of T1 plugged in to T → T
 ...
 
 So we have no concrete types, and the language is "degenerate" - this
@@ -149,7 +149,7 @@ only makes sense in the context of other extensions, e.g. we could
 introduce Bool as a concrete type, and all of a sudden we've got
 
 T1 = {Bool}
-T2 = {Bool, Bool -> Bool}
+T2 = {Bool, Bool → Bool}
 ...
 
 Tom: this is why we're not using the pure lambda calc, with its abstract
@@ -168,15 +168,15 @@ Can we construct a Γ, T s.t. Γ ⊢ x x : T ?
 
 No! Not with our current type system anyway
 
-T-App means we need to assume LH x : T1 -> T2 and RH x : T1, which isn't
+T-App means we need to assume LH x : T1 → T2 and RH x : T1, which isn't
 unifiable in our existing setup
 
 Tom: this is an example of how you can't assign types with this system
-[i.e. the simply-typed lambda calc λ->] to all of the expressions you might
+[i.e. the simply-typed lambda calc λ→] to all of the expressions you might
 expect.
 
 [c.f. slack convo about y-combinator and omega-combinator not being well
-typed in λ->.
+typed in λ→.
 
 ## Curry-Howard
 
