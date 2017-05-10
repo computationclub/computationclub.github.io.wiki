@@ -202,7 +202,12 @@ typed in `λ→`.
 
 ## Curry-Howard
 
-We skipped this. It's probably rubbish innit.
+We skipped this because time was short and it seemed like an aside.
+
+There were a couple of related talks recommended on slack before the meeting:
+ 
+* ["Propositions as Types" - Philip Wadler](https://www.youtube.com/watch?v=IOiZatlZtGU)
+* ["The Hitchhiker's Guide to the Curry-Howard Correspondence" - Chris Ford](https://vimeo.com/100976695)
 
 ## Erasure and typability
 
