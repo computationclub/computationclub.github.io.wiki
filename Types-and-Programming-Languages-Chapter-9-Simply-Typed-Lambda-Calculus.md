@@ -253,6 +253,8 @@ The meeting helped immensely - people find it much easier to understand
 in the meeting than from reading the book. General feeling that this is
 because we discuss things in concrete terms, which helps elucidate.
 
+![](https://media.giphy.com/media/l44QkVjrTiBgettq8/giphy.gif)
+
 **Simon:** we're losing people - maybe that's normal, but perhaps it's a
 perception issue with the amount of implementation work that's going on?
 
