@@ -5,22 +5,22 @@
 ## Typing functions
 
 So we know about typing values, what about functions? We can introduce a
-function type →, but this isn't really useful
+function type →, but this isn't really useful.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/tom-function.jpg)
 
-Tom: it's too conservative - you're throwing away information that you
+**Tom:** it's too conservative - you're throwing away information that you
 could use, e.g. (λ.x true) will emit a Bool in an application, and you
 can't then check that
 
 e.g. `λ.x iszero(x): →`
 
-`(λ.x iszero(x)) 0:` ??? [ought to be Bool]
+`(λ.x iszero(x)) 0:` ??? [ought to be Bool]  
 `→ Nat: ???` we've got no means to infer that the type of the result should
 be Bool, so we'd reject this even though intuitively it's totally fine
 
-Leo: having the function type still lets you type *some* things, though
-Tom: yep, any program that doesn't involve application. Not nothing, but
+**Leo:** having the function type still lets you type *some* things, though  
+**Tom:** yep, any program that doesn't involve application. Not nothing, but
 we can do better
 
 Okay, so introduce `T → T`, giving us an infinite number of types. `→` is
@@ -65,7 +65,7 @@ Okay, what's this type environment then?
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/tom-context.jpg)
 
-Tom: it's what allows you to type variables, since it allows you to
+**Tom:** it's what allows you to type variables, since it allows you to
 accumulate typing information up the derivation tree. Eventually we're
 going to need to say "what's the type of x", and if that info has come
 out of an earlier stage of typing you need to carry that up.
@@ -78,10 +78,10 @@ for the subsequent typing of `iszero(x)`, we add the assumption `x:Bool`:
 So we start at the bottom with an empty type environment, and work
 upwards, accumulating assumptions
 
-Leo: I'd always previously read these rules from top to bottom, but this
+**Leo:** I'd always previously read these rules from top to bottom, but this
 makes a lot more sense now
 
-Tom: you can kind of think of this in terms of stack frames - in our
+**Tom:** you can kind of think of this in terms of stack frames - in our
 implementation we end up writing some recursive function typeof that
 we'll call, recursively, with whatever we've discovered at the first
 level, eventually returning from the "top" of this derivation.
@@ -102,18 +102,18 @@ T-Var Burton
 
 [MASSIVE IMAGE OF T-Var INFERENCE RULE]
 
-Tom: So these rules are complementary: T-Abs stuffs assumptions in the
+**Tom:** So these rules are complementary: T-Abs stuffs assumptions in the
 environment for later, and T-Var pulls them out further up (down?) the
 derivation tree.
 
-James: I'm not sure why T-Var is even necessary - doesn't it directly
+**James:** I'm not sure why T-Var is even necessary - doesn't it directly
 follow with the turnstile that the LHS implies the RHS?
 
-Tom: so this membership operator is kind of a "native operator" not
+**Tom:** so this membership operator is kind of a "native operator" not
 inherent to the language - a bit like substitution `[x → s] t` was
 previously used for the E-App evaluation rule.
 
-Leo/Tuzz in hive mind stylee: It's a bit like this rule is giving
+**Leo/Tuzz in hive mind stylee:** It's a bit like this rule is giving
 meaning to the turnstile - in what circumstances can we infer a given
 type for a variable, given a particular typing environment?
 
@@ -130,8 +130,10 @@ environment.
 [diversion on the problems of naming things and the lamentable T_11 T_12
 notation being used for no apparent reason]
 
-Tom: It's only going to get worse: soon we'll need a notation for type
+**Tom:** It's only going to get worse: soon we'll need a notation for type
 variables, which is like a variable in the language of types?
+
+![](http://www.reactiongifs.com/wp-content/uploads/2011/09/mind_blown.gif)
 
 [Carl Sagan mind blown gif]
 
@@ -141,7 +143,7 @@ A brief discussion of the type environment Γ, and what it means - is
 this something that's mutated, or something that's accumulated through
 the inference rules?
 
-Tom: this is related to these rules being rule /schemas/ - the literal
+**Tom:** this is related to these rules being rule /schemas/ - the literal
 rules we write out don't ever involve a Γ, they're an accumulation of
 assumptions that we get from the type annotations on functions, having
 started with the empty set Γ at the beginning of the derivation.
@@ -174,15 +176,15 @@ T2 = {Bool, Bool → Bool}
 ...
 ```
 
-Tom: this is why we're not using the pure lambda calc, with its abstract
+**Tom:** this is why we're not using the pure lambda calc, with its abstract
 representation of types - you have to have some concrete type to get you
 going, otherwise you've got nothing.
 
 [FRUITLESS SEARCH FOR BREAD METAPHOR]
 
-Simon: It's kind of like an abstract base class for a language?
+**Simon:** It's kind of like an abstract base class for a language?
 
-All: that's got nothing to do with bread, get out
+**All:** that's got nothing to do with bread, get out
 
 ## Attempt at ex 9.3.2
 
@@ -193,7 +195,7 @@ No! Not with our current type system anyway
 T-App means we need to assume `LH x : T1 → T2` and `RH x : T1`, which isn't
 unifiable in our existing setup
 
-Tom: this is an example of how you can't assign types with this system
+**Tom:** this is an example of how you can't assign types with this system
 [i.e. the simply-typed lambda calc `λ→`] to all of the expressions you might
 expect.
 
@@ -214,22 +216,22 @@ There were a couple of related talks recommended on slack before the meeting:
 Basically says that evaluation under the typed rules is the same as
 evaluation of the same terms with types erased under the untyped rules
 
-Tom: it's kind of saying that you're able to "compile" a type-annotated
+**Tom:** it's kind of saying that you're able to "compile" a type-annotated
 term into an un-annotated term, and evaluate it and it'll be fine. So
 essentially it's proving that once you've type checked a term and it
 passes, you can delete the type information and proceed without loss of
 confidence.
 
-Dmitri: But this only works one way, right?
+**Dmitri:** But this only works one way, right?
 
-Tom: yep, this only applies to "compilation" from typed to untyped
+**Tom:** yep, this only applies to "compilation" from typed to untyped
 terms.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/final-board.jpg)
 
 ## Wrapping up
 
-Tom: the chapter doesn't mention this, but this won't allow you to give
+**Tom:** the chapter doesn't mention this, but this won't allow you to give
 a type to a program that won't terminate. Thus this simply-typed λ calc
 *isn't* Turing-complete, because you can't type a program that won't
 terminate. This is why the y-combinator doesn't have a type in this,
@@ -244,31 +246,31 @@ Normalization if that's your thing], but worth noting.
 
 We agreed that Tom's paprika hummus was EXCELLENT
 
-Mudge: I had beef from last time to share about digressions
-Leo: we seemed better this time
+**Mudge:** I had beef from last time to share about digressions  
+**Leo:** we seemed better this time
 
 The meeting helped immensely - people find it much easier to understand
 in the meeting than from reading the book. General feeling that this is
 because we discuss things in concrete terms, which helps elucidate.
 
-Simon: we're losing people - maybe that's normal, but perhaps it's a
+**Simon:** we're losing people - maybe that's normal, but perhaps it's a
 perception issue with the amount of implementation work that's going on?
 
-Charlie: the chapters themselves are a huge amount of work, regardless
+**Charlie:** the chapters themselves are a huge amount of work, regardless
 of any implementation considerations.
 
-Tom: So are we going through this too fast?
+**Tom:** So are we going through this too fast?
 
-Tom: All the stuff we've talked about today is more difficult than
+**Tom:** All the stuff we've talked about today is more difficult than
 rotating a cat.
 
-Mudge: Okay, so a volunteer to do next meeting?
+**Mudge:** Okay, so a volunteer to do next meeting?
 
 [Dmitri waves his arms to turn on the lights]
 
 [MASS ACCLAIM FOR DMITRI'S VOLUNTEERING]
 
-Rich: Nah I'll do it innit.
+**Rich:** Nah I'll do it innit.
 
 [MASS ACCLAIM FOR RICH'S VOLUNTEERING]
 
