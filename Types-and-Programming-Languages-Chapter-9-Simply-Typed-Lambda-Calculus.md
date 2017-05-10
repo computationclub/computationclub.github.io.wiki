@@ -1,7 +1,13 @@
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/smiles.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/simon-cutting-bread.jpg)
+
 ## Typing functions
 
 So we know about typing values, what about functions? We can introduce a
 function type →, but this isn't really useful
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/tom-function.jpg)
 
 Tom: it's too conservative - you're throwing away information that you
 could use, e.g. (λ.x true) will emit a Bool in an application, and you
@@ -26,6 +32,8 @@ a "type constructor" building a new type out of two other types.
             / \
           Bool Bool
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/tom-infinite-types.jpg)
+
 ## Type inference vs type annotation
 
 Brief chat about the difference here - what most of us are used to is
@@ -49,9 +57,13 @@ just: `x ⊢ y` means given x, we can infer y]
 
 Leo: the grouping of this was really hard to parse:
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/leo-derivation.jpg)
+
 [picture of Leo parenthesising the T-Abs typing rule]
 
 Okay, what's this type environment then?
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/tom-context.jpg)
 
 Tom: it's what allows you to type variables, since it allows you to
 accumulate typing information up the derivation tree. Eventually we're
@@ -78,11 +90,15 @@ level, eventually returning from the "top" of this derivation.
 
 ## Worked example of T-Abs
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/simon-derivation.jpg)
+
 [HAMFISTED WHITEBOARDING BY YOURS TRULY]
 
 ## T-Var
 
 T-Var Burton
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/t-var.jpg)
 
 [MASSIVE IMAGE OF T-Var INFERENCE RULE]
 
@@ -102,6 +118,8 @@ meaning to the turnstile - in what circumstances can we infer a given
 type for a variable, given a particular typing environment?
 
 ## T-App
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/james.jpg)
 
 [James does a worked example on the board MASSIVE PHOTO HERE]
 
@@ -202,6 +220,8 @@ Dmitri: But this only works one way, right?
 Tom: yep, this only applies to "compilation" from typed to untyped
 terms.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/final-board.jpg)
+
 ## Wrapping up
 
 Tom: the chapter doesn't mention this, but this won't allow you to give
@@ -214,6 +234,8 @@ This comes up in a few chapters [ch 12 on Normalisation, or
 Normalization if that's your thing], but worth noting.
 
 ## Mudgerospective
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/simon-notes.jpg)
 
 We agreed that Tom's paprika hummus was EXCELLENT
 
@@ -246,3 +268,9 @@ Rich: Nah I'll do it innit.
 [MASS ACCLAIM FOR RICH'S VOLUNTEERING]
 
 [FIN]
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/leo-wheel.gif)
+
+## Pub
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-09/cheers.jpg)
