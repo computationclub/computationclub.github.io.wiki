@@ -222,7 +222,7 @@ essentially it's proving that once you've type checked a term and it
 passes, you can delete the type information and proceed without loss of
 confidence.
 
-**Dmitri:** But this only works one way, right?
+**Dmitry:** But this only works one way, right?
 
 **Tom:** yep, this only applies to "compilation" from typed to untyped
 terms.
@@ -268,9 +268,9 @@ rotating a cat.
 
 **Mudge:** Okay, so a volunteer to do next meeting?
 
-[Dmitri waves his arms to turn on the lights]
+[Dmitry waves his arms to turn on the lights]
 
-[MASS ACCLAIM FOR DMITRI'S VOLUNTEERING]
+[MASS ACCLAIM FOR DMITRY'S VOLUNTEERING]
 
 **Rich:** Nah I'll do it innit.
 
