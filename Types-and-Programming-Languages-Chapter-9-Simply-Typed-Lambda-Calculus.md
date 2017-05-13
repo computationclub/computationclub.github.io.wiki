@@ -264,7 +264,7 @@ of any implementation considerations.
 **Tom:** So are we going through this too fast?
 
 **Tom:** All the stuff we've talked about today is more difficult than
-rotating a cat.
+[rotating a cat](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-47-Storing-Images).
 
 **Mudge:** Okay, so a volunteer to do next meeting?
 
