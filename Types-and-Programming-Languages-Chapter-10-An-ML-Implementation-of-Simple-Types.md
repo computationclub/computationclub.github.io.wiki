@@ -89,7 +89,9 @@ Built some test helpers to make the tests more readable (in particular an `aka` 
 
 ### Richard
 
-[link to python impl]
+* [A Python interpreter for inference rules](https://github.com/richardcooper/inference)
+* [Using that interpreter to implement the `simplebool` syntax and typing rules](https://github.com/richardcooper/tapl/blob/master/tapl/chapter_09_simply_typed_lambda_calculus.py)
+* Jupyter notebooks which use that implementation: [chapter 9](https://nbviewer.jupyter.org/github/richardcooper/tapl/blob/master/09%20-%20Simply%20Typed%20Lambda%20Calculus.ipynb) and [chapter 10](https://nbviewer.jupyter.org/github/richardcooper/tapl/blob/master/10%20-%20An%20Implementation%20of%20Simple%20Types.ipynb).
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/rich-premises.jpg)
 
