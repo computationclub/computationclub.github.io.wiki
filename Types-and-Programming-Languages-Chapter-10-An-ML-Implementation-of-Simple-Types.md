@@ -117,7 +117,9 @@ Jupyter notebooks are really cool for annotating code with thoughts and context 
 
 ### Leo
 
-[Link to haskell impl]
+* [A simply typed lambda calculus typechecker in Haskell](https://github.com/leocassarani/types-and-programming-languages/blob/621e5e602cae477b1ff466a7f9c6f3c0cb0d62f8/09-simply-typed-lambda-calculus/TypeCheck.hs)
+* [A QuickCheck generator for well-typed lambda calculus terms](https://github.com/leocassarani/types-and-programming-languages/blob/621e5e602cae477b1ff466a7f9c6f3c0cb0d62f8/09-simply-typed-lambda-calculus/Generator.hs)
+* [A verification of progress + preservation](https://github.com/leocassarani/types-and-programming-languages/blob/621e5e602cae477b1ff466a7f9c6f3c0cb0d62f8/09-simply-typed-lambda-calculus/Tests.hs)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/leo-haskell.jpg)
 
