@@ -77,7 +77,7 @@ Oh yeah, and a type checker! Which I wrote last night.
 
 ### Dmitry
 
-(https://github.com/dkandalov/katas)[https://github.com/dkandalov/katas/blob/master/kotlin/src/katas/kotlin/tapl/chapter9.kt#L191]
+[https://github.com/dkandalov/katas](https://github.com/dkandalov/katas/blob/master/kotlin/src/katas/kotlin/tapl/chapter9.kt#L191)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/dmitry.jpg)
 
