@@ -33,7 +33,7 @@ Didn't have time for the lambda calc parser, so constructed lambda terms with ma
 
 [Leo heckles re muts and boxes]
 
-[Mudge shows us the ELDRITCH HORRORS underlying the macros]
+[Mudge shows us the [ELDRITCH HORRORS](https://github.com/mudge/tapl/blob/master/chapter-10/src/lib.rs) underlying the macros]
 
 ### Tuzz
 
