@@ -1,0 +1,172 @@
+Recap - where even are we? We've looked at typing rules for arith +
+bools, which was very boring, having only two types. We haven't
+implemented that yet, so this is our first type checker impl meeting,
+looking at lambda calc + bools.
+
+## Mobbing a type checker
+
+[debate about the number of permissible assertions per test]
+
+Leo: This is NOT London TDD Club
+
+[all: it kinda is tho]
+
+At this point I gave up taking notes and decided to let the code speak for itself.
+
+[Here is the implementation we ended up with.](https://github.com/computationclub/simple-types/blob/3b84e785aebd25da8eb756476d27465102b3e145/lib/simple_types.rb)
+
+![](http://screenshots.urbanautomaton.com/20170524_fhinh.png)
+
+## Showing and telling the type checker
+
+### Mudge
+
+[Link to rust impl]
+
+Writing a parser was fun! I went back and did it for arith and it was really helpful, much nicer than doing tedious macros to construct terms.
+
+Hard part was string manipulation where in ruby you've got a bunch of lovely stuff like StringScanner, in rust it's not so easy.
+
+Wrote a type checker for arith - it has errors and everything that'll tell you what your problem is, assuming your problem is that your statement is badly typed.
+
+Didn't have time for the lambda calc parser, so constructed lambda terms with macros. I really wanted to do a parser cos then you could point to exactly where the type errors are.
+
+[Leo heckles re muts and boxes]
+
+[Mudge shows us the ELDRITCH HORRORS underlying the macros]
+
+### Tuzz
+
+[link to JS impl]
+
+I've focused only on the pure lambda calc and building out the bits and pieces - lexers, parsers etc.
+
+Tom: so where we had different data type for different nodes, you've got an abstract node type for all AST nodes?
+
+Tuzz: yes. Dunno if I'd do it that way again.
+
+I've got a debruijn-ifying process that transforms a tree, giving you a new tree with all the debruijn indices set. Also I've got a name-assigning process that generates unique names given a debruijn-indexed tree.
+
+Spent a bit of time on a printer that doesn't produce unnecessary parentheses, so it's aware of the precedence and conventions of the grammar.
+
+Oh yeah, and a type checker! Which I wrote last night.
+
+### Dmitry
+
+[link to kotlin implementation]
+
+Didn't do a parser, used macro-y (? unsure - Simon) things to construct my AST manually.
+
+Built some test helpers to make the tests more readable (in particular an `aka` helper to let me add a human-readable representation of the term being tested)
+
+### Richard
+
+[link to python impl]
+
+So I've not written the checker directly, I've been writing a python engine for inference rules, so basically a badly-written 10% of prolog.
+
+It iterates over all of the rules it can find, attempting to unify the term being checked with all of the premises.
+
+To use the inference engine you define a rules class, with two things: syntax terms and rules.
+
+Syntax terms drive a recursive descent parser. Then you define rules with their (optionally recursive) premises.
+
+Then I've been using this output in jupyter notebooks to render the derivation trees.
+
+[gasps of awe at enormous yet beautiful html table derivation trees]
+
+Jupyter notebooks are really cool for annotating code with thoughts and context as you go.
+
+### Leo
+
+[Link to haskell impl]
+
+So I ported my stuff over from the untyped lambda calc. I sprinkled the syntax liberally with `do` notation and agonised over it greatly - I think I have the tersest type checker possible in haskell.
+
+I wanted to prove properties of the checker, so headed for quickcheck.  But to do this I need to be able to generate random terms. Will come back!
+
+Tests I wrote were to check safety, which == progress + preservation, simply expressed in quickcheck.
+
+So, I need to generate well-typed lambda calc terms, and found a handy paper [LINK] that described how to do so.
+
+First I generate a random type.
+
+Then I feed that to a term generator, with an empty typing context, and it returns a random term of that type!
+
+[oohs from audience]
+
+The way this works is tricky - e.g. if I need a bool, I've got options:
+
+true / false / if x then bool else bool / app returning bool
+
+Use weightings for the different options to generate an interesting spread of terms.
+
+The interesting thing from the paper was: if my goal is a random application that contains a boolean, it's easy to achieve this if you throw away the argument to the LH abstraction. So to avoid this I did [TRICK THAT I DIDN'T FOLLOW WELL ENOUGH TO RESTATE HERE].
+
+The literature works!
+
+[DEMO OF QUICKCHECK INCONTROVERTIBLY PROVING THINGS]
+
+### Chris Z
+
+[link to elixir impl]
+
+I reused the AST structure I'd previously used to represent the language, but not any code - I took debruijn indices as read since they'd been done.
+
+Elixir works well because of the pattern matching, leads to nice clear rule heads with their premises contained in distinct "method" [elixir term?] bodies.
+
+I got to use the "pin" operator in elixir - usually you're assigning values when pattern matching, but this lets you pick up a previously-assigned value.
+
+### Simon
+
+[link to prolog impl]
+
+[unintelligible mumbling]
+
+### James
+
+[link to infer impl]
+
+So I've done similar to Rich & Tom, implementing inference rules not in Prolog.
+
+You define syntax rules and then a set of inference rules.
+
+I was most concerned with the belongs-to relation that was sort of extrinsically defined, so I ended up defining a new set of inference rules to define what that actually meant, rather than magicking it in from nowhere.
+
+I spent a bunch of time writing a derivation printer [pages of imposing formatting code on screen]
+
+I also let rule systems be extended, so I can build bools on top of the pure lambda, nats on top of that, etc and so forth.
+
+I wasn't able to prevent this issue with variable shadowing - if you append the same name to the typing context more than once, you can prove things that aren't true, and I don't know how to prevent that.
+
+Tom: the book's solution is to say you alpha-convert terms to avoid this rather than dealing with it any other way.
+
+## Mudgerospective
+
+How was the mobbing?
+
+Leo: really rapid, too fast perhaps? We kinda barrelled through it.
+
+Tom: Is the implementation pulling its weight? Is it worth it, or just treading water?
+
+Everyone: yeah, basically. It forces us to try to comprehend stuff, and has spawned a bunch of interesting side conversations and topics.
+
+Leo: like, I read academic literature and everything, and it did what I wanted.
+
+Tuzz: what about the Bletchley meeting eh.
+
+All: WHAT OF IT
+
+[VOTE OF THANKS TO RICH FOR ORGANISING]
+
+Next organiser then, eh?
+
+Tuzz: Oh go on then
+
+All: THANKS BE TO BRITISH COMPUTER SCIENTIST CHRISTOPHER PATUZZO
+
+Is it interstitial now? Who even knows. TBD.
+
+Tuzz: This one was quite technical but also restful - we should plough on and have a break when we feel we need one
+
+[General assent]
