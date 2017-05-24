@@ -19,7 +19,9 @@ At this point I gave up taking notes and decided to let the code speak for itsel
 
 ### Mudge
 
-[Link to rust impl]
+* [An implementation in Rust of the arith syntax and evaluation rules](https://github.com/mudge/tapl/tree/master/chapter-4)
+* [An implementation in Rust of the tyarith syntax, evaluation and typing rules](https://github.com/mudge/tapl/tree/master/chapter-8)
+* [An implementation in Rust of the `simplebool` syntax and evaluation rules](https://github.com/mudge/tapl/tree/master/chapter-10)
 
 Writing a parser was fun! I went back and did it for arith and it was really helpful, much nicer than doing tedious macros to construct terms.
 
