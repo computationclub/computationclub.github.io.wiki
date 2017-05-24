@@ -18,7 +18,7 @@
   * [[Chapters 6 & 7: De Bruijn Indices and an ML Implementation of the Lambda-Calculus|Types and Programming Languages Chapters 6 & 7 An ML Implementation of the Lambda Calculus]]
   * [[Chapter 8: Typed Arithmetic Expressions|Types and Programming Languages Chapter 8 Typed Arithmetic Expressions]]
   * [[Chapter 9: The Simply-Typed Lambda Calculus|Types and Programming Languages Chapter 9 Simply Typed Lambda Calculus]]
-  * [[Chapter 10: An ML Implementation of the Simply Typed Lambda Calculus]]
+  * [[Chapter 10: An ML Implementation of the Simply Typed Lambda Calculus|Types and Programming Languages Chapter 10 An ML Implementation of Simple Types]]
 * The New Turing Omnibus
   * [[Errata|The New Turing Omnibus Errata]]
   * [[Chapter 11: Search Trees|The New Turing Omnibus Chapter 11 Search Trees]]
