@@ -37,7 +37,7 @@ Didn't have time for the lambda calc parser, so constructed lambda terms with ma
 
 ### Tuzz
 
-[link to JS impl]
+(github.com/tuzz/lambda)[https://github.com/tuzz/lambda]
 
 I've focused only on the pure lambda calc and building out the bits and pieces - lexers, parsers etc.
 
