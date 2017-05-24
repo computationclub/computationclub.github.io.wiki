@@ -109,7 +109,7 @@ The literature works!
 
 ### Chris Z
 
-[link to elixir impl]
+[[https://github.com/zetter/tapl/tree/master/10_typed_lambda_calculus]]
 
 I reused the AST structure I'd previously used to represent the language, but not any code - I took debruijn indices as read since they'd been done.
 
