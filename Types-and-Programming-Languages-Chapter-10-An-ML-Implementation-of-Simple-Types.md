@@ -1,19 +1,31 @@
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/intro.jpg)
+
 Recap - where even are we? We've looked at typing rules for arith +
 bools, which was very boring, having only two types. We haven't
 implemented that yet, so this is our first type checker impl meeting,
 looking at lambda calc + bools.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/group.jpg)
+
 ## Mobbing a type checker
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/mudge-driving.jpg)
+
 [debate about the number of permissible assertions per test]
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/mudge-laugh.jpg)
 
 Leo: This is NOT London TDD Club
 
 [all: it kinda is tho]
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/mudge-headache.jpg)
+
 At this point I gave up taking notes and decided to let the code speak for itself.
 
 [Here is the implementation we ended up with.](https://github.com/computationclub/simple-types/blob/3b84e785aebd25da8eb756476d27465102b3e145/lib/simple_types.rb)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/mudge-pointing.jpg)
 
 ## Showing and telling the type checker
 
@@ -23,15 +35,21 @@ At this point I gave up taking notes and decided to let the code speak for itsel
 * [An implementation in Rust of the `tyarith` syntax, evaluation and typing rules](https://github.com/mudge/tapl/tree/master/chapter-8)
 * [An implementation in Rust of the `simplebool` syntax and evaluation rules](https://github.com/mudge/tapl/tree/master/chapter-10)
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/mudge-eval.jpg)
+
 Writing a parser was fun! I went back and [did it for arith](https://github.com/mudge/tapl/blob/master/chapter-4/src/parser.rs) and it was really helpful, much nicer than doing tedious macros to construct terms.
 
 Hard part was string manipulation where in ruby you've got a bunch of lovely stuff like StringScanner, in rust it's not so easy.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/mudge-typeerror.jpg)
 
 Wrote a type checker for arith - it has errors and everything that'll tell you what your problem is, assuming your problem is that your statement is badly typed.
 
 Didn't have time for the lambda calc parser, so constructed lambda terms with macros. I really wanted to do a parser cos then you could point to exactly where the type errors are.
 
 [Leo heckles re muts and boxes]
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/mudge-rust.jpg)
 
 [Mudge shows us the [ELDRITCH HORRORS](https://github.com/mudge/tapl/blob/master/chapter-10/src/lib.rs) underlying the macros]
 
@@ -41,13 +59,19 @@ Didn't have time for the lambda calc parser, so constructed lambda terms with ma
 
 I've focused only on the pure lambda calc and building out the bits and pieces - lexers, parsers etc.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/tuzz-lexer.jpg)
+
 Tom: so where we had different data type for different nodes, you've got an abstract node type for all AST nodes?
 
 Tuzz: yes. Dunno if I'd do it that way again.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/tuzz-tests.jpg)
+
 I've got a debruijn-ifying process that transforms a tree, giving you a new tree with all the debruijn indices set. Also I've got a name-assigning process that generates unique names given a debruijn-indexed tree.
 
 Spent a bit of time on a printer that doesn't produce unnecessary parentheses, so it's aware of the precedence and conventions of the grammar.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/tuzz-graph.jpg)
 
 Oh yeah, and a type checker! Which I wrote last night.
 
@@ -55,7 +79,11 @@ Oh yeah, and a type checker! Which I wrote last night.
 
 [link to kotlin implementation]
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/dmitry.jpg)
+
 Didn't do a parser, used macro-y (? unsure - Simon) things to construct my AST manually.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/dmitry-hastype.jpg)
 
 Built some test helpers to make the tests more readable (in particular an `aka` helper to let me add a human-readable representation of the term being tested)
 
@@ -63,13 +91,21 @@ Built some test helpers to make the tests more readable (in particular an `aka` 
 
 [link to python impl]
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/rich-premises.jpg)
+
 So I've not written the checker directly, I've been writing a python engine for inference rules, so basically a badly-written 10% of prolog.
 
 It iterates over all of the rules it can find, attempting to unify the term being checked with all of the premises.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/rich-tvar.jpg)
+
 To use the inference engine you define a rules class, with two things: syntax terms and rules.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/rich-board.jpg)
+
 Syntax terms drive a recursive descent parser. Then you define rules with their (optionally recursive) premises.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/rich-jupyter.jpg)
 
 Then I've been using this output in jupyter notebooks to render the derivation trees.
 
@@ -81,11 +117,19 @@ Jupyter notebooks are really cool for annotating code with thoughts and context 
 
 [Link to haskell impl]
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/leo-haskell.jpg)
+
 So I ported my stuff over from the untyped lambda calc. I sprinkled the syntax liberally with `do` notation and agonised over it greatly - I think I have the tersest type checker possible in haskell.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/leo-tif.jpg)
 
 I wanted to prove properties of the checker, so headed for quickcheck.  But to do this I need to be able to generate random terms. Will come back!
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/leo-gen.jpg)
+
 Tests I wrote were to check safety, which == progress + preservation, simply expressed in quickcheck.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/leo-paper.jpg)
 
 So, I need to generate well-typed lambda calc terms, and found a handy paper [LINK] that described how to do so.
 
@@ -105,21 +149,37 @@ The interesting thing from the paper was: if my goal is a random application tha
 
 The literature works!
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/leo-quickcheck.jpg)
+
 [DEMO OF QUICKCHECK INCONTROVERTIBLY PROVING THINGS]
 
 ### Chris Z
 
 [[https://github.com/zetter/tapl/tree/master/10_typed_lambda_calculus]]
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/zetter.jpg)
+
 I reused the AST structure I'd previously used to represent the language, but not any code - I took debruijn indices as read since they'd been done.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/zetter-pattern-match.jpg)
+
 Elixir works well because of being able to both pattern on the type of term to decide what function to call, and to then pattern match on the attributes of the term in the function body to decide what to do.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/zetter-pointing.jpg)
 
 I got to use the "pin" operator (`^`) in elixir for the first time [in one of the function bodies](https://github.com/zetter/tapl/blob/47a6774c5687f3a56529ff947e543d6089338e18/10_typed_lambda_calculus/lambda_calculus.ex#L32) - usually you're assigning values when pattern matching, but this lets you pick up a previously-assigned value.
 
 ### Simon
 
 [link to prolog impl]
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/simon-grammar.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/simon-parser.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/simon-typing-rules.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/simon-evaluation.jpg)
 
 [unintelligible mumbling]
 
@@ -129,9 +189,13 @@ I got to use the "pin" operator (`^`) in elixir for the first time [in one of th
 
 So I've done similar to Rich & Tom, implementing inference rules not in Prolog.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/james-grammar.jpg)
+
 You define syntax rules and then a set of inference rules.
 
 I was most concerned with the belongs-to relation that was sort of extrinsically defined, so I ended up defining a new set of inference rules to define what that actually meant, rather than magicking it in from nowhere.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/james-derivation.jpg)
 
 I spent a bunch of time writing a derivation printer [pages of imposing formatting code on screen]
 
