@@ -15,8 +15,6 @@ At this point I gave up taking notes and decided to let the code speak for itsel
 
 [Here is the implementation we ended up with.](https://github.com/computationclub/simple-types/blob/3b84e785aebd25da8eb756476d27465102b3e145/lib/simple_types.rb)
 
-![](http://screenshots.urbanautomaton.com/20170524_fhinh.png)
-
 ## Showing and telling the type checker
 
 ### Mudge
