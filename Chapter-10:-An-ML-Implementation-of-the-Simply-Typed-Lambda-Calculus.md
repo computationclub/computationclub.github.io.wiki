@@ -113,9 +113,9 @@ The literature works!
 
 I reused the AST structure I'd previously used to represent the language, but not any code - I took debruijn indices as read since they'd been done.
 
-Elixir works well because of the pattern matching, leads to nice clear rule heads with their premises contained in distinct "method" [elixir term?] bodies.
+Elixir works well because of being able to both pattern on the type of term to decide what function to call, and to then pattern match on the attributes of the term in the function body to decide what to do.
 
-I got to use the "pin" operator in elixir - usually you're assigning values when pattern matching, but this lets you pick up a previously-assigned value.
+I got to use the "pin" operator (`^`) in elixir for the first time [in one of the function bodies](https://github.com/zetter/tapl/blob/47a6774c5687f3a56529ff947e543d6089338e18/10_typed_lambda_calculus/lambda_calculus.ex#L32) - usually you're assigning values when pattern matching, but this lets you pick up a previously-assigned value.
 
 ### Simon
 
