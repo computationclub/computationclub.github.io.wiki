@@ -175,7 +175,7 @@ I got to use the "pin" operator (`^`) in elixir for the first time [in one of th
 
 ### Simon
 
-[link to prolog impl]
+[A Prolog implementation of a simply typed lambda calculus typechecker](https://github.com/urbanautomaton/tapl/blob/master/ch_10/src/type_check.pl)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/simon-grammar.jpg)
 
@@ -189,7 +189,7 @@ I got to use the "pin" operator (`^`) in elixir for the first time [in one of th
 
 ### James
 
-[link to infer impl]
+[A Ruby implementation of inference rules, with typing rules for the simply typed lambda calculus](https://github.com/jcoglan/infer)
 
 So I've done similar to Rich & Tom, implementing inference rules not in Prolog.
 
