@@ -81,11 +81,11 @@ Oh yeah, and a type checker! Which I wrote last night.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/dmitry.jpg)
 
-Didn't do a parser, used macro-y (? unsure - Simon) things to construct my AST manually.
+Didn't do a parser (this book is about types after all :)), constructed AST manually (with help of functions and operator overloading; no macro-things!!).
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-05-23/dmitry-hastype.jpg)
 
-Built some test helpers to make the tests more readable (in particular an `aka` helper to let me add a human-readable representation of the term being tested)
+Used [extension functions](https://kotlinlang.org/docs/reference/extensions.html) to make the tests more readable (in particular an `aka` helper to have a human-readable representation of the term being tested).
 
 ### Richard
 
