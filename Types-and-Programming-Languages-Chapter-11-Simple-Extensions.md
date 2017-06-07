@@ -8,7 +8,7 @@ We began the meeting as per tradition by admiring the variety of bread and dips 
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/paul-toc.jpg)
 
-We began by listing the various sections of the chapter as a lot of us has struggled to get through it all beforehand and discussed our plan of attack for the meeting:
+We began by listing the various sections of the chapter as a lot of us had struggled to get through it all beforehand and discussed our plan of attack for the meeting:
 
 * Should we steam ahead, attempting to tackle as much as possible?
 * Should we pick a predefined endpoint (e.g. cover up to "Pairs") and aim only for that?
