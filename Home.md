@@ -34,6 +34,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 8: Typed Arithmetic Expressions|Types and Programming Languages Chapter 8 Typed Arithmetic Expressions]]
 * [[Chapter 9: The Simply-Typed Lambda Calculus|Types and Programming Languages Chapter 9 Simply Typed Lambda Calculus]]
 * [[Chapter 10: An ML Implementation of Simple Types|Types and Programming Languages Chapter 10 An ML Implementation of Simple Types]]
+* [[Chapter 11: Simple Extensions|Types and Programming Languages Chapter 11 Simple Extensions]]
 
 ### The New Turing Omnibus
 
