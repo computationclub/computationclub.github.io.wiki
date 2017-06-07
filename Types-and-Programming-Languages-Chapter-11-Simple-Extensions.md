@@ -73,13 +73,64 @@ We also discussed the introduction of the "wildcard" `_` in abstractions to avoi
  
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/tom-wildcard.jpg)
 
+We discussed pairs with their new type of `T×T` and then moved onto the more general concept of tuples (building on top of pairs to have more than two elements) and then records (building on top of tuples by attaching labels to each value). We noted that projection in all of the above cases (e.g. `t1.1` or `t1.5` or `t1.name`) is defined as _static_ and is not dynamic, that is the `1` in `t1.1` is not some `Nat` term but part of the language itself.
+
+We discussed whether we could define a function to do a sort of "dynamic projection" which led us neatly onto sums: a type that represents two different types:
+
+```
+Nat+Bool = a Nat or a Bool
+```
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/tom-sum.jpg)
 
+We discussed how this necessitates the introduction of the new `inl` and `inr` operators which are used to both pattern match specific types out of a sum type with `case` and to _introduce_ an instance of a sum type by populating a particular side (hence `inl` "in left" and `inr` "in right"):
+
+```
+inl 0 => Nat+Bool
+inr false => Nat+Bool
+
+case x of
+  inl n => ...
+| inr b => ...
+```
+
+We immediately wondered how we could infer which sum type a use of `inl` or `inr` would result in (e.g. what if your program has `Nat+Bool` and `Bool+Bool`, what type does `inr zero` have?) Feeling smug, we then realised this was the very next part of the chapter and that while we will revisit this later in the book, for now we can use ascription to state the type unambiguously:
+
+```
+inl 0 as Nat+Bool
+inr false as Nat+bool
+```
+
+Now armed with enough type knowledge, we wrote a `project` function which could dynamically give us a 0-indexed projection of a pair of type `Nat×Bool`:
+
+```
+let project = λp:Nat×Bool . λn:Nat . if iszero n then inl p.1 as Nat+Bool
+                                     else inr p.2 as Nat+Bool
+```
+ 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/leo.jpg)
+
+We were pretty pleased with the type of our `project` function:
+
+```
+Nat×Bool → Nat → Nat+Bool
+```
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/project.jpg)
 
+With time running out, we discussed the concept of variants as an extension of sum types (not unlike how tuples generalised to records) and Tom laboured over a worked example on the whiteboard:
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/variants.jpg)
+
+And with that, we were out of time with two sections left to go (General Recursion and Lists)!
+
+## Retrospective
+
+* We were pleasantly surprised how much of the chapter we had covered given our concerns before the meeting that there was too much material to get through
+* There was praise for how illuminating the meeting had been
+* There was feeling that this was one of the most rewarding non-implementation meetings in the book so far with one attendee going so far as to say "it was f*cking great"
+* We discussed what to do next meeting and decided to tackle the remaining two sections, mob implementations of choice types (e.g. pairs, sums, etc.) and potentially have time for another Show & Tell
+* A few attendees are unavailable in two weeks so we decided to hold a poll to see whether we should postpone or arrange an interstitial meeting for next time.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/mischief.jpg)
 
