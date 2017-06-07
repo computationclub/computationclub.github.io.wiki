@@ -42,8 +42,35 @@ We then moved onto `let` and explained what it does (e.g. similar to Clojure's [
 
 We then attempted to express `let` as a derived form and immediately ran into an issue:
 
+```
+let x=t1 in t2 = (λx:? . t2) t1
+```
+
+(Note that we don't know what the type of `t1` and therefore `x` is here.)
+
+Tom explained that this is different to the other derived forms we've seen due to this issue. We wondered whether we need to do two passes in order to expand this but Tom explained that we can think of this "desugaring" as another recursing into our `type_of` function which may, in turn, call our `desugar` and so on (like co-routines), e.g.
+
+```
+def type_of(term, context)
+  case term
+  when var then ...
+  when let then type_of(desugar(...), context)
+  ...
+  end
+end
+
+def desugar(term, context)
+  case term
+  when Ascription then ...
+  when Let(name, term, ...) then ... type_of(term) ... 
+  end
+end
+```
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/tom-desugars.jpg)
 
+We also discussed the introduction of the "wildcard" `_` in abstractions to avoid variable naming woes (where `_` not only means "some name not already defined" but also that it will not be used in the abstraction body).
+ 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/tom-wildcard.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/tom-sum.jpg)
