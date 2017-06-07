@@ -50,7 +50,7 @@ let x=t1 in t2 = (λx:? . t2) t1
 
 Tom explained that this is different to the other derived forms we've seen due to this issue. We wondered whether we need to do two passes in order to expand this but Tom explained that we can think of this "desugaring" as another recursing into our `type_of` function which may, in turn, call our `desugar` and so on (like co-routines), e.g.
 
-```
+```ruby
 def type_of(term, context)
   case term
   when var then ...
