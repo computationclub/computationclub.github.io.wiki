@@ -73,7 +73,7 @@ We also discussed the introduction of the "wildcard" `_` in abstractions to avoi
  
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/tom-wildcard.jpg)
 
-We discussed pairs with their new type of `T×T` and then moved onto the more general concept of tuples (building on top of pairs to have more than two elements) and then records (building on top of tuples by attaching labels to each value). We noted how the specific construction of the typing rules actually enforce an evaluation order (e.g. in a pair, that the first term is evaluated to a value before the second and that projection forces evaluation because it is only defined on a pair of _values_, not terms).
+We discussed pairs with their new type of `T×T` and then moved onto the more general concept of tuples (building on top of pairs to have more than two elements) and then records (building on top of tuples by attaching labels to each value). We noted how the specific construction of the evaluation rules actually enforce an evaluation order (e.g. in a pair, that the first term is evaluated to a value before the second and that projection forces evaluation because it is only defined on a pair of _values_, not terms).
 
 We briefly touched on the notion of equivalence, e.g. is a record `<alive=Bool, age=Nat>` equivalent to `<age=Nat, alive=Bool>`? However, this requires subtyping and will be covered later in the book so we moved on.
 
