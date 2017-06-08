@@ -73,7 +73,11 @@ We also discussed the introduction of the "wildcard" `_` in abstractions to avoi
  
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/tom-wildcard.jpg)
 
-We discussed pairs with their new type of `T×T` and then moved onto the more general concept of tuples (building on top of pairs to have more than two elements) and then records (building on top of tuples by attaching labels to each value). We noted that projection in all of the above cases (e.g. `t1.1` or `t1.5` or `t1.name`) is defined as _static_ and is not dynamic, that is the `1` in `t1.1` is not some `Nat` term but part of the language itself.
+We discussed pairs with their new type of `T×T` and then moved onto the more general concept of tuples (building on top of pairs to have more than two elements) and then records (building on top of tuples by attaching labels to each value). We noted how the specific construction of the typing rules actually enforce an evaluation order (e.g. in a pair, that the first term is evaluated to a value before the second and that projection forces evaluation because it is only defined on a pair of _values_, not terms).
+
+We briefly touched on the notion of equivalence, e.g. is a record `<alive=Bool, age=Nat>` equivalent to `<age=Nat, alive=Bool>`? However, this requires subtyping and will be covered later in the book so we moved on.
+
+We noted that projection in all of the above cases (e.g. `t1.1` or `t1.5` or `t1.name`) is defined as _static_ and is not dynamic, that is the `1` in `t1.1` is not some `Nat` term but part of the language itself.
 
 We discussed whether we could define a function to do a sort of "dynamic projection" which led us neatly onto sums: a type that represents two different types:
 
@@ -135,6 +139,13 @@ And with that, we were out of time with two sections left to go (General Recursi
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/mischief.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/agile-hexagon.jpg)
+
+## Pub
+
+In the pub, we discussed [@jcoglan][]'s [Coping templating library](https://github.com/jcoglan/coping) as a good example of the value of single-field variants (e.g. simply communicating to the computer that a string is actually a URL allows us to make use of that typing information). [@mudge][] blathered on a bit about the [PHP microframework](http://github.com/mudge/engine) he wrote in order to write a simple wedding web site and [@leocassarani][] regaled us with the time he received a literal treasure chest in the post from [Codeship](https://codeship.com/).
+
+[@mudge]: https://github.com/mudge
+[@jcoglan]: https://github.com/jcoglan
 
 ## Thanks
 
