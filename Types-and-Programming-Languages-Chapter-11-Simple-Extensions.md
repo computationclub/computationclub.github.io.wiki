@@ -98,7 +98,7 @@ We immediately wondered how we could infer which sum type a use of `inl` or `inr
 
 ```
 inl 0 as Nat+Bool
-inr false as Nat+bool
+inr false as Nat+Bool
 ```
 
 Now armed with enough type knowledge, we wrote a `project` function which could dynamically give us a 0-indexed projection of a pair of type `Nat×Bool`:
