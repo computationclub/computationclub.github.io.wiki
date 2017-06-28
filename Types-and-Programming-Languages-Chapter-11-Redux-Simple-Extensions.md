@@ -21,7 +21,7 @@ We took a brief look at general recursion and decided it looked complicated, so 
 
 **Question:** why do we have a type annotation on `nil`? Why on all the other things?
 
-[I got a bit lost here]
+_[I got a bit lost here]_
 
 **Leo:** `nil` is basically the only way of introducing a list, so it has to have an annotated type because at that point you've got no other information to go on.
 
@@ -37,7 +37,7 @@ Exercise: Verify that progress and preservation theorems hold for simply-typed l
 
 We've only got one evaluation rule for head, `E-Head`, so we've got a rule that doesn't evaluate, and is well-typed, but isn't a value - doesn't this violate the progress property?
 
-[we check the solutions]
+_[we check the solutions]_
 
 SURPRISE! The progress theorem does NOT hold it says. Well done Piercey Pierce, you got us BIG TIME.
 
@@ -55,7 +55,7 @@ We decide to skip general recursion as no-one ever uses it, and head straight to
 
 **Tom:** What are we going to actually start with then? We're clearly not going to get through it all.
 
-[via a series of mumblings we collectively conclude to start with pairs]
+_[via a series of mumblings we collectively conclude to start with pairs]_
 
 We start with checking `{ true | true }` and successfully get `Bool×Bool` by type-checking `term.left` and `term.right` and creating a new `Type::Product` with the results, as foretold by the elders.
 
@@ -71,7 +71,7 @@ Okay, we can type-check a pair, what about a projection of a pair?
 
 Take the example: `{ true | (λx. true) }.1`
 
-[Here there was a little discussion of why our tests are dealing with strings, and what our `type_of` method is actually handling and returning. Our implementation is always dealing with objects representing the terms and types, but our tests are using string representations of them thanks to James C's wonderful work implementing the parser for all these extensions]
+_[Here there was a little discussion of why our tests are dealing with strings, and what our `type_of` method is actually handling and returning. Our implementation is always dealing with objects representing the terms and types, but our tests are using string representations of them thanks to James C's wonderful work implementing the parser for all these extensions]_
 
 **Tuzz:** Do we need to handle projecting fields > 2? Couldn't we handle this in the parser by rejecting higher numbers?
 
@@ -134,7 +134,7 @@ So we're doing recursive `typeof` calls on the case bodies, with added type assu
 4. Check 2 and 3 are the same - if not, fail
 5. Return that type!
 
-[variable naming interlude]
+_[variable naming interlude]_
 
 **Mudge:** BEEEEEEEE
 
@@ -144,9 +144,9 @@ So we're doing recursive `typeof` calls on the case bodies, with added type assu
 
 **Tom:** I thought you said BEE PEE
 
-[mudge had not in fact said BEE PEE]
+_[mudge had not in fact said BEE PEE]_
 
-[end of interlude, organ music plays]
+_[end of interlude, organ music plays]_
 
 With all that lovely prep, implementation goes smoothly.
 
@@ -172,7 +172,7 @@ Is that better or worse than a whole new typing rule? Who even knows.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-27/leo-eval.jpg)
 
-[sorry, my dad called at this point and I missed some stuff]
+_[sorry, my dad called at this point and I missed some stuff]_
 
 **Tom:** It'd be really cool if your quickcheck tests could discover the lack of progress we talked about earlier with `head[T] nil[T]`.
 
@@ -182,7 +182,7 @@ Is that better or worse than a whole new typing rule? Who even knows.
 
 Do we want to do an interstitial? We talked about this previously. Parsers were much discussed, but (after a tiny Ch 12 and an enormous Ch 13) we're not very far from Part III of the book.
 
-[we resolve to sort this out pronto on slack]
+_[we resolve to sort this out pronto on slack]_
 
 Charlie volunteers to organise the next meeting! Thank you Charlie!
 
@@ -196,7 +196,7 @@ Bit of discussion about having the pre-written parser and AST - this was great f
 
 No firm conclusion was reached. Bear it in mind next time I guess.
 
-[Exeunt omnes, with a possibly weather-induced failure to pub]
+_[Exeunt omnes, with a possibly weather-induced failure to pub]_
 
 ## Thanks
 
