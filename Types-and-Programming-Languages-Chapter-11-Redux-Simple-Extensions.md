@@ -1,9 +1,13 @@
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-27/panorama.jpg)
+
 To recap, then, this meeting was intended to:
 
 * Cover the last two extensions from Chapter 11:
   * General recursion
   * Lists
 * Mob an implementation of some of the extensions
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-27/bread.jpg)
 
 ## Finishing the extensions
 
@@ -44,6 +48,8 @@ Chris Z: Why can't we return nil?
 Tom: this is an unfortunate collision with other languages we know, e.g.  Ruby - in *this* context nil means the empty list, and the function `head[Nat]` takes a `List Nat` and returns a `Nat`, not a list.
 
 ## Mobbing
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-27/leo-driving.jpg)
 
 We decide to skip general recursion as no-one ever uses it, and head straight to ruby land and mob stuff a little bit.
 
@@ -97,6 +103,8 @@ Okay, so we need to raise a `TypeError` unless the ascription is a sum type.
 
 Some majestic copy-pasting to implement `inr` ensues.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-27/leo-board.jpg)
+
 Emboldened, we move on to `case` statements. We found this hard to think about, but Leo comes up with a good example to help us:
 
 ```
@@ -112,9 +120,13 @@ So if we *assume* that `b` is `Bool`, can we prove that `b` is also `Bool`? Well
 
 And if we *assume* that `n` is `Nat`, can we prove that `if iszero n then false else true` has type `Nat`? Less straightforward, but sure we can.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-27/leo-whiteboarding.gif)
+
 So we're doing recursive `typeof` calls on the case bodies, with added type assumptions depending on the branch we're checking.
 
 Tom: Okay, so in English, what are we doing?
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-27/leo-and-tom.jpg)
 
 1. Is `t0` of sum type? If not, fail.
 2. Check the type of `inl` branch with `x1:T1` in `Γ`, where `x1` is in
@@ -146,6 +158,8 @@ Tom: For evaluation purposes, `let n = 5 in iszero n` is the same as `(λn. isze
 
 Is that better or worse than a whole new typing rule? Who even knows.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-27/desugaring.jpg)
+
 Tuzz: This never gets stuck in a loop, right?
 
 Tom: No, because you're always making the AST smaller. If the desugaring ever built a let, it might be a problem, but no, it's fine.
@@ -154,7 +168,11 @@ SHOW'N'TELL
 
 Tom: I did stuff but it's not that interesting. It's all just programming innit.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-27/leo-terms.jpg)
+
 Leo: Haskell! Case statements were interesting because they end up handling a bunch of different types later in the chapter.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-27/leo-eval.jpg)
 
 [sorry, my dad called at this point and I missed some stuff]
 
