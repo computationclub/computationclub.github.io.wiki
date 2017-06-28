@@ -110,7 +110,7 @@ in  istruthy (inl true as Bool + Nat)
 
 So if we *assume* that `b` is `Bool`, can we prove that `b` is also `Bool`? Well, duh.
 
-And if we *assume* that `n` is `Nat`, can we prove that `not(iszero n)` has type `Nat`? Less straightforward, but sure we can.
+And if we *assume* that `n` is `Nat`, can we prove that `if iszero n then false else true` has type `Nat`? Less straightforward, but sure we can.
 
 So we're doing recursive `typeof` calls on the case bodies, with added type assumptions depending on the branch we're checking.
 
