@@ -102,7 +102,7 @@ Emboldened, we move on to `case` statements. We found this hard to think about, 
 ```
 let istruthy = λx:Bool + Nat. case x of
                                 inl b => b
-                              | inr n => not(iszero n)
+                              | inr n => if iszero n then false else true
 
 in  istruthy (inl true as Bool + Nat)
 ... istruthy (inr (succ 0) as Bool + Nat)
