@@ -136,6 +136,8 @@ And with that, we were out of time with two sections left to go (General Recursi
 * We discussed what to do next meeting and decided to tackle the remaining two sections, mob implementations of choice types (e.g. pairs, sums, etc.) and potentially have time for another Show & Tell
 * A few attendees are unavailable in two weeks so we decided to hold a poll to see whether we should postpone or arrange an interstitial meeting for next time.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/mischief.gif)
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/mischief.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-06/agile-hexagon.jpg)
