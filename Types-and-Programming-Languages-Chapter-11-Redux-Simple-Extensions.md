@@ -3,8 +3,8 @@
 To recap, then, this meeting was intended to:
 
 1. Cover the last two extensions from Chapter 11:
-  * General recursion
-  * Lists
+    * General recursion
+    * Lists
 2. Mob an implementation of some of the extensions
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-06-27/bread.jpg)
