@@ -4,7 +4,7 @@
 - [ ] Make sure you have access to the [Buffer](http://buffer.com) account for the club - this is how you'll tweet. (Ask on #general in Slack and someone will DM you the credentials.)
 - [ ] Make sure you can commit to the Computation Club website repository
 
-### The next day
+### The day after you're assigned
 
 - [ ] Remove the previous meeting’s chapter from Slack (if scanned; you may need a Slack admin user to do this)
 - [ ] Encourage a write up of the previous meeting in Slack
@@ -25,8 +25,8 @@
   * [ ] Announce the poll on the mailing list
   * [ ] Announce the poll on Twitter
   * [ ] Pick a date
-- [ ] Identify the next chapter(s) to read for the next meeting
-- [ ] Create an online event using an appropriate service that allows us to measure attendance.  We prefer to add it to [Attending.io](https://attending.io) as Lanyrd is too unreliable.
+- [ ] Identify the next chapter(s) to read for the next meeting (or any reading material for a non-book meeting)
+- [ ] Create an online event using an appropriate service that allows us to measure attendance.  We prefer to add it to [Attending.io](https://attending.io) as Lanyrd is too unreliable. Login to Attending.io using the club Twitter so it can be updated by others.
 - [ ] Announce the meeting!
   * [ ] Slack
   * [ ] The [mailing list](https://groups.google.com/forum/#!forum/london-computation-club)
