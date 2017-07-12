@@ -127,7 +127,7 @@ class Parser
 end
 ```
 
-This meant we could express `succ`, `pred` and `iszero` more tersely:
+This meant we could express `succ`, `pred` and `iszero` more succinctly:
 
 ```ruby
 class Parser
@@ -145,7 +145,160 @@ class Parser
 end
 ```
 
-You can find our code in [our `parser-combinators` repository](https://github.com/computationclub/parser-combinators).
+We were happy to discover that this meant we could parse arbitrarily nested terms like the following:
+
+```
+succ succ succ succ 0
+```
+
+Emboldened, we jumped into parsing our original goal by adding support for `if t then t else t`:
+
+```ruby
+class Parser
+  def root
+    alt(zero, tru, fals, succ, pred, iszero, iff)
+  end
+
+  def iff
+    seq(str('if'), _, ref(:root), _, str('then'), _, ref(:root), _, str('else'), _, ref(:root)) { |node|
+      If.new(node[3], node[7], node[11])
+    }
+  end
+end
+```
+
+The main trick here was trying to figure out the correct indexes into `node` which we double-checked by inspecting the raw AST output from our combinator:
+
+```ruby
+[:seq,
+ [:str, "if"],
+ [:rep, [:str, " "]],
+ "(iszero (pred (succ 0)))",
+ [:rep, [:str, " "]],
+ [:str, "then"],
+ [:rep, [:str, " "]],
+ true,
+ [:rep, [:str, " "]],
+ [:str, "else"],
+ [:rep, [:str, " "]],
+ false]
+```
+
+Having met our original goal, we were keen to get into thorny issues of associativity and so decided to spend the remaining time trying to implement the untyped Lambda Calculus, specifically the following Lambda expressions:
+
+```
+x
+λx.x
+λx.λy.x
+x y
+x y z
+```
+
+We began simply enough with variables such as `x` by defining them as a single lowercase letter:
+
+```ruby
+class Parser
+  def root
+    alt(zero, tru, fals, succ, pred, iszero, iff, var)
+  end
+
+  def var
+    chr('a-z') { |node| Var.new(node.last) }
+  end
+end
+```
+
+We then tackled abstractions:
+
+```ruby
+class Parser
+  def root
+    alt(zero, tru, fals, succ, pred, iszero, iff, var, abs)
+  end
+
+  def abs
+    seq(str('λ'), ref(:var), str('.'), ref(:root)) { |node| Abs.new(node[2], node[4]) }
+  end
+end
+```
+
+However, things started to get tricky when we approached applications. Our first test case of `x y` seemed straightforward enough:
+
+```ruby
+class Parser
+  def root
+    alt(zero, tru, fals, succ, pred, iszero, iff, var, abs, app)
+  end
+
+  def app
+    seq(ref(:root), _, ref(:root)) { |node| App.new(node[1], node[3]) }
+  end
+end
+```
+
+But **disaster**! Instead of a lovely `App` object, we got a dastardly `nil`. This was our first exposure to the importance of the _order_ of combinators in an `alt` as we were attempting to parse `x y` as a variable first. This happily matched the `x` but left the rest of the input unparsed causing our parser to bail out and return `nil`.
+
+Refusing to be defeated, we realised that we needed to re-order our combinators so that `app` (the "greedier" combinator) needed to precede `var`:
+
+```ruby
+class Parser
+  def root
+    alt(zero, tru, fals, succ, pred, iszero, iff, app, var, abs)
+  end
+end
+```
+
+But **oh no**: it all went horribly wrong _again_ and James cackled evilly to himself as we saw that this was an example of pesky left-associativity which is particularly tricky using this parsing technique.
+
+More specifically, we were now attempting to parse `x y` by first calling `root` which then called `app` which then called `root` which then called `app` which then called... ad infinitum, never consuming any of the input and leaving us in a loop forever.
+
+We decided to cheat a bit here and make our combinator a bit stricter instead:
+
+```ruby
+class Parser
+  def app
+    seq(ref(:var), _, ref(:var)) { |node| App.new(node[1], node[3]) }
+  end
+end
+```
+
+This worked for our first case of `x y`!
+
+Rapidly running out of time, we decided to tackle `x y z` which should be parsed as if it were `(x y) z` and not `x (y z)`.
+
+We decided to try something bold and parse the term in a right-associative way (as that is easy enough to do with combinators) and attempt to rotate the tree ourselves:
+
+```ruby
+class Parser
+  def app
+    seq(ref(:var), _, alt(ref(:app), ref(:var))) do |node|
+      case node[3]
+      when App
+        App.new(App.new(node[1], node[3].left), node[3].right)
+      when Var
+        App.new(node[1], node[3])
+      end
+    end
+  end
+end
+```
+
+This actually worked for `x y z` but sadly not for the more general `x y z a`. We thought of ways we might be able to resolve this with a recursive tree rotation but alas we were out of time.
+
+You can find our finished code in [our `parser-combinators` repository](https://github.com/computationclub/parser-combinators).
+
+## Show & Tell
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-11/unger.jpg)
+
+James took a minute after the mobbing to show his work to implement a parser generating technique known as [Unger's Method](http://www.cs.nuim.ie/~jpower/Courses/Previous/parsing/node54.html).
+
+[Paul](https://github.com/mudge) briefly showed off [his LALRPOP grammar in Rust for the `fullsimple` language from TAPL](https://github.com/mudge/tapl/blob/master/chapter-11/src/grammar.lalrpop) to contrast how left-associativity is handled by a bottom-up parsing technique.
+
+## Retrospective
+
+* Feelings were largely positive about the meeting and there was a lot of appreciation for the obviously large amount of work James had done to prepare for the meeting;
+* The specific focus of the meeting was praised as parsing is a very large topic (particularly compared to our previous interstitial).
 
 ## Thanks
 
