@@ -45,7 +45,7 @@ Into our own representation using Ruby classes like so:
 If.new(IsZero.new(Pred.new(Succ.new(Zero))), True, False)
 ```
 
-We began by implementing the "constants" of our language, `0`, `true` and `false` by writing [some RSpec tests](https://github.com/computationclub/parser-combinators/blob/master/spec/parser_spec.rb#L134-L144) and choosing some representation of our terms as plain Ruby objects.
+We began by implementing the "constants" of our language, `0`, `true` and `false` by writing [some RSpec tests](https://github.com/computationclub/parser-combinators/blob/master/spec/parser_spec.rb#L134-L144) and choosing [some representation of our terms as plain Ruby objects](https://github.com/computationclub/parser-combinators/blob/master/spec/parser_spec.rb#L3-L32).
 
 Using [James' existing `ParserCombinators` library](https://github.com/computationclub/parser-combinators/blob/master/lib/parser_combinators.rb) as a starting point, we wrote our own `Parser` class with the following minimal rules:
 
