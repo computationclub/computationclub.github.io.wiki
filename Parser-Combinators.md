@@ -99,7 +99,7 @@ As the `node` yielded to us for the term `succ 0` would be the following Ruby ar
 
 We simply take the `last` element of this array as the inner term we want to wrap in a `Succ`.
 
-We then decided to relax the whitespace requirement so that we could also parse expressions with more one space between `succ` and `0` by extracting a separate `whitespace` rule:
+We then decided to relax the whitespace requirement so that we could also parse expressions with more than one space between `succ` and `0` by extracting a separate `whitespace` rule:
 
 ```ruby
 class Parser
