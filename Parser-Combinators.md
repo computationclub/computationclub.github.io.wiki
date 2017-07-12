@@ -123,7 +123,7 @@ end
 
 With the liberal application of copy-paste technology, we had similar support for `pred` and `iszero` and then decided to do a Computation Club first: a little refactoring.
 
-Specifically, we decided to introduce a brand new combinator just for this function call-like terms:
+Specifically, we decided to introduce a brand new combinator just for these function call-like terms:
 
 ```ruby
 class Parser
