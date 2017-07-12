@@ -299,6 +299,7 @@ James took a minute after the mobbing to show his work to implement a parser gen
 
 * Feelings were largely positive about the meeting and there was a lot of appreciation for the obviously large amount of work James had done to prepare for the meeting;
 * The specific focus of the meeting was praised as parsing is a very large topic (particularly compared to our previous interstitial).
+* The idea of a start of meeting introduction, particularly with information helpful to new members, received wide support.
 
 ## Thanks
 
