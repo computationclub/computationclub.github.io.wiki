@@ -297,10 +297,13 @@ James took a minute after the mobbing to show his work to implement a parser gen
 
 ## Retrospective
 
-* Feelings were largely positive about the meeting and there was a lot of appreciation for the obviously large amount of work James had done to prepare for the meeting;
-* The specific focus of the meeting was praised as parsing is a very large topic (particularly compared to our previous interstitial).
+* Feelings were largely positive about the meeting and there was a lot of appreciation for the obviously large amount of work James had done to prepare for the meeting.
+* The specific focus of the meeting was praised as parsing is a very large topic (particularly compared to [our previous interstitial](https://github.com/computationclub/computationclub.github.io/wiki/The-Shunting-Yard-Algorithm)).
 * The idea of a start of meeting introduction, particularly with information helpful to new members, received wide support.
+* There was agreement that the mobbing was more successful than [last time](https://github.com/computationclub/computationclub.github.io/wiki/Types-and-Programming-Languages-Chapter-11-Redux-Simple-Extensions) (particularly after Paul was reminded _not_ to drive and let the crowd steer).
+* We decided to do a better job of providing soft drinks without people having to ask for them.
+* There was concern that while this was a non-book meeting, we may have veered into assuming a familiarity with our progress in Types and Programming Languages (e.g. our choice of the `arith` language and particularly when we switched to the Lambda Calculus without much introduction).
 
 ## Thanks
 
-Thanks to [Charlie](https://github.com/charlieegan3) for organising the meeting, to Geckoboard and [Leo](https://github.com/leocassarani) for hosting and providing beverages, to [James](https://github.com/jcoglan) for the huge amount of preparation and leading the meeting and to [Laura](https://github.com/lsrus) for volunteering the organise the next meeting.
+Thanks to [Charlie](https://github.com/charlieegan3) for organising the meeting, to Geckoboard and [Leo](https://github.com/leocassarani) for hosting and providing beverages, to [Chris](https://github.com/tuzz) for providing bread and vital dips, to [James](https://github.com/jcoglan) for the huge amount of preparation and leading the meeting and to [Laura](https://github.com/lsrus) for volunteering the organise the next meeting.
