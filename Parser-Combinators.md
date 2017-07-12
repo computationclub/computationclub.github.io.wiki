@@ -145,6 +145,8 @@ class Parser
 end
 ```
 
+You can find our code in [our `parser-combinators` repository](https://github.com/computationclub/parser-combinators).
+
 ## Thanks
 
 Thanks to [Charlie](https://github.com/charlieegan3) for organising the meeting, to Geckoboard and [Leo](https://github.com/leocassarani) for hosting and providing beverages, to [James](https://github.com/jcoglan) for the huge amount of preparation and leading the meeting and to [Laura](https://github.com/lsrus) for volunteering the organise the next meeting.
