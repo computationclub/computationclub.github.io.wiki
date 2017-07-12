@@ -9,6 +9,7 @@
   * [[Cryptography, Padding Oracles]]
   * [[Lambda Calculus]]
   * [[The Shunting-Yard Algorithm]]
+  * [[Parser Combinators]]
 * Types and Programming Languages
   * [[Chapter 1: Introduction|Types and Programming Languages Chapter 1 Introduction]]
   * [[Chapter 2: Mathematical Preliminaries|Types and Programming Languages Chapter 2 Mathematical Preliminaries]]
