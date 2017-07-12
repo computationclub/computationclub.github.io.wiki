@@ -1,8 +1,8 @@
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-1/group.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-11/group.jpg)
 
 ## Introduction to Parser Combinators
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-1/james-board.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-11/james-board.jpg)
 
 We began the meeting by welcoming attendees new and old and [James](https://github.com/jcoglan) kicked things off by recapping his [introduction to parser combinators](https://blog.jcoglan.com/2017/07/06/introduction-to-parser-combinators/).
 
@@ -19,7 +19,7 @@ After explaining the core concept of parser combinators (covered more thoroughly
 
 ## Mobbing Time
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-1/mudge-driving.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-11/mudge-driving.jpg)
 
 With the core concepts in place, we decided to mob a parser for the `arith` language introduced in the early chapters of "Types and Programming Languages". Specifically, this minimal language:
 
