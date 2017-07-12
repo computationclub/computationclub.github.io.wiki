@@ -115,6 +115,12 @@ end
 
 We initially ignored [Chris](https://github.com/tuzz)' pleas to abbreviate this to `ws` but later succumbed to defining an alias for `whitespace` called `_`.
 
+```ruby
+class Parser
+  alias _ whitespace
+end
+```
+
 With the liberal application of copy-paste technology, we had similar support for `pred` and `iszero` and then decided to do a Computation Club first: a little refactoring.
 
 Specifically, we decided to introduce a brand new combinator just for this function call-like terms:
