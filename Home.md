@@ -22,6 +22,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Cryptography, Padding Oracles]]
 * [[Lambda Calculus]]
 * [[The Shunting-Yard Algorithm]]
+* [[Parser Combinators]]
 
 ### Types and Programming Languages
 
