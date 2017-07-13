@@ -45,6 +45,8 @@ Into our own representation using Ruby classes like so:
 If.new(IsZero.new(Pred.new(Succ.new(Zero))), True, False)
 ```
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-11/arith.jpg)
+
 We began by implementing the "constants" of our language, `0`, `true` and `false` by writing [some RSpec tests](https://github.com/computationclub/parser-combinators/blob/master/spec/parser_spec.rb#L134-L144) and choosing [some representation of our terms as plain Ruby objects](https://github.com/computationclub/parser-combinators/blob/master/spec/parser_spec.rb#L3-L32).
 
 Using [James' existing `ParserCombinators` library](https://github.com/computationclub/parser-combinators/blob/master/lib/parser_combinators.rb) as a starting point, we wrote our own `Parser` class with the following minimal rules (note that the library assumes a method called `root` as a starting point for parsing):
@@ -255,6 +257,8 @@ end
 ```
 
 But **oh no**: it all went horribly wrong _again_ and James cackled evilly to himself as we saw that this was an example of pesky left-associativity which is particularly tricky using this parsing technique.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-11/segfault.jpg)
 
 More specifically, we were now attempting to parse `x y` by first calling `root` which then called `app` which then called `root` which then called `app` which then called... ad infinitum, never consuming any of the input and leaving us in a loop forever.
 
