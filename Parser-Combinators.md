@@ -26,7 +26,7 @@ With the core concepts in place, we decided to mob a parser for the `arith` lang
 ```
 t = true
     false
-    t
+    0
     succ t
     pred t
     iszero t
