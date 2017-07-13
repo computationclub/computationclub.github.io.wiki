@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-11/group.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-11/happy-group.jpg)
 
 ## Introduction to Parser Combinators
 
