@@ -301,9 +301,199 @@ You can find our finished code in [our `parser-combinators` repository](https://
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-11/unger.jpg)
 
-James took a minute after the mobbing to show his work to implement a parser generating technique known as [Unger's Method](http://www.cs.nuim.ie/~jpower/Courses/Previous/parsing/node54.html).
-
 [Paul](https://github.com/mudge) briefly showed off [his LALRPOP grammar in Rust for the `fullsimple` language from TAPL](https://github.com/mudge/tapl/blob/master/chapter-11/src/grammar.lalrpop) to contrast how left-associativity is handled by a bottom-up parsing technique.
+
+James took a minute after the mobbing to show his work to implement a parsing
+technique known as [Unger's
+Method](http://www.cs.nuim.ie/~jpower/Courses/Previous/parsing/node54.html), as
+described in <i>Parsing Techniques</i> by Grune and Jacobs. This is a
+*non-directional* method, meaning that rather than scanning through the input
+from left to right, it looks at the input as a whole and tries to find every
+possible way of dividing it up in ways that match the grammar. Looking at
+different parsing techniques emphasises that the grammar we've developed is not
+the one true grammar, but one that works for the technique we're using.
+
+Unger is able to deal with ambiguous grammars, such as the one TAPL gives for
+the basic terms:
+
+```
+Term → Var | Abs | App
+
+Var  → a | b | c | d | e | f | g | h | i | j | k | l | m |
+       n | o | p | q | r | s | t | u | v | w | x | y | z
+
+Abs  → λ Var . Term
+
+App  → Term Term
+```
+
+This is ambiguous because the rule for `App` means that an input like `x y z`
+could parse as `(x y) z` or `x (y z)`, and `λx. y z` could parse as `(λx. y) z`.
+This highlights that although the above grammar might be the most obvious and
+direct way to express the rules, it won't lead to a parser giving the exact
+results we want: the grammar must be adapted to fit the parsing method we're
+using.
+
+For example, Unger gives one parse for a simple application:
+
+```
+<Term>
+  <App>
+    <Term>
+      <Var>
+        x
+    <Term>
+      <Var>
+        y
+```
+
+but it gives two parses for three terms, one right-associative and one
+left-associative:
+
+```
+<Term>
+  <App>
+    <Term>
+      <Var>
+        x
+    <Term>
+      <App>
+        <Term>
+          <Var>
+            y
+        <Term>
+          <Var>
+            z
+
+<Term>
+  <App>
+    <Term>
+      <App>
+        <Term>
+          <Var>
+            x
+        <Term>
+          <Var>
+            y
+    <Term>
+      <Var>
+        z
+```
+
+Similarly it gives two parses for `λx. y z`, and five parses for `w x y z`,
+giving all possible groupings of applications.
+
+Some parsing techniques let one write the rules as above and then provide hints
+about precedence in a different format, while others require one to make the
+grammar unambiguous. Some require the grammar to be refactored into a specific
+form to make parsing more efficient. Unger requires an unambiguous grammar to
+make unique parses.
+
+We can change the grammar slightly to force left-associative nesting:
+
+```
+App → App Op | Op Op
+Op  → Var | Abs
+```
+
+The `App Op` part forces left-associativity (unlike our combinators approach,
+and most other top-down methods, Unger can handle left recursion) and we now get
+one parse for `w x y z`:
+
+```
+<Term>
+  <App>
+    <App>
+      <App>
+        <Op>
+          <Var>
+            w
+        <Op>
+          <Var>
+            x
+      <Op>
+        <Var>
+          y
+    <Op>
+      <Var>
+        z
+```
+
+However we still get two parses where an abstraction is involved:
+
+```
+<Term>
+  <Abs>
+    λ
+    <Var>
+      x
+    .
+    <Term>
+      <App>
+        <Op>
+          <Var>
+            y
+        <Op>
+          <Var>
+            z
+
+<Term>
+  <App>
+    <Op>
+      <Abs>
+        λ
+        <Var>
+          x
+        .
+        <Term>
+          <Var>
+            y
+    <Op>
+      <Var>
+        z
+```
+
+To make abstractions "greedy" we need to make sure they can only appear in the
+final position in an abstraction:
+
+```
+App  → App Last | Op Last
+Op   → Var
+Last → Var | Abs
+```
+
+or,
+
+```
+App  → Op Last
+Op   → App | Var
+Last → Var | Abs
+```
+
+Now finally we get a unique parse for all applications and for terms like `λx. y
+z`:
+
+```
+<Term>
+  <Abs>
+    λ
+    <Var>
+      x
+    .
+    <Term>
+      <App>
+        <Op>
+          <Var>
+            y
+        <Last>
+          <Var>
+            z
+```
+
+From this we see that a grammar is not just a description of valid parse trees,
+it must be organised in a way that your parser gives the exact tree you want for
+ambiguous inputs, and there are multiple expressions of the grammar that will
+give a correct result.
 
 ## Retrospective
 
