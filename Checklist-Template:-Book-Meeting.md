@@ -26,7 +26,7 @@
   * [ ] Announce the poll on Twitter
   * [ ] Pick a date
 - [ ] Identify the next chapter(s) to read for the next meeting (or any reading material for a non-book meeting)
-- [ ] Create an online event using an appropriate service that allows us to measure attendance.  We prefer to add it to [Attending.io](https://attending.io) as Lanyrd is too unreliable. Login to Attending.io using the club Twitter so it can be updated by others.
+- [ ] Create an online event using an appropriate service that allows us to measure attendance.  We prefer to add it to [Attending.io](https://attending.io) as Lanyrd is too unreliable. Add information about how to access the venue (e.g. entering through Dayfresh).
 - [ ] Announce the meeting!
   * [ ] Slack
   * [ ] The [mailing list](https://groups.google.com/forum/#!forum/london-computation-club)
