@@ -100,7 +100,7 @@ And the store? Well, that remains unchanged and still contains <code><img src=ht
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/tom-deferencing.jpg)
 
-We walked through another program that also included an assignment:
+We walked through another program, this time with an assignment in it:
 
 ```
 let x = ref 0 in x := succ !x; !x
@@ -165,9 +165,25 @@ This leaves us with one final dereference to do:
 
 And we're done!
 
+## Types
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/james-type-checking.jpg)
 
+Confident that we understood how reference allocation, assignment and dereferencing evaluates, we decided to move onto the types of these operations and how we might use types to detect errors in programs using these primitives.
+
+We began by discussing the kinds of problems we might be able to prevent if we could type references and their related operations:
+
+* Assigning to something other than a reference (e.g. `true := 0`);
+* Dereferencing a non-reference (e.g. `!true`);
+* Passing a reference with the wrong type to an abstraction that requires a reference of a specific type (e.g. `(λx:Ref Nat . x) (ref true)`).
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/james-typing-rules.jpg)
+
+We decided to try to infer the appropriate typing rules for references by taking an example well-typed program and type checking it:
+
+```
+(λx:Ref Nat . x = succ !x; !x) (ref 0)
+```
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/leo-typing-rules.jpg)
 
