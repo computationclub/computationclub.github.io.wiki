@@ -12,8 +12,8 @@ x := succ 0
 
 <pre>
 let x = ref 0 in !x
-let x = <img src=http://via.placeholder.com/12/ff0000/ff0000/> in !x
-!<img src=http://via.placeholder.com/12/ff0000/ff0000/>
+let x = <img src=http://via.placeholder.com/12/ff0000/ff0000/> in !x    <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
+!<img src=http://via.placeholder.com/12/ff0000/ff0000/>                 <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
 0
 </pre>
 
