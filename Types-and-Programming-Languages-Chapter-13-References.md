@@ -1,3 +1,12 @@
+* [Preamble](#preamble)
+* [The Chapter](#the-chapter)
+  * [New Syntax](#new-syntax)
+  * [Our First Example](#our-first-example)
+  * [A Second Example](#a-second-example)
+  * [Types](#types)
+* [Retrospective](#retrospective)
+* [Thanks](#thanks)
+
 ## Preamble
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/pre-meeting.jpg)
