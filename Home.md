@@ -38,6 +38,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 10: An ML Implementation of Simple Types|Types and Programming Languages Chapter 10 An ML Implementation of Simple Types]]
 * [[Chapter 11: Simple Extensions|Types and Programming Languages Chapter 11 Simple Extensions]]
 * [[Chapter 11 Redux: Simple Extensions|Types and Programming Languages Chapter 11 Redux Simple Extensions]]
+* [[Chapter 13: References|Types and Programming Languages Chapter 13 References]]
 
 ### The New Turing Omnibus
 
