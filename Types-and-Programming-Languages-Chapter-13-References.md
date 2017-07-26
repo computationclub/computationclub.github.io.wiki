@@ -1,3 +1,5 @@
+## Table of Contents
+
 * [Preamble](#preamble)
 * [The Chapter](#the-chapter)
   * [New Syntax](#new-syntax)
