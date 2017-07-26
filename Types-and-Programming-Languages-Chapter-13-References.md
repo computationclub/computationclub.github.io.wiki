@@ -16,7 +16,7 @@ Paul took to the whiteboard to write up some examples of the new syntax introduc
 
 ```
 ref 0
-x := succ 0
+x := 2
 !x
 ```
 
@@ -26,19 +26,19 @@ These examples highlight the following new features in our language:
 ref t
 ```
 
-This creates a new reference to some value `t` and returns its location (more on that later).
+This _allocates_ a reference, providing an initial value `t` for the new cell.
 
 ```
 t1 := t2
 ```
 
-Assign a value `t2` to a reference `t1`, overwriting its previous value, returning `unit`.
+Assign a value `t2` to a reference `t1`, changing its stored value.
 
 ```
 !t
 ```
 
-Explicitly dereference a reference `t`, returning the value it points to (e.g. dereferencing `ref 0` would return `0`).
+Read the current value of the cell referenced by `t` (e.g. dereferencing `ref 0` would return `0`).
 
 Our first point of confusion is that the book uses the following example:
 
@@ -46,7 +46,7 @@ Our first point of confusion is that the book uses the following example:
 x = ref 0
 ```
 
-But `x =` is *not* part of our language, it is instead meant to represent some sort of imaginary REPL but this escaped a lot of us.
+But `x =` is *not* part of our language, it is instead meant to represent some sort of imaginary type-checking REPL but this escaped a lot of us.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/tom-pointing-at-zero.jpg)
 
@@ -60,13 +60,13 @@ Tom took to the board to step through the following example which makes use of `
 let x = ref 0 in !x
 ```
 
-Intuitively, we expect this program to evaluate to 0 as we're creating a reference to 0 with `ref 0`, binding that to the name `x` and then dereferencing `x` to get its value 0.
+Intuitively, we expect this program to evaluate to 0 as we're allocating a reference to a cell populated with 0 with `ref 0`, binding that reference to the name `x` and then dereferencing `x` to get its value 0.
 
-More formally, we used the evaluation rules in the chapter to evaluate the source program a single step by first evaluating the `let` binding until it is a value.
+More formally, we used the evaluation rules in the chapter to evaluate the source program a single step at a time by first evaluating the `let` binding of `x` until it was a value.
 
 This meant taking `ref 0` and applying the evaluation rule `E-RefV` (as 0 is already a value) which returns a "location". But what _is_ a location?
 
-In order to minimise confusion with natural numbers, Tom decided to represent locations with colours which also helped express another important point: locations may be produced as we evaluate a program but _they cannot be entered directly by a programmer in the original source_.
+Tom decided to represent locations as colours which avoided confusion with other terms (e.g. numbers) and helped express another important point: locations may be produced as we evaluate step-by-step but _they cannot be entered directly by a programmer in the original program_.
 
 So we could now replace `ref 0` with a location represented by the colour red:
 
@@ -74,7 +74,7 @@ So we could now replace `ref 0` with a location represented by the colour red:
 let x = <img src=http://via.placeholder.com/12/ff0000/ff0000/> in !x
 </pre>
 
-As well as doing this, we needed to represent some "store" which now contained the value of the reference: in this case, 0.
+As well as doing this, we needed to represent some "store" which now contains the value of the reference: in this case, 0.
 
 <pre>
 <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
@@ -96,9 +96,74 @@ Finally, we can evaluate the dereference to get our final value:
 
 And the store? Well, that remains unchanged and still contains <code><img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0</code>.
 
+### A Second Example
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/tom-deferencing.jpg)
 
+We walked through another program that also included an assignment:
+
+```
+let x = ref 0 in x := succ !x; !x
+```
+
+Evaluating this a step at a time, we first replace `ref 0` with a new location (again, represented by the colour red) and add `0` to the store (using μ to describe the current state of the store):
+
+<pre>
+let x = <img src=http://via.placeholder.com/12/ff0000/ff0000/> in x := succ !x; !x
+
+μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
+</pre>
+
+We can then evaluate the `let`, replacing every occurrence of `x` with the location:
+
+<pre>
+x := succ !<img src=http://via.placeholder.com/12/ff0000/ff0000/>; !<img src=http://via.placeholder.com/12/ff0000/ff0000/>
+
+μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
+</pre>
+
+We now have a sequence and need to do the following:
+
+* Evaluate the left-hand side until it is `unit`;
+* Evaluate the assignment until its right-hand side is a value;
+* Evaluate `succ` until its argument is a value;
+* Evaluate <code>!<img src=http://via.placeholder.com/12/ff0000/ff0000/></code> until it is a value.
+
+This gives us:
+
+<pre>
+x := succ 0; !<img src=http://via.placeholder.com/12/ff0000/ff0000/>
+
+μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
+</pre>
+
+Now the argument to `succ` _is_ a value, the right-hand side of the assignment is also itself a value and so therefore the entire assignment is evaluated to `unit`:
+
+<pre>
+unit; !<img src=http://via.placeholder.com/12/ff0000/ff0000/>
+
+μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
+</pre>
+
+The evaluation rules for a sequence mean that we can now discard the first term, leaving the second:
+
+<pre>
+!<img src=http://via.placeholder.com/12/ff0000/ff0000/>
+
+μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
+</pre>
+
+This leaves us with one final dereference to do:
+
+<pre>
+0
+
+μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
+</pre>
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/evaluating.jpg)
+
+And we're done!
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/james-type-checking.jpg)
 
