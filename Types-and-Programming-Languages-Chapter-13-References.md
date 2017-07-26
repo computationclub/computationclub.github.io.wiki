@@ -8,7 +8,7 @@ We began the meeting by accidentally having a stand-up around our collected snac
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/paul-syntax.jpg)
 
-Tom kicked off the meeting by stressing that, while the chapter introduces a lot of new notation in the evaluation and typing rules, the underlying concepts are not wildly more complicated to what we've seen so far.
+Tom kicked off the meeting by stressing that, while the chapter introduces a lot of new notation in the evaluation and typing rules, the underlying concepts are not wildly more complicated than what we've seen so far.
 
 ### New Syntax
 
