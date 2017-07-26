@@ -14,7 +14,7 @@ x := succ 0
 !x
 ```
 
-These examples represents the following things:
+These examples highlight the following new features in our language:
 
 ```
 ref t
