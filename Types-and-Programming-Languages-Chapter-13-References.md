@@ -2,7 +2,20 @@
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/paul-syntax.jpg)
 
+```
+ref 0
+x := succ 0
+!x
+```
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/tom-pointing-at-zero.jpg)
+
+<pre>
+let x = ref 0 in !x
+let x = <img src=http://via.placeholder.com/12/ff0000/ff0000/> in !x
+!<img src=http://via.placeholder.com/12/ff0000/ff0000/>
+0
+</pre>
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/tom-deferencing.jpg)
 
