@@ -267,7 +267,7 @@ James explained "aliasing" by contrasting the following two programs:
 The first would allocate _two_ separate references, evaluating to:
 
 <pre>
-{<img src=http://via.placeholder.com/12/00ff00/00ff00/>, <img src=http://via.placeholder.com/12/ffff00/ffff00/>}
+{<img src=http://via.placeholder.com/12/00ff00/00ff00/>, <img src=http://via.placeholder.com/12/ff7700/ff7700/>}
 </pre>
 
 Whereas the second would allocate a single reference but return a pair with two instances of this same reference (these being aliases):
