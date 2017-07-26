@@ -227,13 +227,67 @@ Similarly, for dereferencing (which is sort of the opposite of our typing rule f
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/leo-typing-rules.jpg)
 
-We justified the fact that references had to have their own type constructor `Ref T` much like we've seen with functions (T → T) and lists as we need to preserve both the fact that they are _references_ (and not, say, `Nat` directly) in order to type check dereferencing and assignment and preserve the type of their value so that we can type check a term _after_ dereferencing.
+We justified the fact that references had to have their own type constructor `Ref T` much like we've seen with functions (`T → T`) and lists as we need to preserve both the fact that they are _references_ (and not, say, `Nat` directly) in order to type check dereferencing and assignment and preserve the type of their value so that we can type check a term _after_ dereferencing.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/leo-sigma.jpg)
 
+While we were pretty pleased with our very own typing rules, it turns out that the chapter still had a treat for us in store: the concept of store typing.
+
+Evaluating and even type checking our example programs hadn't led us to explicitly keep track of the types of references but, in order to prove the safety of the type system, we need to be able to type check a term like the following:
+
+<pre>
+!<img src=http://via.placeholder.com/12/00ff00/00ff00/>
+</pre>
+
+But we can't possibly do that if we don't know what the type of <img src=http://via.placeholder.com/12/00ff00/00ff00/> is.
+
+Enter store typing (denoted by Σ)!
+
+While we've had typing contexts (denoted by Γ) populated by variable declarations in our programs previously, we now have a second store of types.
+
+This means that our typing rules need to also take this into account, e.g.
+
+```
+   Γ | Σ ⊢ t : T
+---------------------
+Γ | Σ ⊢ ref t : Ref T
+```
+
+The unusual thing here is that, unlike the typing context Γ, _none of our rules ever populate the store typing_. Instead, it is a side-effect of evaluation.
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/james-aliasing.jpg)
 
+James explained "aliasing" by contrasting the following two programs:
+
+```
+{ref 0, ref 0}
+(λx. {x, x}) ref 0
+```
+
+The first would allocate _two_ separate references, evaluating to:
+
+<pre>
+{<img src=http://via.placeholder.com/12/00ff00/00ff00/>, <img src=http://via.placeholder.com/12/ffff00/ffff00/>}
+</pre>
+
+Whereas the second would allocate a single reference but return a pair with two instances of this same reference (these being aliases):
+
+<pre>
+{<img src=http://via.placeholder.com/12/00ff00/00ff00/>, <img src=http://via.placeholder.com/12/00ff00/00ff00/>}
+</pre>
+
+## Retrospective
+
+* We continue to enjoy TAPL with some pleasant surprise how far we've made through what is really a postgraduate type theory textbook
+* The meetings (and Tom's leadership) continue to be invaluable as a few people agreed that they would not be able to understand the material without the club
+* The variety of soft drinks were a great new addition
+* There was some discussion about the ownership of Attending.io pages (with each organiser using their own account meaning they are the only one who can make edits) but no one felt strong enough to make a change (e.g. create a single unified club account)
+
+## Pub
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/cheersy-cheers.jpg)
+
+Paul rambled on about how expectations/preconceptions seem to have a huge impact on software development job satisfaction and was dismayed to be called out by Leo and Chris when he started telling a fascinating work-related anecdote about office reception signage only to discover he'd told it before.
 
 ## Thanks
 
