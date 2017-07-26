@@ -48,11 +48,11 @@ x = ref 0
 
 But `x =` is *not* part of our language, it is instead meant to represent some sort of imaginary type-checking REPL but this escaped a lot of us.
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/tom-pointing-at-zero.jpg)
-
 We thought it would be helpful to walk through some example programs using these new constructs and step through their evaluation.
 
 ### Our First Example
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/tom-pointing-at-zero.jpg)
 
 Tom took to the board to step through the following example which makes use of `let` (as seen in [[Simple Extensions|Types and Programming Languages Chapter 11 Simple Extensions]]), `ref t` and `!t`:
 
@@ -182,10 +182,52 @@ We began by discussing the kinds of problems we might be able to prevent if we c
 We decided to try to infer the appropriate typing rules for references by taking an example well-typed program and type checking it:
 
 ```
-(λx:Ref Nat . x = succ !x; !x) (ref 0)
+(λx:Ref Nat . x := succ !x; !x) (ref 0)
+```
+
+We began by looking at `ref 0` and asking what the type of this term would be:
+
+```
+   Γ ⊢ 0 : Nat
+-------------------
+Γ ⊢ ref 0 : Ref Nat
+```
+
+We decided that it should have the type `Ref Nat` and we could check this by looking at the type of its value (in this case `Nat`). More generally, this gave us a generic typing rule for `ref t`:
+
+```
+   Γ ⊢ t : T
+-------------------
+Γ ⊢ ref t : Ref T
+```
+
+For assignment, we similarly derived the following:
+
+```
+Γ ⊢ x : Ref Nat    0 : Nat
+--------------------------
+      x := 0 : Unit
+```
+
+Which gave us the generic typing rule for `t := t`:
+
+```
+Γ ⊢ t1 : Ref T    t2 : T
+------------------------
+    t1 := t2 : Unit
+```
+
+Similarly, for dereferencing (which is sort of the opposite of our typing rule for allocating a reference):
+
+```
+Γ ⊢ t : Ref T
+-------------
+ Γ ⊢ !t : T
 ```
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/leo-typing-rules.jpg)
+
+We justified the fact that references had to have their own type constructor `Ref T` much like we've seen with functions (T → T) and lists as we need to preserve both the fact that they are _references_ (and not, say, `Nat` directly) in order to type check dereferencing and assignment and preserve the type of their value so that we can type check a term _after_ dereferencing.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/leo-sigma.jpg)
 
