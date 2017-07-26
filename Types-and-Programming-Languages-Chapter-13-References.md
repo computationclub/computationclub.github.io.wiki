@@ -1,10 +1,16 @@
+## Preamble
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/pre-meeting.jpg)
 
 We began the meeting by accidentally having a stand-up around our collected snacks and beverages (featuring a brand new smorgasbord of soft drinks provided by Geckoboard), discussing [our recent trip to Bletchley Park](https://github.com/computationclub/computationclub.github.io/wiki/Bletchley-Park) and [Paul's adventures with `Net::HTTP`](https://github.com/altmetric/embiggen/pull/31).
 
+## The Chapter
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/paul-syntax.jpg)
 
 Tom kicked off the meeting by stressing that, while the chapter introduces a lot of new notation in the evaluation and typing rules, the underlying concepts are not wildly more complicated to what we've seen so far.
+
+### New Syntax
 
 Paul took to the whiteboard to write up some examples of the new syntax introduced for references:
 
@@ -45,6 +51,8 @@ But `x =` is *not* part of our language, it is instead meant to represent some s
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/tom-pointing-at-zero.jpg)
 
 We thought it would be helpful to walk through some example programs using these new constructs and step through their evaluation.
+
+### Our First Example
 
 Tom took to the board to step through the following example which makes use of `let` (as seen in [[Simple Extensions|Types and Programming Languages Chapter 11 Simple Extensions]]), `ref t` and `!t`:
 
