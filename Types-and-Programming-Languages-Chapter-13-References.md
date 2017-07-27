@@ -128,7 +128,7 @@ let x = <img src=http://via.placeholder.com/12/ff0000/ff0000/> in x := succ !x; 
 We can then evaluate the `let`, replacing every occurrence of `x` with the location:
 
 <pre>
-x := succ !<img src=http://via.placeholder.com/12/ff0000/ff0000/>; !<img src=http://via.placeholder.com/12/ff0000/ff0000/>
+<img src=http://via.placeholder.com/12/ff0000/ff0000/> := succ !<img src=http://via.placeholder.com/12/ff0000/ff0000/>; !<img src=http://via.placeholder.com/12/ff0000/ff0000/>
 
 μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
 </pre>
@@ -143,7 +143,7 @@ We now have a sequence and need to do the following:
 Starting with the last point, dereferencing <img src=http://via.placeholder.com/12/ff0000/ff0000/> gives us:
 
 <pre>
-x := succ 0; !<img src=http://via.placeholder.com/12/ff0000/ff0000/>
+<img src=http://via.placeholder.com/12/ff0000/ff0000/> := succ 0; !<img src=http://via.placeholder.com/12/ff0000/ff0000/>
 
 μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
 </pre>
