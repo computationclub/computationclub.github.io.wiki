@@ -140,7 +140,7 @@ We now have a sequence and need to do the following:
 * Evaluate `succ` until its argument is a value;
 * Evaluate <code>!<img src=http://via.placeholder.com/12/ff0000/ff0000/></code> until it is a value.
 
-Starting with the last point, dereferencing <img src=http://via.placeholder.com/12/ff0000/ff0000/> gives us:
+Starting with the last point, dereferencing <img src=http://via.placeholder.com/12/ff0000/ff0000/> in <code>succ !<img src=http://via.placeholder.com/12/ff0000/ff0000/></code> gives us:
 
 <pre>
 <img src=http://via.placeholder.com/12/ff0000/ff0000/> := succ 0; !<img src=http://via.placeholder.com/12/ff0000/ff0000/>
