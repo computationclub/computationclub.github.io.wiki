@@ -2,10 +2,12 @@
 
 * [Preamble](#preamble)
 * [The Chapter](#the-chapter)
-  * [New Syntax](#new-syntax)
-  * [Our First Example](#our-first-example)
-  * [A Second Example](#a-second-example)
+  * [New syntax](#new-syntax)
+  * [Our first example](#our-first-example)
+  * [A second example](#a-second-example)
   * [Types](#types)
+    * [Our very own typing rules](#our-very-own-typing-rules)
+    * [Store typing](#store-typing)
 * [Retrospective](#retrospective)
 * [Thanks](#thanks)
 
@@ -21,7 +23,7 @@ We began the meeting by accidentally having a stand-up around our collected snac
 
 Tom kicked off the meeting by stressing that, while the chapter introduces a lot of new notation in the evaluation and typing rules, the underlying concepts are not wildly more complicated than what we've seen so far.
 
-### New Syntax
+### New syntax
 
 Paul took to the whiteboard to write up some examples of the new syntax introduced for references:
 
@@ -61,7 +63,7 @@ But `x =` is *not* part of our language, it is instead meant to represent some s
 
 We thought it would be helpful to walk through some example programs using these new constructs and step through their evaluation.
 
-### Our First Example
+### Our first example
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/tom-pointing-at-zero.jpg)
 
@@ -107,7 +109,7 @@ Finally, we can evaluate the dereference to get our final value:
 
 And the store? Well, that remains unchanged and still contains <code><img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0</code>.
 
-### A Second Example
+### A second example
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/tom-deferencing.jpg)
 
@@ -188,6 +190,8 @@ We began by discussing the kinds of problems we might be able to prevent if we c
 * Dereferencing a non-reference (e.g. `!true`);
 * Passing a reference with the wrong type to an abstraction that requires a reference of a specific type (e.g. `(λx:Ref Nat . x) (ref true)`).
 
+### Our very own typing rules
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/james-typing-rules.jpg)
 
 We decided to try to infer the appropriate typing rules for references by taking an example well-typed program and type checking it:
@@ -239,6 +243,8 @@ Similarly, for dereferencing (which is sort of the opposite of our typing rule f
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/leo-typing-rules.jpg)
 
 We justified the fact that references had to have their own type constructor `Ref T` much like we've seen with functions (`T → T`) and lists as we need to preserve both the fact that they are _references_ (and not, say, `Nat` directly) in order to type check dereferencing and assignment and preserve the type of their value so that we can type check a term _after_ dereferencing.
+
+### Store typing
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/leo-sigma.jpg)
 
