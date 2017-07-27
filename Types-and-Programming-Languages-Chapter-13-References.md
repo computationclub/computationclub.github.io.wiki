@@ -140,7 +140,7 @@ We now have a sequence and need to do the following:
 * Evaluate `succ` until its argument is a value;
 * Evaluate <code>!<img src=http://via.placeholder.com/12/ff0000/ff0000/></code> until it is a value.
 
-This gives us:
+Starting with the last point, dereferencing <img src=http://via.placeholder.com/12/ff0000/ff0000/> gives us:
 
 <pre>
 x := succ 0; !<img src=http://via.placeholder.com/12/ff0000/ff0000/>
@@ -148,12 +148,12 @@ x := succ 0; !<img src=http://via.placeholder.com/12/ff0000/ff0000/>
 μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
 </pre>
 
-Now the argument to `succ` _is_ a value, the right-hand side of the assignment is also itself a value and so therefore the entire assignment is evaluated to `unit`:
+Now the argument to `succ` _is_ a value, the right-hand side of the assignment is also itself a value so we can change the value of <img src=http://via.placeholder.com/12/ff0000/ff0000/> in the store and the entire assignment is evaluated to `unit`:
 
 <pre>
 unit; !<img src=http://via.placeholder.com/12/ff0000/ff0000/>
 
-μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
+μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ succ 0
 </pre>
 
 The evaluation rules for a sequence mean that we can now discard the first term, leaving the second:
@@ -161,15 +161,15 @@ The evaluation rules for a sequence mean that we can now discard the first term,
 <pre>
 !<img src=http://via.placeholder.com/12/ff0000/ff0000/>
 
-μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
+μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ succ 0
 </pre>
 
 This leaves us with one final dereference to do:
 
 <pre>
-0
+succ 0
 
-μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ 0
+μ = <img src=http://via.placeholder.com/12/ff0000/ff0000/> ↦ succ 0
 </pre>
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/evaluating.jpg)
