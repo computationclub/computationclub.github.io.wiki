@@ -298,7 +298,7 @@ Whereas the second would allocate a single reference but return a pair with two 
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-07-25/cheersy-cheers.jpg)
 
-Paul rambled on about how expectations/preconceptions seem to have a huge impact on software development job satisfaction and was dismayed to be called out by Leo and Chris when he started telling a fascinating work-related anecdote about office reception signage only to discover he'd told it before.
+Paul rambled on about how expectations/preconceptions seem to have a huge impact on software development job satisfaction, how to coach junior developers and was dismayed to be called out by Leo and Chris when he started telling a fascinating work-related anecdote about office reception signage only to discover he'd told it before.
 
 ## Thanks
 
