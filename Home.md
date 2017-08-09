@@ -6,7 +6,6 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Call for Proposals]]
 * [[Computation Pub Memorandum]]
 * [[Hosting a conference]]
-* [[Bletchley Park]]
 
 ## Meetings
 
@@ -29,6 +28,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Lambda Calculus]]
 * [[The Shunting-Yard Algorithm]]
 * [[Parser Combinators]]
+* [[Bletchley Park]]
 
 ### Types and Programming Languages
 
