@@ -1,1 +1,4 @@
-The meeting checklist is a Github Issue Template for either a [Book Meeting](https://github.com/computationclub/computationclub.github.io/wiki/Checklist-Template:-Book-Meeting) or an [Interstitial Meeting](https://github.com/computationclub/computationclub.github.io/wiki/Checklist-Template:-Interstitial-Meeting). The idea is that each meeting uses a copy of that checklist stored in a Github issue, which means the checklist can actually be "checked off" as it's done.
+The meeting checklist is a GitHub Issue Template for either a book or interstitial meeting. The idea is that each meeting uses a copy of that checklist stored in a GitHub issue, which means the checklist can actually be "checked off" as it's done.
+
+* [[Checklist Template: Book Meeting]]
+* [[Checklist Template: Interstitial Meeting]]
