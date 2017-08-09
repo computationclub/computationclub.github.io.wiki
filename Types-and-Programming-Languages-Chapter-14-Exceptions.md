@@ -50,6 +50,12 @@ We briefly highlighted examples of "real" programming languages that make simila
 raise "Some error"
 ```
 
+Or JavaScript's `throw`:
+
+```javascript
+throw 'Something went awry!';
+``
+
 As opposed to [Rust's explicit error handling through a `Result` type](https://doc.rust-lang.org/book/second-edition/ch09-00-error-handling.html):
 
 ```rust
@@ -186,7 +192,7 @@ For example, type checking the following application:
 
 Would result in `error` having type `Nat`.
 
-We discussed alternatives to having `error` be of any type (the chapter explaining that we could achieve this with subtyping or parametric polymorphism which we haven't yet covered), with [@leocassarani] proposing that we could have evaluation use information from the type checker to populate an ascription automatically:
+We discussed alternatives to having `error` be of any type (the chapter explaining that we could achieve this with subtyping or parametric polymorphism neither of which we have covered yet), with [@leocassarani] proposing that we could have evaluation use information from the type checker to populate an ascription automatically:
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-08/leo.jpg)
 
@@ -202,17 +208,161 @@ As this would evaluate in one step to an ill-typed term:
 (λx:Nat . x) (error as Bool)
 ```
 
+Interestingly, the introduction of this new, non-value `error` term means that we have to refine our definition of progress:
+
+> Suppose `t` is a closed, well-typed normal form. Then either `t` is a value or `t = error`.
+
+We discussed how this wording was unlike our previous definition (with meaning packed into the use of the phrase "normal form") but could be translated like so:
+
+> A closed term `t` is well-typed if it can either be evaluated, is a value or is `error`.
+
+Suitably well-typed, we marched onto the next new feature of our language: exception handlers.
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-08/tom-try-with.jpg)
+
+We introduced another brand new bit of syntax:
+
+```
+t ::= …
+      try t with t
+```
+
+This is reminiscent of the familiar `try` `catch` from languages such as JavaScript and PHP:
+
+```php
+try {
+  // ...
+} catch {
+  echo 'Jings crivens, help me boab!';
+}
+```
+
+With it came some new evaluation rules:
+
+```
+try v1 with t2 ⟶ v1 (E-TryV)
+```
+
+This first rule shows that if we evaluate a term until the "body" of the `try` is a value, the next step of evaluation is to use that same value and discard the exception handling part in `t2`.
+
+```
+try error with t2 ⟶ t2
+```
+
+On the flip side, if the body of the `try` evaluates to an `error`, we should return the handler `t2`.
+
+Finally, we need a congruence rule:
+
+```
+            t1 ⟶ t1'
+----------------------------------
+try t1 with t2 ⟶ try t1' with t2
+```
+
+This shows that if the body of the `try` can be evaluated (`t1 ⟶ t1'`) then we do that a single step.
+
+This intuitively matches how you'd expect exception handlers to work: evaluate the body and, if it raises an exception, fire the handler, otherwise return the successful result of the body.
+
+We also have a new (but not unfamiliar) typing rule for `try`:
+
+```
+Γ ⊢ t1 : T  Γ ⊢ t2 : T
+-----------------------
+Γ ⊢ try t1 with t2 : T
+```
+
+This shows that `try t1 with t2` has a type `T` if both the body `t1` and the handler `t2` return the same type `T` (not dissimilar to how we type-check `if`).
+
+Finally, we raced through the last new feature: the ability to raise an exception with some value using `raise`.
+
+```
+t ::= …
+      raise t
+      try t with t
+```
+
+This replaces `error` with `raise t` which allows us to pass some term `t` when we signal an exception.
+
+The evaluation rules match those we saw for `error`:
+
+```
+(raise v11) t2 ⟶ raise v11 (E-AppRaise1)
+v1 (raise v21) ⟶ raise v21 (E-AppRaise2)
+```
+
+With an added congruence rule for evaluating the term of a `raise`:
+
+```
+      t1 ⟶ t1'
+----------------------
+raise t1 ⟶ raise t1'
+```
+
+And a rule to handle exceptions raised when evaluating the term passed to another exception:
+
+```
+raise (raise v11) ⟶ raise v11
+```
+
+We also restate the rules of `try` to accommodate `raise`:
+
+```
+try v1 with t2 ⟶ v1
+
+            t1 ⟶ t1'
+----------------------------------
+try t1 with t2 ⟶ try t1' with t2
+```
+
+We also explain what happens to the term passed to `raise`:
+
+```
+try raise v11 with t2 ⟶ t2 v11
+```
+
+Namely, that the handler `t2` is called with it! This means that the handler `t2` should be some sort of function which leads us neatly onto the typing rules:
+
+```
+  Γ ⊢ t1 : Texn
+-----------------
+Γ ⊢ raise t1 : T
+```
+
+This is similar to the `error` rule we saw previously in that `raise t1` has any type `T` but it also states that the term passed to `raise` should be some predefined type `Texn`. This may well be a `Nat` (e.g. if you want to use numeric error codes) or perhaps some `Exception` type but again this all seemed like a tease for subtyping.
+
+```
+Γ ⊢ t1 : T  Γ ⊢ t2 : Texn → T
+------------------------------
+   Γ ⊢ try t1 with t2 : T
+```
+
+Finally, we refined our typing rule for `try` such that the handler `t2` must now be a function of the exception type `Texn` to the same `T` as the body `t1`.
+
+With that, we were done with exceptions!
+
+As we finished a little early, we had chance to discuss some of the topics raised by [@tomstuart] in [his update](#toms-update) about how this chapter demonstrates a programming language design decision and its knock-on effect on our type system.
+
+We also remarked on the surprising existence of this very specific sign in the Geckoboard office:
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-08/wet-paint.jpg)
 
 ## Retrospective
 
-TBC
+As we had more time than usual, we took the time to reflect on both the meeting and TAPL in general:
+
+* We were all pleased to have made it this far into the book particularly as it feels like the end of an important first chunk of the material;
+* We were eager to continue to at least cover subtyping both after so much teasing in this chapter and because the dependency graph at the beginning of the book shows it to be critical to so many other topics;
+* We decided to not pause for an interstitial (as we had one recently) but for the next meeting to be about Chapter 15;
+* [@mudge] volunteered to organise the next meeting;
+* We discussed whether we'd need to split Chapter 15 into more than one meeting as it seems rather lengthy and dense and decided that a few people would research a sensible plan to be announced before the next meeting;
+* We discussed whether, from this point on, we should pay more attention to the aforementioned dependency graph in the book for choosing "interesting" chapters and then bailing on the book once we reach a consensus;
+* We acknowledged the ever-present issue of the club being difficult to join mid-book and decided this continued pressure should be part of our decision every book meeting whether to press on or switch to a new book.
 
 ## Pub
 
-TBC
+* [@mudge] discussed his recent adventures solving distributed systems problems with Redis, specifically [using `SET NX EX` for distributed locking](https://redis.io/commands/set#patterns), [Redlock](https://redis.io/topics/distlock) and [Martin Kleppmann's criticism of it](http://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html)
+* [@leocassarani] discussed similar adventures with [Consul](https://www.consul.io) for interrupting work and leader elections
+* We discussed the scarcity of [Hammock-Driven Development](https://www.youtube.com/watch?v=f84n5oFoZBc) and whether that was a good or bad thing (given, you know, capitalism)
 
 ## Thanks
 
