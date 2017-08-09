@@ -4,12 +4,17 @@ Here you can find write-ups of our past meetings and propose topics for future o
 
 * [[Home]]
 * [[Call for Proposals]]
-* [[Meeting checklist]]
 * [[Computation Pub Memorandum]]
 * [[Hosting a conference]]
 * [[Bletchley Park]]
 
 ## Meetings
+
+### Organisation
+
+* [[Meeting checklist]]
+  * [[Checklist Template: Book Meeting]]
+  * [[Checklist Template: Interstitial Meeting]]
 
 ### Choosing a Topic
 
