@@ -42,4 +42,4 @@ TBC
 
 ## Thanks
 
-Thanks to Leo and Geckoboard for hosting and providing beverages (both soft and not), Chris for organising the meeting, all those that brought bringing bread, snacks and dips and to Tom for leading the meeting
+Thanks to Leo and Geckoboard for hosting and providing beverages (both soft and not), Chris for organising the meeting, all those that brought bread, snacks and dips and to Tom for leading the meeting.
