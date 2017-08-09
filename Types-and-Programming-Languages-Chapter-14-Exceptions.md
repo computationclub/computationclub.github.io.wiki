@@ -25,7 +25,7 @@
 > 
 > Looking forward to seeing you there.
 > 
-> Cheers,
+> Cheers,  
 > -Tom
 
 ## Preamble
