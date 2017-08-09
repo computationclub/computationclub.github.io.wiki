@@ -64,8 +64,8 @@ let mut f = match f {
 Satisfied that we were familiar with the general concept of exceptions, we marched on to introduce some new syntax:
 
 ```
-t := ...
-     error
+t ::= …
+      error
 ```
 
 This introduces a new term in our simply-typed Lambda Calculus, `error`, which is used to signal an error/exception in our program.
@@ -73,8 +73,8 @@ This introduces a new term in our simply-typed Lambda Calculus, `error`, which i
 The evaluation rules for this new term were as follows:
 
 ```
-error t2 -> error (E-AppErr1)
-v1 error -> error (E-AppErr2)
+error t2 ⟶ error (E-AppErr1)
+v1 error ⟶ error (E-AppErr2)
 ```
 
 This means a few things:
