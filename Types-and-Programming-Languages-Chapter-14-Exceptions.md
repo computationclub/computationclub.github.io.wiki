@@ -54,7 +54,7 @@ Or JavaScript's `throw`:
 
 ```javascript
 throw 'Something went awry!';
-``
+```
 
 As opposed to [Rust's explicit error handling through a `Result` type](https://doc.rust-lang.org/book/second-edition/ch09-00-error-handling.html):
 
