@@ -360,7 +360,7 @@ As we had more time than usual, we took the time to reflect on both the meeting 
 
 ## Pub
 
-* [@mudge] discussed recent struggles with [reliable queueing](https://github.com/altmetric/reliable-queue/) and testing randomness which led to discussion of the [Birthday paradox](https://en.wikipedia.org/wiki/Birthday_problem) and much pondering about the distribution of birthdays
+* [@mudge] discussed recent struggles with [reliable queueing](https://github.com/altmetric/reliable-queue/) and testing randomness which led to discussion of the [Birthday paradox](https://en.wikipedia.org/wiki/Birthday_problem) and much pondering about [the distribution of birthdays](http://visual.ons.gov.uk/how-popular-is-your-birthday/)
 * [@mudge] discussed his recent adventures solving distributed systems problems with Redis, specifically [using `SET NX EX` for distributed locking](https://redis.io/commands/set#patterns), [Redlock](https://redis.io/topics/distlock) and [Martin Kleppmann's criticism of it](http://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html)
 * [@leocassarani] discussed similar adventures with [Consul](https://www.consul.io) for interrupting work and leader elections
 * We discussed the scarcity of [Hammock-Driven Development](https://www.youtube.com/watch?v=f84n5oFoZBc) and whether that was a good or bad thing (given, you know, capitalism)
