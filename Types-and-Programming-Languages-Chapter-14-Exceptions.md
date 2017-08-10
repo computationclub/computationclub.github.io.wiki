@@ -214,7 +214,7 @@ Interestingly, the introduction of this new, non-value `error` term means that w
 
 We discussed how this wording was unlike our previous definition (with meaning packed into the use of the phrase "normal form") but could be translated like so:
 
-> A closed term `t` is well-typed if it can either be evaluated, is a value or is `error`.
+> If a closed term `t` is well-typed, then either it can be evaluated, is a value or is `error`.
 
 Suitably well-typed, we marched onto the next new feature of our language: exception handlers.
 
