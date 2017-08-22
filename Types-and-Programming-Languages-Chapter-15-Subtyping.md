@@ -36,5 +36,5 @@ Before the meeting, [@tomstuart] sent the following update to the [club mailing 
 > 
 > That’s it. Happy reading. See you next week.
 > 
-> Cheers,
+> Cheers,  
 > -Tom
