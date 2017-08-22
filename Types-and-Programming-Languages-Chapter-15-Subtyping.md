@@ -38,3 +38,5 @@ Before the meeting, [@tomstuart] sent the following update to the [club mailing 
 > 
 > Cheers,  
 > -Tom
+
+  [@tomstuart]: https://github.com/tomstuart
