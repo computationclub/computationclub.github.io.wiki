@@ -1,4 +1,5 @@
-* At the end of every meeting, we should take at least 10 minutes to discuss how the meeting went so we can improve the club
+At the end of every meeting, we should take at least 10 minutes to discuss how the meeting went so we can improve the club.
+
 * What went well during this meeting?
 * What didn't go so well during this meeting?
 * What do we want to change for next time?
