@@ -50,5 +50,12 @@ Before the meeting, [@tomstuart] sent the following update to the [club mailing 
 
 
 ## The Chapter
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/sets.jpg)
 
-...
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/subtypes.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/derivation.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2a.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2b.jpg)
