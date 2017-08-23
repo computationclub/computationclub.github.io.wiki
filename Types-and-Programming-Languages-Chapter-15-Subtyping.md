@@ -50,11 +50,19 @@ Before the meeting, [@tomstuart] sent the following update to the [club mailing 
 
 
 ## The Chapter
+
+### Subtypes
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/sets.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/subtypes.jpg)
 
+### Deriving using new subtyping rules
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/derivation.jpg)
+
+We went through exercise 15.2.1 together. Applying the transitivity rule (`S-TRANS`) is difficult because you need to think of a helpful intermediate step (`U`) to use.
+
+### Subtyping functions
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2a.jpg)
 
