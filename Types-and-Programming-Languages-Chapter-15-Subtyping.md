@@ -1,3 +1,8 @@
+## Table of Contents
+
+* [Tom's update](#toms-update)
+* [The Chapter](#the-chapter)
+
 ## Tom's update
 
 Before the meeting, [@tomstuart] sent the following update to the [club mailing list](https://groups.google.com/group/london-computation-club):
@@ -40,3 +45,8 @@ Before the meeting, [@tomstuart] sent the following update to the [club mailing 
 > -Tom
 
   [@tomstuart]: https://github.com/tomstuart
+
+
+## The Chapter
+
+...
