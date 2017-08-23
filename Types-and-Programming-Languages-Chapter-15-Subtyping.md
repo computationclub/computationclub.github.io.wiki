@@ -1,3 +1,5 @@
+In this meeting we discussed the first half of Types and Programming Languages chapter 15, up to the end of section 15.4 (i.e. the top of page 193).
+
 ## Table of Contents
 
 * [Tom's update](#toms-update)
