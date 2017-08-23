@@ -11,7 +11,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 
 ### Organisation
 
-* [[Meeting opening]]
+* [[Starting a meeting]]
 * [[Meeting checklist]]
   * [[Checklist Template: Book Meeting]]
   * [[Checklist Template: Interstitial Meeting]]
