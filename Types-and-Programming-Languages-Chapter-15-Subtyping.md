@@ -54,7 +54,11 @@ Before the meeting, [@tomstuart] sent the following update to the [club mailing 
 ### Subtypes
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/sets.jpg)
 
+We grappled with what it means to be a subtype and the set of types with the help of a ~~Venn~~ Euler diagram.
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/subtypes.jpg)
+
+We talked about how the book says that the subtype relationship is *not* anti-symmetric (after `S-RcdPerm` is introduced on p184). This means that there isn't a partial ordering so you cannot construct a tree of subtypes.
 
 ### Deriving using new subtyping rules
 
