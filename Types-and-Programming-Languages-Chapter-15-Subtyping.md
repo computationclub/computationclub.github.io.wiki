@@ -71,3 +71,6 @@ We went through exercise 15.2.1 together. Applying the transitivity rule (`S-TRA
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2a.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2b.jpg)
+
+We looked at examples examples of what functions can be considered subtypes. We used examples of higher-order functions (ones that take in a function as an argument) to help us understand the types of function that could be passed in without breaking.
+
