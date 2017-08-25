@@ -3,7 +3,7 @@ In this meeting we discussed the first half of Types and Programming Languages c
 ## Table of Contents
 
 * [Tom's update](#toms-update)
-* [The Chapter](#the-chapter)
+* [The chapter](#the-chapter)
 
 ## Tom's update
 
@@ -49,7 +49,7 @@ Before the meeting, [@tomstuart] sent the following update to the [club mailing 
   [@tomstuart]: https://github.com/tomstuart
 
 
-## The Chapter
+## The chapter
 
 ### Subtypes
 
