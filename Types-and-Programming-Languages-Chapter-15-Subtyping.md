@@ -234,6 +234,62 @@ This means that it is safe to substitute a function type where the return type i
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2b.jpg)
 
+As this was all rather counter-intuitive, James suggested an analogy: *funnels*.
+
+If we imagine a function type as a funnel, with the top end being the argument type and the bottom end being the return type (perhaps connected to some sort of hopper), we might picture something like so:
+
+```
+    ooo
+ \  ooo  /
+  \ ooo /
+   |ooo| 
+  \ ooo /
+   \ooo/
+```
+
+It seem intuitive that we could wider the top end and still accept the same input:
+
+```
+    ooo
+\   ooo   /
+ \  ooo  /
+  \ ooo /
+   |ooo| 
+  \ ooo /
+   \ooo/
+```
+
+And we could make the bottom end narrower and still fit into the hopper:
+
+```
+    ooo
+ \  ooo  /
+  \ ooo /
+   \ooo/
+    |o| 
+  \  o  /
+   \ o /
+```
+
+However, we can't say the reverse: if we make the top end _narrower_ then we can't accept the same inputs:
+
+```
+    ooo
+    \o/
+     | 
+  \     /
+   \   /
+```
+
+And if we make the bottom end _wider_ then we can't fit into the hopper:
+
+```
+\    ooo    /
+ |   ooo   |
+   \     /
+    \   /
+```
+
 ## Thanks
 
 Thanks to Leo and Geckoboard for hosting and providing beverages, to Laura, James, Tom, Dmitry and all those who contributed bread and dips and to Tom for leading the meeting.
