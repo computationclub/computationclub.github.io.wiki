@@ -179,10 +179,22 @@ S1 → S2 <: T1 → T2
 
 The tricky bit here is that the argument type (`T1` above) can be replaced with a _supertype_ ("contravariant") and the return type (`T2`) can be replaced with a _subtype_ ("covariant").
 
-We tried to work through examples to convince us of the safety of this:
+We tried to work through examples to convince us of the safety of this using an example higher-order function that takes a function `f`:
 
 ```
 (λf:{x:Nat,y:Nat} → Bool . f {x=0,y=0})
+```
+
+With the above, we can pass an abstraction that exactly matches the type like so (inventing an addition operator):
+
+```
+(λf:{x:Nat,y:Nat} → Bool . f {x=0,y=0}) (λr:{x:Nat,y:Nat} . iszero (r.x + r.y))
+```
+
+But we could also pass a function that only takes an `x` and ignores the `y` altogether:
+
+```
+(λf:{x:Nat,y:Nat} → Bool . f {x=0,y=0}) (λr:{x:Nat} . iszero r.x)
 ```
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2b.jpg)
