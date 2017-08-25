@@ -1,9 +1,10 @@
-In this meeting we discussed the first half of Types and Programming Languages chapter 15, up to the end of section 15.4 (i.e. the top of page 193).
+In this meeting we discussed the first half of Types and Programming Languages Chapter 15: Subtyping, up to the end of section 15.4 (i.e. the top of page 193).
 
 ## Table of Contents
 
 * [Tom's update](#toms-update)
 * [The chapter](#the-chapter)
+* [Thanks](#thanks)
 
 ## Tom's update
 
@@ -53,7 +54,7 @@ Before the meeting, [@tomstuart] sent the following update to the [club mailing 
 
 ### Subtypes
 
-We began by reviewing the typing rule for application: `T-App`:
+We began by reviewing our existing typing rule for application: `T-App`:
 
 ```
 Γ ⊢ t1 : T11 → T12  Γ ⊢ t2 : T11
@@ -61,7 +62,7 @@ We began by reviewing the typing rule for application: `T-App`:
         Γ ⊢ t1 t2 : T12
 ```
 
-And seeing how well-behaved programs would be rejected by our existing type system such as:
+And seeing how some well-behaved programs would be rejected by our existing type system such as:
 
 ```
 (λr:{x:Nat}. r.x) {x=0,y=1}
@@ -185,7 +186,7 @@ We tried to work through examples to convince us of the safety of this using an 
 (λf:{x:Nat,y:Nat} → Bool . f {x=0,y=0})
 ```
 
-With the above, we can pass an abstraction that exactly matches the type like so (inventing an addition operator):
+With the above, we can pass an abstraction that exactly matches the type like so (inventing an addition operator `+` to provide a better example):
 
 ```
 (λf:{x:Nat,y:Nat} → Bool . f {x=0,y=0}) (λr:{x:Nat,y:Nat} . iszero (r.x + r.y))
@@ -196,6 +197,14 @@ But we could also pass a function that only takes an `x` and ignores the `y` alt
 ```
 (λf:{x:Nat,y:Nat} → Bool . f {x=0,y=0}) (λr:{x:Nat} . iszero r.x)
 ```
+
+However, it would _not_ be safe for us to pass the following function:
+
+```
+(λf:{x:Nat,y:Nat} → Bool . f {x=0,y=0}) (λr:{x:Nat,y:Nat,z:Nat} . iszero (r.x + r.y + r.z))
+```
+
+Therefore a function type can only be replaced by another function type where the argument type is a supertype (that is, `{x:Nat,y:Nat} → Bool` can be replaced with `{x:Nat} → Bool`).
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2b.jpg)
 
