@@ -169,6 +169,14 @@ Our solution was to use `S-Trans` to introduce an interstitial type that we coul
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2a.jpg)
 
+Having steeled ourselves, we then looked at the subtyping rule for function types, `S-Arrow`:
+
+```
+T1 <: S2  S2 <: T2
+------------------
+S1 → S2 <: T1 → T2
+```
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2b.jpg)
 
 We looked at examples examples of what functions can be considered subtypes. We used examples of higher-order functions (ones that take in a function as an argument) to help us understand the types of function that could be passed in without breaking.
