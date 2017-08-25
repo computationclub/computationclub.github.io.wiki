@@ -127,15 +127,31 @@ And drew up some examples on the board:
 {x:{y:Nat, z:Nat}} <: {x:{y:Nat}}
 ```
 
+The final record subtyping rule we discussed was the ~Patuzzo Principle~, `S-RcdPerm`:
+
+```
+{kj:Sj^j∈1..n} is a permutation of {li:Ti^i∈1..n}
+-------------------------------------------------
+      {kj:Sj^j∈1..n} <: {li:Ti^i∈1..n}
+```
+
+This allowed us the answer a question from earlier in the book: can you treat records with identical fields in a different order equivalent? With subtyping, _yes_!
+
+```
+{x:Nat, y:Nat} <: {y:Nat, x:Nat}
+```
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/subtypes.jpg)
 
-We talked about how the book says that the subtype relationship is *not* anti-symmetric (after `S-RcdPerm` is introduced on p184). This means that there isn't a partial ordering so you cannot construct a tree of subtypes.
+With all of these rules in place, we talked about how the book says that the subtype relationship is *not* [anti-symmetric](https://en.wikipedia.org/wiki/Antisymmetric_relation) (after `S-RcdPerm` is introduced on p184). This means that there isn't a [partial ordering](https://en.wikipedia.org/wiki/Partially_ordered_set) so you cannot construct a tree of subtypes.
 
 ### Deriving using new subtyping rules
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/derivation.jpg)
 
-We went through exercise 15.2.1 together. Applying the transitivity rule (`S-TRANS`) is difficult because you need to think of a helpful intermediate step (`U`) to use.
+To test our understanding, we went through exercise 15.2.1 together:
+
+> Draw a derivation showing that `{x:Nat,y:Nat,z:Nat}` is a subtype of `{y:Nat}`.
 
 ### Subtyping functions
 
