@@ -247,7 +247,7 @@ If we imagine a function type as a funnel, with the top end being the argument t
    \ooo/
 ```
 
-It seem intuitive that we could wider the top end and still accept the same input:
+It seem intuitive that we could widen the top end and still accept the same input:
 
 ```
     ooo
