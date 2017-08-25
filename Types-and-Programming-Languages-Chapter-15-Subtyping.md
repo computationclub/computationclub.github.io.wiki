@@ -153,6 +153,18 @@ To test our understanding, we went through exercise 15.2.1 together:
 
 > Draw a derivation showing that `{x:Nat,y:Nat,z:Nat}` is a subtype of `{y:Nat}`.
 
+We discussed how we would have to combine rules to show this as no single rule applies: e.g. we can't use `S-RcdWidth` because `{y:Nat}` is not a prefix of `{x:Nat,y:Nat,z:Nat}` (there's a pesky `x:Nat` in the way) and we can't use `S-RcdPerm` because the number of fields differ.
+
+Our solution was to use `S-Trans` to introduce an interstitial type that we could then apply rules to:
+
+```
+{x:Nat,y:Nat,z:Nat} is a permutation of {y:Nat,x:Nat,z:Nat}
+-----------------------------------------------------------  ------------------------------
+{x:Nat,y:Nat,z:Nat} <: {y:Nat,x:Nat,z:Nat}                   {y:Nat,x:Nat,z:Nat} <: {y:Nat}
+-------------------------------------------------------------------------------------------
+                            {x:Nat,y:Nat,z:Nat} <: {y:Nat}
+```
+
 ### Subtyping functions
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2a.jpg)
