@@ -206,6 +206,32 @@ However, it would _not_ be safe for us to pass the following function:
 
 Therefore a function type can only be replaced by another function type where the argument type is a supertype (that is, `{x:Nat,y:Nat} → Bool` can be replaced with `{x:Nat} → Bool`).
 
+Looking at return types, we used the following example:
+
+```
+(λf:Bool → {x:Nat,y:Nat} . (f true).x + (f false).y)
+```
+
+Again, we could pass a function with the exact type:
+
+```
+(λf:Bool → {x:Nat,y:Nat} . (f true).x + (f false).y) (λb:Bool . {x=0,y=0})
+```
+
+Or we could pass a function which returns _more_ fields:
+
+```
+(λf:Bool → {x:Nat,y:Nat} . (f true).x + (f false).y) (λb:Bool . {x=0,y=0,z=0})
+```
+
+However, we're _not_ able to pass a function which returns _fewer_ fields:
+
+```
+(λf:Bool → {x:Nat,y:Nat} . (f true).x + (f false).y) (λb:Bool . {x=0})
+```
+
+This means that it is safe to substitute a function type where the return type is a _subtype_ (that is, `Bool → {x:Nat,y:Nat}` can be replaced with `Bool → {x:Nat,y:Nat,z:Nat}`).
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2b.jpg)
 
 ## Thanks
