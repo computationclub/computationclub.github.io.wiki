@@ -52,9 +52,80 @@ Before the meeting, [@tomstuart] sent the following update to the [club mailing 
 ## The Chapter
 
 ### Subtypes
+
+We began by reviewing the typing rule for application: `T-App`:
+
+```
+Γ ⊢ t1 : T11 → T12  Γ ⊢ t2 : T11
+---------------------------------
+        Γ ⊢ t1 t2 : T12
+```
+
+And seeing how well-behaved programs would be rejected by our existing type system such as:
+
+```
+(λr:{x:Nat}. r.x) {x=0,y=1}
+```
+
+This program would run fine as the abstraction on the left only uses the `x` field of the record `r` passed into it and ignores the extra `y` field but our type system would reject it as it only permits records with _exactly_ an `x` field.
+
+In order to support _more_ correct programs with our type checker, we can introduce the concept of _subtyping_. Informally, this allows us to substitute a type `T` with a subtype `S` where it is safe to do so.
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/sets.jpg)
 
-We grappled with what it means to be a subtype and the set of types with the help of a ~~Venn~~ Euler diagram.
+We grappled with what it means to be a subtype in terms of sets with the help of a ~~Venn~~ Euler diagram. If `S` is a subtype of `T`, is `T` a superset of `S`?
+
+After a baffling exchange about the relative sizes of infinities, we met our first new typing rule of "subsumption", `T-Sub` which introduces the new notation `S <: T` meaning "`S` is a subtype of `T`":
+
+```
+Γ ⊢ t : S  S <: T
+------------------
+    Γ ⊢ t : T
+```
+
+Note that we haven't yet defined which types are subtypes of others, only that we can substitute subtypes into terms.
+
+We then went through an exciting new set of subtyping rules (tantalisingly prefixed with `S-`) starting with `S-Refl` defining the [reflexive](https://en.wikipedia.org/wiki/Reflexive_relation) nature of subtypes:
+
+```
+S <: S
+```
+
+Then `S-Trans` which defines the [transitive](https://en.wikipedia.org/wiki/Transitive_relation) nature of subtypes:
+
+```
+S <: U  U <: T
+--------------
+    S <: T
+``` 
+
+While this at first seemed straightforward, we discussed how this was the first rule that requires us to take an intuitive step to invent a type `U` when deriving. In particular, this makes mechanical derivation difficult compared to the rules we've seen so far.
+
+With those fundamentals in place, we turned to defining our first subtypes for our record type: first defining that two records, one with "extra" fields at the end relative to the other (e.g. `{x:Nat}` and `{x:Nat, y:Nat}`) are subtypes through `S-RcdWidth`:
+
+```
+{li:Ti^i∈1..n+k} <: {li:Ti^i∈1..n}
+```
+
+We discussed examples such as:
+
+```
+{x:Nat,y:Nat,z:Bool} <: {x:Nat,y:Nat}
+```
+
+With width covered, we then discussed the "depth" of records through `S-RcdDepth`:
+
+```
+      for each i  Si <: Ti
+--------------------------------
+{li:Si^i∈1..n} <: {li:Ti^i∈1..n}
+```
+
+And drew up some examples on the board:
+
+```
+{x:{y:Nat, z:Nat}} <: {x:{y:Nat}}
+```
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/subtypes.jpg)
 
@@ -74,3 +145,6 @@ We went through exercise 15.2.1 together. Applying the transitivity rule (`S-TRA
 
 We looked at examples examples of what functions can be considered subtypes. We used examples of higher-order functions (ones that take in a function as an argument) to help us understand the types of function that could be passed in without breaking.
 
+## Thanks
+
+Thanks to Leo and Geckoboard for hosting and providing beverages, to Laura, James, Tom, Dmitry and all those who contributed bread and dips and to Tom for leading the meeting.
