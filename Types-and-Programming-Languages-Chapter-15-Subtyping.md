@@ -179,9 +179,13 @@ S1 → S2 <: T1 → T2
 
 The tricky bit here is that the argument type (`T1` above) can be replaced with a _supertype_ ("contravariant") and the return type (`T2`) can be replaced with a _subtype_ ("covariant").
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2b.jpg)
+We tried to work through examples to convince us of the safety of this:
 
-We looked at examples of what functions can be considered subtypes. We used examples of higher-order functions (ones that take in a function as an argument) to help us understand the types of function that could be passed in without breaking.
+```
+(λf:{x:Nat,y:Nat} → Bool . f {x=0,y=0})
+```
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2b.jpg)
 
 ## Thanks
 
