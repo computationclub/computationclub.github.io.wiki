@@ -328,7 +328,7 @@ Finally, [@tomstuart] closed the meeting by summarising an important point about
 
 > When I have taught this before, people often make the mistake of thinking that functions are now contravariant in their argument types and covariant in their return types: this is _not_ what the chapter is saying.
 
-(As `S-Arrow` describes the substitutability of _entire_ function types, i.e. when can you replace some type `T → T` with another, not just the substitutability of argument types and return types in general.)
+(As `S-Arrow` describes the substitutability of _entire_ function types, i.e. when can you replace some type `T → T` with another, not just the substitutability of argument types and return types in general. To use our funnel analogy, we're not talking about substituting the input and output of the funnel, we're talking about substituting _the funnel itself_.)
 
 With a mixture of baffled looks, we were out of time!
 
