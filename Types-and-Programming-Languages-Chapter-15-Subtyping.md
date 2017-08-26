@@ -47,9 +47,6 @@ Before the meeting, [@tomstuart] sent the following update to the [club mailing 
 > Cheers,  
 > -Tom
 
-  [@tomstuart]: https://github.com/tomstuart
-
-
 ## The chapter
 
 ### Subtypes
@@ -144,7 +141,7 @@ This allowed us the answer a question from earlier in the book: can you treat re
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/subtypes.jpg)
 
-With all of these rules in place, we talked about how the book says that the subtype relationship is *not* [anti-symmetric](https://en.wikipedia.org/wiki/Antisymmetric_relation) (after `S-RcdPerm` is introduced on p184). This means that there isn't a [partial ordering](https://en.wikipedia.org/wiki/Partially_ordered_set) so you cannot construct a tree of subtypes.
+With all of these rules in place, we talked about how the book says that the subtype relationship is *not* [anti-symmetric](https://en.wikipedia.org/wiki/Antisymmetric_relation) (after `S-RcdPerm` is introduced on p184). In particular, the combination of `S-Refl` and `S-Trans` means that the subtype relation is a [preorder](https://en.wikipedia.org/wiki/Preorder), not a [partial order](https://en.wikipedia.org/wiki/Partially_ordered_set) so you cannot construct a tree of subtypes.
 
 ### Deriving using new subtyping rules
 
@@ -173,7 +170,7 @@ Our solution was to use `S-Trans` to introduce an interstitial type that we coul
 Having steeled ourselves, we then looked at the subtyping rule for function types, `S-Arrow`:
 
 ```
-T1 <: S2  S2 <: T2
+T1 <: S1  S2 <: T2
 ------------------
 S1 → S2 <: T1 → T2
 ```
@@ -290,6 +287,52 @@ And if we make the bottom end _wider_ then we can't fit into the hopper:
     \   /
 ```
 
+Speaking of supertypes, we had just enough time to discuss a type that is the supertype of _all_ types called `Top` which is defined by the typing rule `S-Top`:
+
+```
+S <: Top
+```
+
+We discussed how this was a little like `Object` in languages like Ruby and Java where every type is a subtype of `Object`.
+
+On the opposite end of the scale, we were introduced to a type that is a _subtype_ of all types called `Bot` and its corresponding typing rule `S-Bot`:
+
+```
+Bot <: T
+```
+
+At first, we discussed whether `Bot` was like `nil` or `null` but this would means we could pass values that would pass type checking but fail evaluation, e.g. if `null` is of type `Bot`
+
+```
+(λr:{x:Nat} . r.x) null
+```
+
+This would type check (as `S-Bot` tells us `Bot <: {x:Nat}`) but would explode when we try to access field `x` of nothing.
+
+We then went back to the chapter on the topic:
+
+> The first thing to notice is that `Bot` is empty — there are no closed values of type `Bot`. [...] The emptiness of `Bot` does not make it useless. On the contrary: `Bot` provides a very convenient way of expressing the fact that some operations (in particular, throwing an exception or invoking a continuation) are not intended to return.
+
+In this way, `Bot` seemed closer to the notion of `void` in languages like C than our previous example of `null` (though we did briefly discuss how this differed from our existing notion of `unit`).
+
+Finally, [@tomstuart] closed the meeting by summarising an important point about the tricksy `S-Arrow`:
+
+> When I have taught this before, people often make the mistake of thinking that functions are now contravariant in their argument types and covariant in their return types: this is _not_ what the chapter is saying.
+
+(As `S-Arrow` describes the substitutability of _entire_ function types, i.e. when can you replace some type `T → T` with another, not just the substitutability of argument types and return types in general.)
+
+With a mixture of baffled looks, we were out of time!
+
+## Retrospective
+
+* There were mixed feelings about the success of the meeting: some people saying that it had cleared up their understanding but others saying it had made matters worse
+* There was agreement that this felt like a huge increase in power of our type system so far, allowing us to type check many more programs than was previously possible without subtyping
+* [@zetter] kindly volunteered to organise the next meeting
+* We discussed when would be a good time for new people to join the club and agreed that we should hold an interstitial soon but that we should at least finish Chapter 15 and do one implementation meeting before then
+
 ## Thanks
 
 Thanks to Leo and Geckoboard for hosting and providing beverages, to Laura, James, Tom, Dmitry and all those who contributed bread and dips and to Tom for leading the meeting.
+
+  [@zetter]: https://github.com/zetter
+  [@tomstuart]: https://github.com/tomstuart
