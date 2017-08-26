@@ -4,6 +4,12 @@ In this meeting we discussed the first half of Types and Programming Languages C
 
 * [Tom's update](#toms-update)
 * [The chapter](#the-chapter)
+  * [The big picture](#the-big-picture)
+  * [Subtyping rules](#subtyping-rules)
+  * [Subtyping records](#subtyping-records)
+  * [Subtyping functions](#subtyping-functions)
+  * [Top and bottom types](#top-and-bottom-types)
+* [Retrospective](#retrospective)
 * [Thanks](#thanks)
 
 ## Tom's update
@@ -48,8 +54,7 @@ Before the meeting, [@tomstuart] sent the following update to the [club mailing 
 > -Tom
 
 ## The chapter
-
-### Subtypes
+### The big picture
 
 We began by reviewing our existing typing rule for application: `T-App`:
 
@@ -69,9 +74,11 @@ This program would run fine as the abstraction on the left only uses the `x` fie
 
 In order to support _more_ correct programs with our type checker, we can introduce the concept of _subtyping_. Informally, this allows us to substitute a type `T` with a subtype `S` where it is safe to do so.
 
+### Subtyping rules
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/sets.jpg)
 
-We grappled with what it means to be a subtype in terms of sets with the help of a ~~Venn~~ Euler diagram. If `S` is a subtype of `T`, is `T` a superset of `S`?
+We grappled with what it means to be a subtype in terms of sets with the help of a ~~Venn~~ [Euler diagram](https://en.wikipedia.org/wiki/Euler_diagram). If `S` is a subtype of `T`, is `T` a superset of `S`?
 
 After a baffling exchange about the relative sizes of infinities, we met our first new typing rule of "subsumption", `T-Sub` which introduces the new notation `S <: T` meaning "`S` is a subtype of `T`":
 
@@ -98,6 +105,8 @@ S <: U  U <: T
 ``` 
 
 While this at first seemed straightforward, we discussed how this was the first rule that requires us to take an intuitive step to invent a type `U` when deriving. In particular, this makes mechanical derivation difficult compared to the rules we've seen so far.
+
+### Subtyping records
 
 With those fundamentals in place, we turned to defining our first subtypes for our record type: first defining that two records, one with "extra" fields at the end relative to the other (e.g. `{x:Nat}` and `{x:Nat, y:Nat}`) are subtypes through `S-RcdWidth`:
 
@@ -142,8 +151,6 @@ This allowed us the answer a question from earlier in the book: can you treat re
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/subtypes.jpg)
 
 With all of these rules in place, we talked about how the book says that the subtype relationship is *not* [anti-symmetric](https://en.wikipedia.org/wiki/Antisymmetric_relation) (after `S-RcdPerm` is introduced on p184). In particular, the combination of `S-Refl` and `S-Trans` means that the subtype relation is a [preorder](https://en.wikipedia.org/wiki/Preorder), not a [partial order](https://en.wikipedia.org/wiki/Partially_ordered_set) so you cannot construct a tree of subtypes.
-
-### Deriving using new subtyping rules
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/derivation.jpg)
 
@@ -286,6 +293,8 @@ And if we make the bottom end _wider_ then we can't fit into the hopper:
    \     /
     \   /
 ```
+
+### Top and bottom types
 
 Speaking of supertypes, we had just enough time to discuss a type that is the supertype of _all_ types called `Top` which is defined by the typing rule `S-Top`:
 
