@@ -341,7 +341,11 @@ With a mixture of baffled looks, we were out of time!
 
 ## Thanks
 
-Thanks to Leo and Geckoboard for hosting and providing beverages, to Laura, James, Tom, Dmitry and all those who contributed bread and dips and to Tom for leading the meeting.
+Thanks to [@leocassarani] and [Geckoboard](https://www.geckoboard.com) for hosting and providing beverages, to [@lsrus], [@jcoglan], [@tomstuart], [@dkandalov] and all those who contributed bread and dips, to [@tomstuart] for leading the meeting and [@jcoglan] for his excellent funnel analogy.
 
   [@zetter]: https://github.com/zetter
   [@tomstuart]: https://github.com/tomstuart
+  [@leocassarani]: https://github.com/leocassarani
+  [@lsrus]: https://github.com/lsrus
+  [@jcogland]: https://github.com/jcoglan
+  [@dkandalov]: https://github.com/dkandalov
