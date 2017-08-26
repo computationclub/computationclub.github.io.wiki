@@ -238,7 +238,7 @@ This means that it is safe to substitute a function type where the return type i
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-08-22/function_types_2b.jpg)
 
-As this was all rather counter-intuitive, James suggested an analogy: *funnels*.
+As this was all rather counter-intuitive, [@jcoglan] suggested an analogy: *funnels*.
 
 If we imagine a function type as a funnel, with the top end being the argument type and the bottom end being the return type (perhaps connected to some sort of hopper), we might picture something like so:
 
