@@ -134,7 +134,7 @@ And drew up some examples on the board:
 {x:{y:Nat, z:Nat}} <: {x:{y:Nat}}
 ```
 
-The final record subtyping rule we discussed was the ~Patuzzo Principle~, `S-RcdPerm`:
+The final record subtyping rule we discussed was the ~[Patuzzo](https://github.com/tuzz) Principle~, `S-RcdPerm`:
 
 ```
 {kj:Sj^j∈1..n} is a permutation of {li:Ti^i∈1..n}
@@ -349,3 +349,4 @@ Thanks to [@leocassarani] and [Geckoboard](https://www.geckoboard.com) for hosti
   [@lsrus]: https://github.com/lsrus
   [@jcogland]: https://github.com/jcoglan
   [@dkandalov]: https://github.com/dkandalov
+  [@tuzz]: https://github.com/tuzz
