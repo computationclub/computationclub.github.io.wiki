@@ -347,6 +347,6 @@ Thanks to [@leocassarani] and [Geckoboard](https://www.geckoboard.com) for hosti
   [@tomstuart]: https://github.com/tomstuart
   [@leocassarani]: https://github.com/leocassarani
   [@lsrus]: https://github.com/lsrus
-  [@jcogland]: https://github.com/jcoglan
+  [@jcoglan]: https://github.com/jcoglan
   [@dkandalov]: https://github.com/dkandalov
   [@tuzz]: https://github.com/tuzz
