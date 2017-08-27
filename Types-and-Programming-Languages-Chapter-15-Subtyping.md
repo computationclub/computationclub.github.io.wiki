@@ -164,9 +164,9 @@ Our solution was to use `S-Trans` to introduce an interstitial type that we coul
 
 ```
 {x:Nat,y:Nat,z:Nat} is a permutation of {y:Nat,x:Nat,z:Nat}
------------------------------------------------------------  ------------------------------
-{x:Nat,y:Nat,z:Nat} <: {y:Nat,x:Nat,z:Nat}                   {y:Nat,x:Nat,z:Nat} <: {y:Nat}
--------------------------------------------------------------------------------------------
+----------------------------------------------------------- S-RcdPerm  ------------------------------ S-RcdWidth
+{x:Nat,y:Nat,z:Nat} <: {y:Nat,x:Nat,z:Nat}                             {y:Nat,x:Nat,z:Nat} <: {y:Nat}
+----------------------------------------------------------------------------------------------------- S-Trans
                             {x:Nat,y:Nat,z:Nat} <: {y:Nat}
 ```
 
