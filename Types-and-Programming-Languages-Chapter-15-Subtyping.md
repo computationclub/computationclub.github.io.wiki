@@ -142,7 +142,7 @@ The final record subtyping rule we discussed was the ~[Patuzzo](https://github.c
       {kj:Sj^j∈1..n} <: {li:Ti^i∈1..n}
 ```
 
-This allowed us the answer a question from earlier in the book: can you treat records with identical fields in a different order equivalently? With subtyping, _yes_!
+This allowed us to answer a question from earlier in the book: can you treat records with identical fields in a different order equivalently? With subtyping, _yes_!
 
 ```
 {x:Nat, y:Nat} <: {y:Nat, x:Nat}
