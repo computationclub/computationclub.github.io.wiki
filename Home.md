@@ -47,7 +47,8 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 11 Redux: Simple Extensions|Types and Programming Languages Chapter 11 Redux Simple Extensions]]
 * [[Chapter 13: References|Types and Programming Languages Chapter 13 References]]
 * [[Chapter 14: Exceptions|Types and Programming Languages Chapter 14 Exceptions]]
-* [[Chapter 15: Subtyping|Types and Programming Languages Chapter 15 Subtyping]]
+* [[Chapter 15: Subtyping – Part 1|Types and Programming Languages Chapter 15 Subtyping]]
+* [[Chapter 15: Subtyping – Part 2|Types and Programming Languages Chapter 15 Subtyping – Part 2]]
 
 ### The New Turing Omnibus
 
