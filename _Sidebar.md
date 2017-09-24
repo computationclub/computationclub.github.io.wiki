@@ -32,6 +32,8 @@
   * [[Chapter 14: Exceptions|Types and Programming Languages Chapter 14 Exceptions]]
   * [[Chapter 15: Subtyping – Part 1|Types and Programming Languages Chapter 15 Subtyping – Part 1]]
   * [[Chapter 15: Subtyping – Part 2|Types-and-Programming-Languages-Chapter-15-Subtyping – Part 2]]
+  * [[Chapter 16: The Metatheory of Subtyping|Types and Programming Languages Chapter 16 Metatheory of Subtyping]]
+
 * The New Turing Omnibus
   * [[Errata|The New Turing Omnibus Errata]]
   * [[Chapter 11: Search Trees|The New Turing Omnibus Chapter 11 Search Trees]]
