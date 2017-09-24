@@ -55,6 +55,8 @@ S <: U   U <: T
     S <: T
 ```
 
-When considering this rule before we've intuited `U` using our enormous human brains, but that doesn't really work for programming, more's the pity.
+When considering this rule before we've intuited `U` using our enormous human brains, but that doesn't really work for programming, more's the pity. The rest of the chapter discusses elegant logical workarounds / appalling hacks around the above problems, which let us turn the above inference rules back into something syntax-directed.
 
-The rest of the chapter discusses elegant logical workarounds / appalling hacks around the above problems, which let us turn the above inference rules back into something syntax-directed.
+## 16.1 Algorithmic Subtyping
+
+## 16.2 Algorithmic Typing
