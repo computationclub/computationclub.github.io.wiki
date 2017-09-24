@@ -22,7 +22,7 @@ For example, `T-Abs` is applicable only to lambda abstractions, and the single p
 Γ ⊢ λx:T1.t2 : T1 → T2
 ```
 
-By contrast, the new `T-Sub` rule is not so restrictive:
+By contrast, the new `T-Sub` rule is not so restrictive - it applies to literally any term:
 
 
 ```
@@ -56,3 +56,5 @@ S <: U   U <: T
 ```
 
 When considering this rule before we've intuited `U` using our enormous human brains, but that doesn't really work for programming, more's the pity.
+
+The rest of the chapter discusses elegant logical workarounds / appalling hacks around the above problems, which let us turn the above inference rules back into something syntax-directed.
