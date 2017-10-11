@@ -33,6 +33,8 @@
   * [[Chapter 15: Subtyping – Part 1|Types and Programming Languages Chapter 15 Subtyping – Part 1]]
   * [[Chapter 15: Subtyping – Part 2|Types-and-Programming-Languages-Chapter-15-Subtyping – Part 2]]
   * [[Chapter 16: The Metatheory of Subtyping|Types and Programming Languages Chapter 16 Metatheory of Subtyping]]
+  * [[Chapter 16: Implementation|Types and Programming Languages Chapter 16 (Implementation Edition)]]
+
 
 * The New Turing Omnibus
   * [[Errata|The New Turing Omnibus Errata]]
