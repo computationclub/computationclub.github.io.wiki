@@ -90,7 +90,27 @@ newCounter =
      inc = λ_:Unit. x := succ(!x)}
 ```
 
+By using records as our representation of objects, we get quite a lot of functionality for free such as subtyping. Due to our existing record width subtyping rules, we can create a new object which has the same methods as our `Counter` as well as some new ones and use it wherever a `Counter` is expected:
+
+```
+newResetCounter =
+  λ_:Unit. let x = ref 1 in
+    {get = λ_:Unit. !x,
+     inc = λ_:Unit. x := succ(!x),
+     reset = λ_:Unit. x := 1}
+```
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/james-board.jpg)
+
+Until now our objects have only had one piece of state (an internal number), what if we want to keep track of more than that? Why not use nifty records once more? Instead of having a single reference in lexical scope for use in our methods, we can have a record of references.
+
+```
+let r = {x=ref 1} in
+  {get = λ_:Unit. !r.x,
+   inc = λ_:Unit. r.x := succ(!r.x)}
+```
+
+We discussed whether we could use a reference to a record instead of a record of references but, as we have no way of updating a single field of a record, this would mean that subtypes of objects would need to know _all_ fields in order to update any state.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/james-tv.jpg)
 
