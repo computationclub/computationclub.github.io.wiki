@@ -150,7 +150,25 @@ newResetCounter =
 
 Note that we effectively create an object of the superclass with the same representation which we can refer to using `super`.
 
+So we can inherit from a class and add _methods_ but what about adding more _state_? Again, we benefit from using records for our "representations" so we can introduce a new representation with _more_ fields and happily use that in existing object generator functions thanks to subtyping:
+
+```
+BackupCounterRep = {x: Ref Nat, b: Ref Nat}
+
+backupCounterClass =
+  λr:BackupCounterRep.
+    let super = resetCounterClass r in
+      {get = super.get,
+       inc = super.inc,
+       reset = λ_:Unit. r.x := !r.b,
+       backup = λ_:Unit. r.b := !r.x}
+```
+
+Note that we're passing a `BackupCounterRep` to `resetCounterClass` which is expecting a `CounterRep` but our trusty record width subtyping rule makes this safe.
+
 Our progress implementing OOP is looking pretty good: we've got multiple representations (multiple objects of different types can be used in place of one another), encapsulation (the state of an object is not accessible from the outside), subtyping (we can use a `ResetCounter` where we expect a `Counter`), inheritance (`ResetCounter` inherits from `Counter`) but no open recursion yet.
+
+In order to do that, we must revisit something we'd conveniently skipped in earlier chapters: the `fix` operator.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/james-tv.jpg)
 
