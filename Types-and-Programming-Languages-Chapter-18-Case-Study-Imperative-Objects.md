@@ -150,6 +150,8 @@ newResetCounter =
 
 Note that we effectively create an object of the superclass with the same representation which we can refer to using `super`.
 
+Our progress implementing OOP is looking pretty good: we've got multiple representations (multiple objects of different types can be used in place of one another), encapsulation (the state of an object is not accessible from the outside), subtyping (we can use a `ResetCounter` where we expect a `Counter`), inheritance (`ResetCounter` inherits from `Counter`) but no open recursion yet.
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/james-tv.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/tom-fix.jpg)
