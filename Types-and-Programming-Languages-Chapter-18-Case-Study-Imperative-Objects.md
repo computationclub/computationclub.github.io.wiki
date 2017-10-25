@@ -206,7 +206,7 @@ setCounterClass =
 
 ## Thanks
 
-Thanks to [@leocassarani] and Geckoboard for hosting and providing refreshments, [@tomstuart] for shepherding the meeting, [@charlieegan3] for organising the meeting, [@zetter] for providing bread and [@jcoglan] for volunteering to host the next meeting.
+Thanks to [@leocassarani] and Geckoboard for hosting and providing refreshments, [@tomstuart] for shepherding the meeting, [@charlieegan3] for organising the meeting, [@zetter] for providing bread and [@jcoglan] for volunteering to organise the next meeting.
 
   [@zetter]: https://github.com/zetter
   [@tomstuart]: https://github.com/tomstuart
