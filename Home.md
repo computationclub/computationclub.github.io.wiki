@@ -39,7 +39,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 3: Untyped Arithmetic Expressions|Types and Programming Languages Chapter 3 Untyped Arithmetic Expressions]]
 * [[Chapter 4: An ML Implementation of Arithmetic Expressions|Types and Programming Languages Chapter 4 An ML Implementation of Arithmetic Expressions]]
 * [[Chapter 5: The Untyped Lambda-Calculus|Types and Programming Languages Chapter 5 The Untyped Lambda-Calculus]]
-* [[Chapters 6 & 7: De Bruijn Indices and an ML Implementation of the Lambda-Calculus|Types and Programming Languages Chapters 6 & 7 An ML Implementation of the Lambda Calculus]]
+* [Chapters 6 & 7: De Bruijn Indices and an ML Implementation of the Lambda-Calculus](https://github.com/computationclub/computationclub.github.io/wiki/Types-and-Programming-Languages-Chapters-6-&-7-An-ML-Implementation-of-the-Lambda-Calculus)
 * [[Chapter 8: Typed Arithmetic Expressions|Types and Programming Languages Chapter 8 Typed Arithmetic Expressions]]
 * [[Chapter 9: The Simply-Typed Lambda Calculus|Types and Programming Languages Chapter 9 Simply Typed Lambda Calculus]]
 * [[Chapter 10: An ML Implementation of Simple Types|Types and Programming Languages Chapter 10 An ML Implementation of Simple Types]]
