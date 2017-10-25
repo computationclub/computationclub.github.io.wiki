@@ -177,9 +177,23 @@ Our progress implementing OOP is looking pretty good: we've got multiple represe
 
 In order to do that, we must revisit something we'd conveniently skipped in earlier chapters: the `fix` operator.
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/james-tv.jpg)
-
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/tom-fix.jpg)
+
+[@tomstuart] led an explanation of what the `fix` operator does using the example of calculating factorials. In short, it allows us to define recursive functions in the lambda calculus: it is passed a _generator_ and returns its [fixed point](https://en.wikipedia.org/wiki/Fixed-point_combinator). See also [Tom's update](#toms-update) for an explanation of this in more detail.
+
+Some of us taking this somewhat on faith, we proceeded to see how we could use `fix` to introduce `self` in our objects:
+
+```
+setCounterClass =
+  λr:CounterRep.
+    fix
+      (λself: SetCounter.
+        {get = λ_:Unit. !(r.x),
+         set = λi:Nat. r.x:=i,
+         inc = λ_:Unit. self.set (succ (self.get unit))})
+```
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/james-tv.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/bottle-opener.jpg)
 
@@ -187,7 +201,7 @@ In order to do that, we must revisit something we'd conveniently skipped in earl
 
 * There was some concern that we didn't spend enough time on the trickier latter section of the chapter (re open recursion) but also opinions that we did the right thing by focussing on the first sections and ensuring everyone understood the material;
 * There was general consensus that everything from `fix` onwards was much more difficult and varying opinions about how important that was;
-* We were remind that this, unlike other chapters, is something of a "dead end" as it is a standalone case study: it isn't built upon in further material but is a single exploration;
+* We were reminded that this, unlike other chapters, is something of a "dead end" as it is a standalone case study: it isn't built upon in further material but is a single exploration;
 * We decided that the next meeting will be about the second case study, "Featherweight Java", in chapter 19.
 
 ## Thanks
