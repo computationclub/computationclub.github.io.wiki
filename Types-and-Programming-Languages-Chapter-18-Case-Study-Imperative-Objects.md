@@ -55,6 +55,14 @@ Before the meeting, [@tomstuart] sent the following update to the [club mailing 
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/group.jpg)
 
+We began by going through Pierce's five defining features of object-oriented programming:
+
+1. *Multiple representations*: effectively, [polymorphism](https://en.wikipedia.org/wiki/Polymorphism_(computer_science)) or the ability to call the same method on multiple values and get potentially different behaviour;
+2. [*Encapsulation*](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming));
+3. *Subtyping*: not necessarily sub-_classing_ but more akin to [Go's interfaces](https://tour.golang.org/methods/10) where objects of one class can be used where another might be expected;
+4. [*Inheritance*](https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming));
+5. *Open recursion*: both the ability to refer to `self` (or `this`) and the [late binding](https://en.wikipedia.org/wiki/Late_binding) behaviour of that.
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/james-board.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/james-tv.jpg)
