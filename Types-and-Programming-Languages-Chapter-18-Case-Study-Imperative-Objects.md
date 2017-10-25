@@ -112,6 +112,44 @@ let r = {x=ref 1} in
 
 We discussed whether we could use a reference to a record instead of a record of references but, as we have no way of updating a single field of a record, this would mean that subtypes of objects would need to know _all_ fields in order to update any state.
 
+While this is all well and good, we've really been copy and pasting methods between objects and subtypes: is there a way for us to introduce the concept of a _class_ where objects re-use the same method definitions?
+
+In order to do that, we need to separate the concept of methods from the internal object's state as until now we've been relying on lexical scope to encapsulate references. We can do this by taking the record of references we just introduced and making classes a function of this record (its "representation"):
+
+```
+CounterRep = {x: Ref Nat}
+
+counterClass =
+  λr:CounterRep.
+    {get = λ_:Unit. !r.x,
+     inc = λ_:Unit. r.x := succ(!r.x)}
+```
+
+We can update our object generator accordingly:
+
+```
+newCounter =
+  λ_:Unit. let r = {x=ref 1} in
+    counterClass r
+```
+
+This allows us to define subclasses without writing out each method definition again:
+
+```
+resetCounterClass =
+  λr:CounterRep.
+    let super = counterClass r in
+      {get = super.get,
+       inc = super.inc,
+       reset = λ_:Unit. r.x := 1}
+
+newResetCounter =
+  λ_:Unit. let r = {x=ref 1} in
+    resetCounterClass r
+```
+
+Note that we effectively create an object of the superclass with the same representation which we can refer to using `super`.
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/james-tv.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/tom-fix.jpg)
