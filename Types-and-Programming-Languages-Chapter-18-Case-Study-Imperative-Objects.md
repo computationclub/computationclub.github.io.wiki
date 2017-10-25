@@ -1,5 +1,12 @@
 In this meeting, we discussed Chapter 18 of Types and Programming Languages: "Case Study: Imperative Objects".
 
+## Table of contents
+
+* [Tom's update](#toms-update)
+* [The chapter](#the-chapter)
+* [Retrospective](#retrospective)
+* [Thanks](#thanks)
+
 ## Tom's update
 
 Before the meeting, [@tomstuart] sent the following update to the [club mailing list](https://groups.google.com/group/london-computation-club):
@@ -175,6 +182,13 @@ In order to do that, we must revisit something we'd conveniently skipped in earl
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/tom-fix.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/bottle-opener.jpg)
+
+## Retrospective
+
+* There was some concern that we didn't spend enough time on the trickier latter section of the chapter (re open recursion) but also opinions that we did the right thing by focussing on the first sections and ensuring everyone understood the material;
+* There was general consensus that everything from `fix` onwards was much more difficult and varying opinions about how important that was;
+* We were remind that this, unlike other chapters, is something of a "dead end" as it is a standalone case study: it isn't built upon in further material but is a single exploration;
+* We decided that the next meeting will be about the second case study, "Featherweight Java", in chapter 19.
 
 ## Thanks
 
