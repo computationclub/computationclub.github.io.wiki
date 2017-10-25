@@ -70,6 +70,6 @@ Thanks to [@leocassarani] and Geckoboard for hosting and providing refreshments,
   [@zetter]: https://github.com/zetter
   [@tomstuart]: https://github.com/tomstuart
   [@leocassarani]: https://github.com/leocassarani
-  [@charlieeagen3]: https://github.com/charlieegan3
+  [@charlieegan3]: https://github.com/charlieegan3
   [@jcoglan]: https://github.com/jcoglan
   [@dkandalov]: https://github.com/dkandalov
