@@ -63,6 +63,33 @@ We began by going through Pierce's five defining features of object-oriented pro
 4. [*Inheritance*](https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming));
 5. *Open recursion*: both the ability to refer to `self` (or `this`) and the [late binding](https://en.wikipedia.org/wiki/Late_binding) behaviour of that.
 
+The chapter then proceeded to show us a case study of an implementation of the above features using only the functionality we've already seen in the book, such as records, references, abstractions and applications.
+
+At their most basic, the chapter showed how we could model a `Counter` object as a record with methods as fields and a single piece of state encapsulated by lexical scope using `let`:
+
+```
+let x = ref 1 in
+  {get = λ_:Unit. !x,
+   inc = λ_:Unit. x := succ(!x)}
+```
+
+One quirk here is that our lambda abstractions _always_ take a single argument so we have to use `_` and `Unit` even though we ignore the argument in our methods. This means that calling methods also _have_ to take an argument so we use `unit`:
+
+```
+c.inc unit
+```
+
+We briefly discussed having some syntactic sugar (e.g. empty parentheses, `c.inc()`) to hide this.
+
+From there, we then saw an "object generator" which is effectively a factory/constructor for such objects:
+
+```
+newCounter =
+  λ_:Unit. let x = ref 1 in
+    {get = λ_:Unit. !x,
+     inc = λ_:Unit. x := succ(!x)}
+```
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/james-board.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-10-24/james-tv.jpg)
