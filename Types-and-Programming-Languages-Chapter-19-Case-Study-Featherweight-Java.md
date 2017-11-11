@@ -1,20 +1,22 @@
+# Meeting notes
+
 So what was the point of this then?
 
-Well, last time around, we built a tiny imperative objects system in the same typing system we already had, encoding what we wanted in the primitives already available to us.
+Well, last time we built a tiny imperative objects system in the same typing system we already had, encoding what we wanted in the primitives already available to us.
 
-Here, we're looking at an abridged Piercey-pierce paper doing much the same thing, but a bit differently - we're writing our own operational semantics for our language, rather than just describing it in terms of the pre-existing lambda calculus.
+Here, we're looking at an abridged Piercey-pierce paper doing much the same thing, but a bit differently.
 
-*Chris Z*: plus some interesting discussion of the different tradeoffs in language design [argh I forgot]
+**Chris Z**: plus some interesting discussion of the different tradeoffs in language design [notes: I missed the end of this]
 
-*Tom*: it's interesting because of the contrast - all through the book we've had our heads up one particular [pause] I wanna say... butt? But this is the first chance we've had to look at a different approach.
+**Tom**: it's interesting because of the contrast - all through the book we've had our heads up one particular [pause] I wanna say... butt? But this is the first chance we've had to look at a different approach.
 
 Some of the things it highlights is that what we've been working with up to now isn't the only way of doing things. Although the operational semantics is still treated as a set of term rewriting but a bit more complicated.
 
-*Mudge*: so last time, where we had problems with the [static late binding?] with the imperative objects, is that easier in this case because we've got more control?
+**Mudge**: so last time, where we had problems with the [static late binding?] with the imperative objects, is that easier in this case because we've got more control?
 
-*Tom*: Yes, cos we can write that directly into the evaluation rules, which we get to decide.
+**Tom**: Yes, cos we can write that directly into the evaluation rules, which we get to decide.
 
-*James*: There's also some engineering practicality here, e.g. the ease of doing nominative subtyping, where at typecheck time you don't have to evaluate any complex rules, you just check a graph of names that fully defines your subtype relation.
+**James**: There's also some engineering practicality here, e.g. the ease of doing nominative subtyping, where at typecheck time you don't have to evaluate any complex rules, you just check a graph of names that fully defines your subtype relation.
 
 # Okay let's look at the chapter then
 
@@ -26,9 +28,9 @@ It's still Turing complete though - you can encode the lambda calc in it. So the
 
 Constructors are completely constrained - you can only set the named fields, and the existence of them in FJ serves only to make it a subset of actual Java.
 
-James C: Why is it important that this be a genuine subset of Java?
+**James C**: Why is it important that this be a genuine subset of Java?
 
-Tom: The book points out, there's no ML implementation - you can actually run these examples with Java. Maybe that's good?
+**Tom**: The book points out, there's no ML implementation - you can actually run these examples with Java. Maybe that's good?
 
 Another consequence of a purely functional subset is that we can write the evaluation rules just with term rewriting; no complex modelling of heaps, say.
 
@@ -89,7 +91,7 @@ So yeah, the next chapter that we will NEVER READ is about introducing a new bit
 
 Discussion is made of the handwavy bar syntax. I'm not going to repeat it because I don't know how to type them.
 
-*Tom*: there's no sequencing, notably. Functions are just returns (and per James C, the word `return` is redundant as a result, only there for Java compatibility).
+**Tom**: there's no sequencing, notably. Functions are just returns (and per James C, the word `return` is redundant as a result, only there for Java compatibility).
 
 In the subtyping relation, "CT" is just like a lookup table that lets you get the class definition of the argument.
 
@@ -119,20 +121,20 @@ We are, I think, collectively and unanimously disgusted.
 
 e.g. why is `fields(Object) = ·`? Why not `{}`? Who knows. Disgusting.
 
-*Paul*: Why are there multiple bees?
+**Paul**: Why are there multiple bees?
 
-*Us*: Why indeed.
+**Us**: Why indeed.
 
-[Narrator: I'm not even going to attempt to transcribe this, I give up. I'm going
+[**Narrator**: I'm not even going to attempt to transcribe this, I give up. I'm going
 back to my early career of football.]
 
-*James C*: (capturing it perfectly) It's confusing because the same letter refers to different things. It's confusing because it implies those bees have to be the same but they don't.
+**James C**: (capturing it perfectly) It's confusing because the same letter refers to different things. It's confusing because it implies those bees have to be the same but they don't.
 
 [PAUL DOES SOME HEROIC WHITEBOARDING]
 
-*Rich*: Clearly Bee Bar and Bee are two COMPLETELY different things
+**Rich**: Clearly Bee Bar and Bee are two COMPLETELY different things
 
-*Tom*: So in English, "To find out what the type of a method is within a class, you look at the definition of a class, and take [the types of all the args] → [the return type]"
+**Tom**: So in English, "To find out what the type of a method is within a class, you look at the definition of a class, and take [the types of all the args] → [the return type]"
 
 Then there's another step that says "if your method isn't defined in the current class, look in the supertype".
 
@@ -144,7 +146,7 @@ Straightforward, and no-one got covered in bees.
 
 The rule seems to say we have to exactly match the method signature of the supertype.
 
-*Tuzz*: Is that where casting comes in? Can we get that covariant / contravariant property back with explicit casts?
+**Tuzz**: Is that where casting comes in? Can we get that covariant / contravariant property back with explicit casts?
 
 [some discussion of actual Java properties that I missed]
 
@@ -170,23 +172,23 @@ T-Field - meh
 
 T-Invk - James C gives a majestic summation along the lines of, "if the receiver has some class type, you look up the method definition in that, find the parameter types, check that all your arguments are subtypes of the parameter types, and IF SO, the resulting type is the return type of the method"
 
-*Tom*: Basically all of these rules are doing exactly what you'd expect, just hidden in a bunch of symbology
+**Tom**: Basically all of these rules are doing exactly what you'd expect, just hidden in a bunch of symbology
 
-*James C*: Casting is the only thing that seems different here - everything else is largely what we've seen before
+**James C**: Casting is the only thing that seems different here - everything else is largely what we've seen before
 
-*Tom*: Pedantically: the syntax of types doesn't contain → here. We *only* have classes, and the → is just some notation that describes what our `mtype` helper returns, but that could just be a pair ([args], return).  Every type here is an object.
+**Tom**: Pedantically: the syntax of types doesn't contain → here. We *only* have classes, and the → is just some notation that describes what our `mtype` helper returns, but that could just be a pair ([args], return).  Every type here is an object.
 
 There's also some different, uh, types of checking going on here. The above rules all describe whether some term t has type T in Γ. Other rules describe class typing, which determine if some class definition is "OK" in the sense that it's allowable, or that some method definition is "OK" (does it return the correct type? Is it an allowable override? if it's an override?)
 
-*James C*: What purpose does it serve here to have to state what you think the method returns, and then have that checked?
+**James C**: What purpose does it serve here to have to state what you think the method returns, and then have that checked?
 
-*Tuzz*: Is it a nominative vs structural thing?
+**Tuzz**: Is it a nominative vs structural thing?
 
-*Tom*: The pragmatic answer is "cos that's how Java works", and Java doesn't have return type inference. You have to say what you think you're returning, and if you mess that up, it'll whinge at you.
+**Tom**: The pragmatic answer is "cos that's how Java works", and Java doesn't have return type inference. You have to say what you think you're returning, and if you mess that up, it'll whinge at you.
 
-*James*: Does it let you hide information? You can declare a less specific return type than you're actually returning, to prevent people relying on e.g. you returning a HashMap object instead of a Map
+**James**: Does it let you hide information? You can declare a less specific return type than you're actually returning, to prevent people relying on e.g. you returning a HashMap object instead of a Map
 
-*Tom*: A way of thinking about it is that there's a mandatory cast at the end of every function
+**Tom**: A way of thinking about it is that there's a mandatory cast at the end of every function
 
 ### Comparison with previous chapter
 
@@ -204,9 +206,9 @@ Whats-next then eh, not much chat. We need some reckons. Should we have a whats-
 
 Charlie's idea: rather than suggest books specifically, suggest areas of interest. You don't know what you don't know, so that's a way of maybe getting a broader pool of ideas.
 
-Leo: Next meeting normally would be 21st of November - keep that in the calendar for the whats-next step?
+**Leo**: Next meeting normally would be 21st of November - keep that in the calendar for the whats-next step?
 
-Chris Z: Shall we start after Christmas?
+**Chris Z**: Shall we start after Christmas?
 
 General assent that interstitials until Jan is a good idea
 
@@ -214,12 +216,12 @@ Leo warns us that he has a recurring meeting some tuesdays these days.  Tut tut 
 
 [WE DECIDE TO DO A WHATS NEXT, um, NEXT]
 
-Paul: Do we want to do like a mega-retro on TAPL? We did one after NTO.
+**Paul**: Do we want to do like a mega-retro on TAPL? We did one after NTO.
 
 [a minor TAPL retro ensues]
 
-* *Leo*: we've done really well, tackled something waaay harder than before
-* *Paul*: it's been great, but also has felt most like work at times, which has led to some low points and odd division of labour
-* *Tom*: it's definitely the least "fun" book we've tackled this far *Paul*: the early implementation stuff was great fun and spawned some great tangential learning
-* *James / Tuzz*: yeah, but the implementation stuff rather dried up
-* *Tom*: I'd like to prioritise building stuff next, and will personally be evaluating ideas on that basis - how likely is it to generate messing-around implementations?
+* **Leo**: we've done really well, tackled something waaay harder than before
+* **Paul**: it's been great, but also has felt most like work at times, which has led to some low points and odd division of labour
+* **Tom**: it's definitely the least "fun" book we've tackled this far *Paul*: the early implementation stuff was great fun and spawned some great tangential learning
+* **James / Tuzz**: yeah, but the implementation stuff rather dried up
+* **Tom**: I'd like to prioritise building stuff next, and will personally be evaluating ideas on that basis - how likely is it to generate messing-around implementations?
