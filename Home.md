@@ -52,6 +52,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 16: The Metatheory of Subtyping|Types and Programming Languages Chapter 16 Metatheory of Subtyping]]
 * [[Chapter 16: Implementation|Types and Programming Languages Chapter 16 (Implementation Edition)]]
 * [[Chapter 18: Case Study: Imperative Objects|Types and Programming Languages Chapter 18 Case Study Imperative Objects]]
+* [[Chapter 19: Case Study: Featherweight Java|Types and Programming Languages Chapter 19 Case Study Featherweight Java]]
 
 ### The New Turing Omnibus
 
