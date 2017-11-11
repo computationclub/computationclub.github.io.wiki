@@ -230,7 +230,8 @@ Leo warns us that he has a recurring meeting some tuesdays these days.  Tut tut 
 
 * **Leo**: we've done really well, tackled something waaay harder than before
 * **Paul**: it's been great, but also has felt most like work at times, which has led to some low points and odd division of labour
-* **Tom**: it's definitely the least "fun" book we've tackled this far *Paul*: the early implementation stuff was great fun and spawned some great tangential learning
+* **Tom**: it's definitely the least "fun" book we've tackled this far
+* **Paul**: the early implementation stuff was great fun and spawned some great tangential learning
 * **James / Tuzz**: yeah, but the implementation stuff rather dried up
 * **Tom**: I'd like to prioritise building stuff next, and will personally be evaluating ideas on that basis - how likely is it to generate messing-around implementations?
 
