@@ -1,6 +1,8 @@
 ## Table of Contents
 
-* [Mudgerospective|#mudgerospective]
+* [The Chapter](#the-chapter)
+* [Mudgerospective](#mudgerospective)
+* [Thanks](#thanks)
 
 ## The Chapter
 
