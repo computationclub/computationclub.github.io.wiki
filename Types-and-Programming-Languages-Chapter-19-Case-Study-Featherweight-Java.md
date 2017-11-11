@@ -24,13 +24,11 @@ Some of the things it highlights is that what we've been working with up to now 
 
 **James**: There's also some engineering practicality here, e.g. the ease of doing nominative subtyping, where at typecheck time you don't have to evaluate any complex rules, you just check a graph of names that fully defines your subtype relation.
 
-# Okay let's look at the chapter then
+### Featherweight Java itself
 
 What is FJ? Main takeaway is that it doesn't have assignment, so it's a functional subset of java. This provides a platform for experiments, e.g.  adding generics - you can play around with them in this formal context and learn/prove things in a less complex setting (and indeed that happened! GJ is FJ + Generics, which ended up turning into the actual Java generics implementation. Pretty cool.)
 
 It's still Turing complete though - you can encode the lambda calc in it. So there.
-
-### Details
 
 Constructors are completely constrained - you can only set the named fields, and the existence of them in FJ serves only to make it a subset of actual Java.
 
@@ -40,7 +38,9 @@ Constructors are completely constrained - you can only set the named fields, and
 
 Another consequence of a purely functional subset is that we can write the evaluation rules just with term rewriting; no complex modelling of heaps, say.
 
-So what does a FJ program look like?
+### A first look at an FJ program
+
+What does an FJ program look like, and how do we evaluate it? Well, it's:
 
 * A list of class definitions
 * A single expression, optionally referencing the above (well, presumably at least some of them)
@@ -93,15 +93,15 @@ So yeah, the next chapter that we will NEVER READ is about introducing a new bit
 
 [Piercey-pierce grumbles about the purported engineering advantage of nominative subtypes - "well-engineered typecheckers" for structural systems reduce "most" subtype checks to a single comparison. Well then, that's us told.
 
-### Okay we look at the formal definitions then
+### In which we start to look at the formal definitions
 
-Discussion is made of the handwavy bar syntax. I'm not going to repeat it because I don't know how to type them.
+Discussion is made of the handwavy bar syntax, which we think of as vector notation, so `f[bar] = f1,...,fn` and so forth. I don't know how to type an f with a bar on top of it.
 
 **Tom**: there's no sequencing, notably. Functions are just returns (and per James C, the word `return` is redundant as a result, only there for Java compatibility).
 
 In the subtyping relation, "CT" is just like a lookup table that lets you get the class definition of the argument.
 
-### A PROGRAM THEN
+### What a program is, formally
 
 > A program is a pair `(CT, t)` of a class table and a term.
 
@@ -114,7 +114,7 @@ The class table has some properties:
 3. [I missed this bit]
 4. The relation has no cycles, i.e. is antisymmetric
 
-### some definitions we'll need
+### Some definitions we'll need
 
 We look at the definitions for:
 
@@ -156,11 +156,11 @@ The rule seems to say we have to exactly match the method signature of the super
 
 [some discussion of actual Java properties that I missed]
 
-### EVALUATION THEN
+### Evaluation Rules
 
 We gaze upon the evaluation rule schemas (schemæ?)
 
-"Does anyone care about these things?"
+**Tom**: Does anyone care about these things?
 
 The first three rules are all computation rules, i.e. are applied to values, in this case "new" instances. new is the only value in this system.
 
@@ -168,7 +168,9 @@ Notably the cast rule is just a check - you don't *change* the type of the thing
 
 All the other rules are congruence rules.
 
-### TYPING RULES THEN
+Apparently not a great many people care about these things.
+
+### Typing Rules
 
 Oh god.
 
@@ -176,15 +178,15 @@ T-Var - just like in the lambda calc. A Γ turns up unannounced, or barely so.
 
 T-Field - meh
 
-T-Invk - James C gives a majestic summation along the lines of, "if the receiver has some class type, you look up the method definition in that, find the parameter types, check that all your arguments are subtypes of the parameter types, and IF SO, the resulting type is the return type of the method"
+T-Invk - James C gives a majestic summation along the lines of, "if the receiver has some class type, you look up the method definition in that, find the parameter types, check that all your arguments are subtypes of the parameter types, and **IF SO**, the resulting type is the return type of the method"
 
 **Tom**: Basically all of these rules are doing exactly what you'd expect, just hidden in a bunch of symbology
 
 **James C**: Casting is the only thing that seems different here - everything else is largely what we've seen before
 
-**Tom**: Pedantically: the syntax of types doesn't contain → here. We *only* have classes, and the → is just some notation that describes what our `mtype` helper returns, but that could just be a pair ([args], return).  Every type here is an object.
+**Tom**: Pedantically, it's interesting to note: the syntax of types doesn't contain → here. We *only* have classes, and the → is just some notation that describes what our `mtype` helper returns, but that could just be a pair ([args], return).  Every type here is an object.
 
-There's also some different, uh, types of checking going on here. The above rules all describe whether some term t has type T in Γ. Other rules describe class typing, which determine if some class definition is "OK" in the sense that it's allowable, or that some method definition is "OK" (does it return the correct type? Is it an allowable override? if it's an override?)
+There's also some different, uh, types of checking going on here. The above rules all describe whether some term t has type T in Γ. Other rules describe class typing, which determine if some class definition is "OK" in the sense that it's allowable, or that some method definition is "OK" (does it return the correct type? Is it an allowable override if it's overriding a superclass method?)
 
 **James C**: What purpose does it serve here to have to state what you think the method returns, and then have that checked?
 
