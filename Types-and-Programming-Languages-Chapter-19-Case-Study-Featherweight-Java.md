@@ -233,3 +233,13 @@ Leo warns us that he has a recurring meeting some tuesdays these days.  Tut tut 
 * **Tom**: it's definitely the least "fun" book we've tackled this far *Paul*: the early implementation stuff was great fun and spawned some great tangential learning
 * **James / Tuzz**: yeah, but the implementation stuff rather dried up
 * **Tom**: I'd like to prioritise building stuff next, and will personally be evaluating ideas on that basis - how likely is it to generate messing-around implementations?
+
+## Thanks
+
+Thanks to [@leocassarani] and Geckoboard for hosting and providing refreshments, [@tomstuart] for shepherding the meeting, [@jcoglan] for organising the meeting, [@jcoglan] and [@urbanautomaton] for providing bread, and [@tuzz] for volunteering to organise the next meeting.
+
+  [@tomstuart]: https://github.com/tomstuart
+  [@leocassarani]: https://github.com/leocassarani
+  [@urbanautomaton]: https://github.com/urbanautomaton
+  [@jcoglan]: https://github.com/jcoglan
+  [@tuzz]: https://github.com/tuzz
