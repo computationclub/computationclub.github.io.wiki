@@ -24,7 +24,7 @@ Some of the things it highlights is that what we've been working with up to now 
 
 **Tom**: Yes, cos we can write that directly into the evaluation rules, which we get to decide.
 
-**James**: There's also some engineering practicality here, e.g. the ease of doing nominative subtyping, where at typecheck time you don't have to evaluate any complex rules, you just check a graph of names that fully defines your subtype relation.
+**James**: There's also some engineering practicality here, e.g. the ease of doing nominal subtyping, where at typecheck time you don't have to evaluate any complex rules, you just check a graph of names that fully defines your subtype relation.
 
 ### Featherweight Java itself
 
@@ -65,11 +65,11 @@ Aren't `new A()` and `new B()` evaluated? Well, here they kinda have been - this
 
 So this is illustrating that if the RHS of a cast is a new instance, you can directly check that it's a subtype of the cast type - in this case it's equal, so we can just throw the cast away.
 
-### A little bit of nominative vs structural subtyping
+### A little bit of nominal vs structural subtyping
 
 Here subtyping isn't a property of the class structure, it's explicitly declared in the code. Checking the subtype relation is just a lookup in a graph. There does need to be a mechanism to enforce that a declared subtype is a valid *structural* subtype, too, but you don't need to keep checking this - your compiler can check things like function type signatures and wotnot.
 
-A purported advantage of nominative subtyping is that it prevents "Spurious Subsumption". Hmm.
+A purported advantage of nominal subtyping is that it prevents "Spurious Subsumption". Hmm.
 
 Imagine in your program somewhere you come up with, say, a Money representation that looks like:
 
@@ -77,7 +77,7 @@ Imagine in your program somewhere you come up with, say, a Money representation 
 { currency:String, amount:Integer }
 ```
 
-And some other bit of modelling ends up with a structurally identical type representing a different sort of value - structural subtyping would allow one to be substituted for another, when maybe that's wrong.  Nominative subtyping would give these different names, and they wouldn't be substitutable.
+And some other bit of modelling ends up with a structurally identical type representing a different sort of value - structural subtyping would allow one to be substituted for another, when maybe that's wrong.  Nominal subtyping would give these different names, and they wouldn't be substitutable.
 
 [INTERLUDE WHILE LEO REMOVES A CHILD'S SOCKS FROM THE LIGHT SENSORS]
 
@@ -87,13 +87,13 @@ Why is this "contentious", per Piercey-pierce? We don't know. Does anyone truly 
 
 Okay, so we previously talked about variants, and he gave an example about single-variant types which basically lets you give a name to an otherwise structurally identical type.
 
-Another advantage of nominative types is that it makes recursive types trivial, e.g. we can say things like
+Another advantage of nominal types is that it makes recursive types trivial, e.g. we can say things like
 
     List ::= [] | Pair(H, List)
 
 So yeah, the next chapter that we will NEVER READ is about introducing a new bit of type syntax that allows us to do this for structural types, c.f. the `fix` operator we had with recursive functions.
 
-[Piercey-pierce grumbles about the purported engineering advantage of nominative subtypes - "well-engineered typecheckers" for structural systems reduce "most" subtype checks to a single comparison. Well then, that's us told.
+[Piercey-pierce grumbles about the purported engineering advantage of nominal subtypes - "well-engineered typecheckers" for structural systems reduce "most" subtype checks to a single comparison. Well then, that's us told.
 
 ### In which we start to look at the formal definitions
 
@@ -200,7 +200,7 @@ There's also some different, uh, types of checking going on here. The above rule
 
 **James C**: What purpose does it serve here to have to state what you think the method returns, and then have that checked?
 
-**Tuzz**: Is it a nominative vs structural thing?
+**Tuzz**: Is it a nominal vs structural thing?
 
 **Tom**: The pragmatic answer is "cos that's how Java works", and Java doesn't have return type inference. You have to say what you think you're returning, and if you mess that up, it'll whinge at you.
 
