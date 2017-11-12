@@ -249,7 +249,7 @@ Leo warns us that he has a recurring meeting some tuesdays these days.  Tut tut 
 
 ## Thanks
 
-Thanks to [@leocassarani] and Geckoboard for hosting and providing refreshments, [@tomstuart] for shepherding the meeting, [@jcoglan] for organising the meeting, [@jcoglan] and [@urbanautomaton] for providing bread, and [@tuzz] for volunteering to organise the next meeting.
+Thanks to [@leocassarani] and Geckoboard for hosting and providing refreshments, [@tomstuart] for shepherding the meeting, [@jcoglan] for organising the meeting, [@jcoglan] and [@urbanautomaton] for providing bread, [@urbanautomaton] for taking notes and doing this write-up and [@tuzz] for volunteering to organise the next meeting.
 
   [@tomstuart]: https://github.com/tomstuart
   [@leocassarani]: https://github.com/leocassarani
