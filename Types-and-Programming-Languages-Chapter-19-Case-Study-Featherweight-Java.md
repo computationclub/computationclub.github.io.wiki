@@ -4,6 +4,8 @@
 * [Mudgerospective](#mudgerospective)
 * [Thanks](#thanks)
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-10/laughter.jpg)
+
 ## The Chapter
 
 So what was the point of this then?
@@ -95,6 +97,8 @@ So yeah, the next chapter that we will NEVER READ is about introducing a new bit
 
 ### In which we start to look at the formal definitions
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-10/bars.jpg)
+
 Discussion is made of the handwavy bar syntax, which we think of as vector notation, so `f[bar] = f1,...,fn` and so forth. I don't know how to type an f with a bar on top of it.
 
 **Tom**: there's no sequencing, notably. Functions are just returns (and per James C, the word `return` is redundant as a result, only there for Java compatibility).
@@ -116,6 +120,8 @@ The class table has some properties:
 
 ### Some definitions we'll need
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-10/james-pointing.jpg)
+
 We look at the definitions for:
 
 * getting the fields of a class
@@ -135,6 +141,8 @@ e.g. why is `fields(Object) = ·`? Why not `{}`? Who knows. Disgusting.
 back to my early career of football.]
 
 **James C**: (capturing it perfectly) It's confusing because the same letter refers to different things. It's confusing because it implies those bees have to be the same but they don't.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-10/mudge.jpg)
 
 [PAUL DOES SOME HEROIC WHITEBOARDING]
 
@@ -157,6 +165,8 @@ The rule seems to say we have to exactly match the method signature of the super
 [some discussion of actual Java properties that I missed]
 
 ### Evaluation Rules
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-10/embiggen.jpg)
 
 We gaze upon the evaluation rule schemas (schemæ?)
 
@@ -205,6 +215,8 @@ Object encodings: understand how encapsulation / reuse works under the hood, if 
 Treating objects as primitives: lets us play around with their operational semantics directly, and experiment more easily with features on top of them, which is better for language design.
 
 ### Is that it? Have we done (half of) TAPL?
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-10/quotes.jpg)
 
 Yes. Inside TAPL there was a small book struggling to get out. And we have done it.
 
