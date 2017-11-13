@@ -2,6 +2,7 @@
 
 * [The Chapter](#the-chapter)
 * [Mudgerospective](#mudgerospective)
+* [Pub](#pub)
 * [Thanks](#thanks)
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-10/laughter.jpg)
@@ -246,6 +247,20 @@ Leo warns us that he has a recurring meeting some tuesdays these days.  Tut tut 
 * **Paul**: the early implementation stuff was great fun and spawned some great tangential learning
 * **James / Tuzz**: yeah, but the implementation stuff rather dried up
 * **Tom**: I'd like to prioritise building stuff next, and will personally be evaluating ideas on that basis - how likely is it to generate messing-around implementations?
+
+## Pub
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-10/pub-1.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-10/pub-2.jpg)
+
+A few of us went to the nearby [Singer Tavern](http://singertavern.com) after the meeting and found ourselves a quiet room to celebrate the end of TAPL. Among other things, we discussed:
+
+* Whether [Blade Runner 2049](http://www.imdb.com/title/tt1856101/) is [mince](https://twitter.com/urbanautomaton/status/923517684138078208) or not;
+* [Swatch Internet Time](https://en.wikipedia.org/wiki/Swatch_Internet_Time), [Metric time](https://en.wikipedia.org/wiki/Metric_time) and "we need to take back the Greenwich Means of production";
+* Whether [The Legend of Zelda: Breath of the Wild](http://www.zelda.com/breath-of-the-wild/) is a good video game for someone not comfortable with 3D platforming;
+* What actually is [the blockchain](https://en.wikipedia.org/wiki/Blockchain), [Merkle trees](https://en.wikipedia.org/wiki/Merkle_tree) and the horrifying details of [Ethereum](https://www.ethereum.org);
+* [AWS Lambda](https://aws.amazon.com/lambda/).
 
 ## Thanks
 
