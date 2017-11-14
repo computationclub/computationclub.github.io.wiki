@@ -27,6 +27,7 @@ See the last two "what's next" pages for things we've previously considered:
 
 * [To Mock a Mockingbird](https://en.wikipedia.org/wiki/To_Mock_a_Mockingbird)
 * [10 technical papers every programmer should read at least twice](http://blog.fogus.me/2011/09/08/10-technical-papers-every-programmer-should-read-at-least-twice/)
+* [Category Theory for Programmers](https://github.com/hmemcpy/milewski-ctfp-pdf)
 
 ### Stuff people would like to explore incidentally to the main topic
 
