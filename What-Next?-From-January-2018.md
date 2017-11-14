@@ -9,6 +9,25 @@ See the last two "what's next" pages for things we've previously considered:
 
 ## Ideas
 
-### Subject Areas
+### Subject Areas / Areas of Interest
 
-### Books / Other Specific Collections Of, Uh, I Don't Want To Say "Content", But, "Content"
+* 3D Graphics
+  * What even is a shader?
+* Game algorithms
+  * Map generation
+  * Primitive AI (but why limit ourselves?)
+* How git works
+* Event sourcing
+* The [Nile graphics language](https://github.com/damelang/nile)
+* How to actually implement a lambda calculus
+  * We've done this using term rewriting, but it doesn't usually work like that. To quote @tomstuart "it doesn’t admit any real notion of “compilation” — your runtime representation is a term. [Whereas] what you really want is to define (spoilers) some kind of abstract machine whose semantics exactly match those of the term rewriting we’ve seen, but does it in less space and time and without needing to manipulate raw ASTs"
+  * See: https://en.wikipedia.org/wiki/SECD_machine
+
+### Books / Other Source Materials
+
+* [To Mock a Mockingbird](https://en.wikipedia.org/wiki/To_Mock_a_Mockingbird)
+* [10 technical papers every programmer should read at least twice](http://blog.fogus.me/2011/09/08/10-technical-papers-every-programmer-should-read-at-least-twice/)
+
+### Stuff people would like to explore incidentally to the main topic
+
+* Haskell
