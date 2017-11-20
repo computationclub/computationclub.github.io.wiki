@@ -43,6 +43,7 @@ See the last two "what's next" pages for things we've previously considered:
 * Seven `${THING}`s in seven weeks
   * [`THING=database`](https://pragprog.com/book/rwdata/seven-databases-in-seven-weeks)
   * [`THING=language`](https://pragprog.com/book/btlang/seven-languages-in-seven-weeks)
+* [Godel Escher Bach](https://en.wikipedia.org/wiki/Gödel,_Escher,_Bach)
 
 ### Stuff people would like to explore incidentally to the main topic
 
