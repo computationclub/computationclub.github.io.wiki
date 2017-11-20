@@ -13,6 +13,10 @@ See the last two "what's next" pages for things we've previously considered:
 
 * 3D Graphics
   * What even is a shader?
+  * Book / Source options:
+    * [Book of Shaders](https://thebookofshaders.com/)
+    * [Real-time Rendering](https://www.amazon.co.uk/Real-Time-Rendering-Third-Tomas-Akenine-M%C3%B6ller/dp/1568814240)
+    * [Physically-based Rendering](https://www.amazon.co.uk/Physically-Based-Rendering-Theory-Implementation/dp/0128006455/ref=pd_sim_14_4?_encoding=UTF8&psc=1&refRID=2W9HHABYBRSCDK69TSBW)
 * Game algorithms
   * Map generation
   * Primitive AI (but why limit ourselves?)
