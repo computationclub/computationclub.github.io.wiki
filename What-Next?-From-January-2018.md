@@ -32,6 +32,7 @@ See the last two "what's next" pages for things we've previously considered:
   * See: https://en.wikipedia.org/wiki/SECD_machine
 * Probabilistic Parsing [charlie], [book idea](https://nlp.stanford.edu/fsnlp/)
 * Automatic Text Summarization [charlie], [no book idea]
+* Logic Programming [joel], [book idea](https://mitpress.mit.edu/books/reasoned-schemer)
 
 ### Books / Other Source Materials
 
