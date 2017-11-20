@@ -31,6 +31,7 @@ See the last two "what's next" pages for things we've previously considered:
   * We've done this using term rewriting, but it doesn't usually work like that. To quote @tomstuart "it doesn’t admit any real notion of “compilation” — your runtime representation is a term. [Whereas] what you really want is to define (spoilers) some kind of abstract machine whose semantics exactly match those of the term rewriting we’ve seen, but does it in less space and time and without needing to manipulate raw ASTs"
   * See: https://en.wikipedia.org/wiki/SECD_machine
 * Probabilistic Parsing [charlie], [book idea](https://nlp.stanford.edu/fsnlp/)
+* Automatic Text Summarization [charlie], [no book idea]
 
 ### Books / Other Source Materials
 
