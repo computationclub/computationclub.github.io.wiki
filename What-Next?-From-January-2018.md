@@ -22,6 +22,8 @@ See the last two "what's next" pages for things we've previously considered:
 * Game algorithms
   * Map generation
   * Primitive AI (but why limit ourselves?)
+  * Book / source options:
+    * [Game programming patterns](http://gameprogrammingpatterns.com/)
 * How git works
 * Event sourcing
 * The [Nile graphics language](https://github.com/damelang/nile)
