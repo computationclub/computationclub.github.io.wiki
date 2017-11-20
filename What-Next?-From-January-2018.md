@@ -13,6 +13,7 @@ See the last two "what's next" pages for things we've previously considered:
 
 * 3D Graphics
   * What even is a shader?
+  * General-purpose GPU computing
   * Book / Source options:
     * [Book of Shaders](https://thebookofshaders.com/)
     * [Real-time Rendering](https://www.amazon.co.uk/Real-Time-Rendering-Third-Tomas-Akenine-M%C3%B6ller/dp/1568814240)
