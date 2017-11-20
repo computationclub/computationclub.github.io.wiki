@@ -38,4 +38,5 @@ See the last two "what's next" pages for things we've previously considered:
 
 ### Stuff people would like to explore incidentally to the main topic
 
-* Haskell
+* Haskell [adzz]
+* Browser tech, in particular canvas / webgl [Simon C]
