@@ -33,6 +33,20 @@ See the last two "what's next" pages for things we've previously considered:
 * Probabilistic Parsing [charlie], [book idea](https://nlp.stanford.edu/fsnlp/)
 * Automatic Text Summarization [charlie], [no book idea]
 * Logic Programming [joel], [book idea](https://mitpress.mit.edu/books/reasoned-schemer)
+* Complexity theory and combinatorics
+  * Cook-Levin theorem
+  * [Super Mario Bros Proved NP-Hard](https://www.technologyreview.com/s/427197/super-mario-bros-proved-np-hard/)
+  * [Four colour theorem](https://en.wikipedia.org/wiki/Four_color_theorem)
+  * [God's algorithm](https://en.wikipedia.org/wiki/God%27s_algorithm)
+  * [The Witness](http://makercasts.org/articles/the-witness)
+* Computer vision
+  * [Edge detection](https://en.wikipedia.org/wiki/Sobel_operator)
+  * [Feature detection](https://homepages.inf.ed.ac.uk/rbf/HIPR2/hough.htm)
+  * [Face detection](https://en.wikipedia.org/wiki/Face_detection)
+* Machine learning
+  * Linear / logistic regression
+  * Neural networks
+  * Support vector machines
 
 ### Books / Other Source Materials
 
