@@ -59,6 +59,9 @@ See the last two "what's next" pages for things we've previously considered:
   * [`THING=database`](https://pragprog.com/book/rwdata/seven-databases-in-seven-weeks)
   * [`THING=language`](https://pragprog.com/book/btlang/seven-languages-in-seven-weeks)
 * [Godel Escher Bach](https://en.wikipedia.org/wiki/Gödel,_Escher,_Bach)
+* A couple of possibilities in the machine learning field:
+  * [Programming Collective Intelligence](http://shop.oreilly.com/product/9780596529321.do)
+  * [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com)
 
 ### Stuff people would like to explore incidentally to the main topic
 
