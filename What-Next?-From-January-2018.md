@@ -5,10 +5,10 @@
 ### Actual decisions we have actually made
 
 1. Start [Seven More Languages in Seven Weeks](https://pragprog.com/book/7lang/seven-more-languages-in-seven-weeks) in January 2018
-2. Next meeting: interstitial
+2. Next meeting on 5th December: interstitial
   - Show and tell of random things you have done that are
-    a. Computationy
-    b. Somewhat festive?
+    - Computationy
+    - Somewhat festive?
   - Make pies
   - Some sort of festive algorithm bake-off
     - [Travelling Santa problem](https://en.wikipedia.org/wiki/Travelling_salesman_problem)
