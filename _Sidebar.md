@@ -7,6 +7,7 @@
     * [[Checklist Template: Book Meeting]]
     * [[Checklist Template: Interstitial Meeting]]
 * Choosing a Topic
+  * [[21st November 2017|What Next? From January 2018]]
   * [[17th January 2017|What Next? January 2017]]
   * [[8th September 2015|Things to read or do next]]
 * Miscellaneous
