@@ -1,3 +1,23 @@
+## From the meeting: actual decisions we have actually made
+
+1. start 7 more languages in 7 weeks in Jan
+2. next meeting: interstitial
+  - show and tell of random things you have done that are
+    a. computationy
+    b. somewhat festive?
+  - make pies
+  - some sort of festive algorithm bake-off
+    - travelling santa
+    - fractal christmas tree
+    - festive shaders
+  - awkward staring at crisps 
+  - https://github.com/computationclub/turing-challenge
+  - https://github.com/computationclub/christmas-problems
+3. 19th Dec meeting is NOT HAPPENING
+  - maybe a computation.pub?
+
+## Pre-meeting notes
+
 We're going to meet on 21st Nov 2017 to decide what the club should focus on from January 2018 (in the interim we plan to do one-off meetings or similar).
 
 This page can be used to collect and expand on ideas. If you're even slightly interested in attending, your ideas are very welcome! They don't have to be specific books or papers you'd like to read - they can be subject areas you're interesting, e.g. "3D graphics". Let us know even if you can't make the [decision meeting](https://attending.io/events/computation-club-what-next), and we'll try to capture everyone's input.
