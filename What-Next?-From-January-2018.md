@@ -1,28 +1,55 @@
-## From the meeting: actual decisions we have actually made
+## The meeting
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-21/meeting.jpg)
 
-1. start 7 more languages in 7 weeks in Jan
-2. next meeting: interstitial
-  - show and tell of random things you have done that are
-    a. computationy
-    b. somewhat festive?
-  - make pies
-  - some sort of festive algorithm bake-off
-    - travelling santa
-    - fractal christmas tree
-    - festive shaders
-  - awkward staring at crisps 
+### Actual decisions we have actually made
+
+1. Start [Seven More Languages in Seven Weeks](https://pragprog.com/book/7lang/seven-more-languages-in-seven-weeks) in January 2018
+2. Next meeting: interstitial
+  - Show and tell of random things you have done that are
+    a. Computationy
+    b. Somewhat festive?
+  - Make pies
+  - Some sort of festive algorithm bake-off
+    - [Travelling Santa problem](https://en.wikipedia.org/wiki/Travelling_salesman_problem)
+    - Fractal christmas tree
+    - Festive shaders
+  - Awkward staring at crisps 
   - https://github.com/computationclub/turing-challenge
   - https://github.com/computationclub/christmas-problems
-3. 19th Dec meeting is NOT HAPPENING
-  - maybe a computation.pub?
+3. 19th December meeting is unlikely to happen
+  - Maybe a [computation.pub](http://london.computation.pub)?
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-21/voting.jpg)
 
 # Books/topics suggested
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-21/votes.jpg)
+
+* [Gödel, Escher, Bach](https://en.wikipedia.org/wiki/Gödel,_Escher,_Bach)
+* [Seven More Languages in Seven Weeks](https://pragprog.com/book/7lang/seven-more-languages-in-seven-weeks)
+* Implementing a language (e.g. Lambda Calculus)
+* [Modern Compiler Implementation in `$lang`](https://www.cs.princeton.edu/~appel/modern/)
+* 3D Graphics
+  * [The Book of Shaders](https://thebookofshaders.com)
+  * [Ray Tracing in One Weekend](https://www.amazon.co.uk/Ray-Tracing-Weekend-Minibooks-Book-ebook/dp/B01B5AODD8)
+* [Machine Learning](https://www.coursera.org/learn/machine-learning)
+* [Programming Collective Intelligence](http://shop.oreilly.com/product/9780596529321.do)
+* [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com)
+* Complexity Theory
+* Computer Vision
+* [Foundations of Statistical Natural Language Processing](https://nlp.stanford.edu/fsnlp/)
+* [`10 PRINT CHR$(205.5+RND(1)); : GOTO 10`](https://10print.org)
+* [Code: The Hidden Language of Computer Hardware and Software](https://www.amazon.co.uk/Code-Language-Computer-Hardware-Software/dp/0735611319)
+* [The Annotated Turing](https://www.amazon.co.uk/Annotated-Turing-Through-Historic-Computability/dp/0470229055)
+* [The Art of Prolog](https://mitpress.mit.edu/books/art-prolog)
+* [10 Technical Papers Every Programmer Should Read (At Least Twice)](http://blog.fogus.me/2011/09/08/10-technical-papers-every-programmer-should-read-at-least-twice/)
+* [Category Theory for Programmers](https://github.com/hmemcpy/milewski-ctfp-pdf)
+* [Cryptopals](https://cryptopals.com)
+
+## Thanks
+
+Thanks to Charlie for hosting, to Chris for organising the meeting, to everyone who suggested a topic, Simon for driving and taking notes and to all those who brought snacks and drinks.
 
 ## Pre-meeting notes
 
