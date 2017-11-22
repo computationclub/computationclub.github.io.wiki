@@ -22,7 +22,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-21/voting.jpg)
 
-# Books/topics suggested
+## Books/topics suggested
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-21/votes.jpg)
 
