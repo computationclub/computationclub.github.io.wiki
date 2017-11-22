@@ -1,5 +1,7 @@
 ## From the meeting: actual decisions we have actually made
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-21/meeting.jpg)
+
 1. start 7 more languages in 7 weeks in Jan
 2. next meeting: interstitial
   - show and tell of random things you have done that are
@@ -15,6 +17,12 @@
   - https://github.com/computationclub/christmas-problems
 3. 19th Dec meeting is NOT HAPPENING
   - maybe a computation.pub?
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-21/voting.jpg)
+
+# Books/topics suggested
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-11-21/votes.jpg)
 
 ## Pre-meeting notes
 
