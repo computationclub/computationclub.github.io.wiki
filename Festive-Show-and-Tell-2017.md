@@ -1,10 +1,11 @@
 ## The meeting
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/fire.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/fire-celebration.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/abeer-mulling.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/sweet-potato-ale.jpg)
 
-## Parsing MongoDB Operations for ~Profit~ Festive Reasons
+## Parsing MongoDB Operations for ~Profit~ Festive Reasons, [@mudge]
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/mudge-panorama.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/mudge-mongodb.jpg)
@@ -14,7 +15,7 @@
 
 * https://github.com/mudge/oplogjam/
 
-## Machine Learning & Twelve Days
+## Machine Learning & Twelve Days, [@tuzz]
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/tuzz-panorama.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/tuzz-sigmoid.jpg)
@@ -27,7 +28,7 @@
 * https://github.com/tuzz/twelve_days
 * https://tuzz.github.io/twelve_days/bin/
 
-## Modelling Snow Crystal Growth
+## Modelling Snow Crystal Growth, [@richardcooper]
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/rich-panorama.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/rich-modelling-snow-crystal.jpg)
@@ -39,7 +40,7 @@
 * https://github.com/richardcooper/snowflakes
 * http://psoup.math.wisc.edu/papers/h2l.pdf
 
-## Software 3D Rendering
+## Software 3D Rendering, [@techbelly]
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/ben-panorama.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/ben-christmas-trees.jpg)
@@ -52,7 +53,7 @@
 * https://en.wikipedia.org/wiki/Catmull%E2%80%93Clark_subdivision_surface
 * https://graphics.pixar.com/library/Geri/paper.pdf
 
-## Boids
+## Boids, [@urbanautomaton]
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/simon-boids.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/simon-bird-triangles.jpg)
@@ -61,7 +62,7 @@
 
 * https://en.wikipedia.org/wiki/Boids
 
-## Koch Snowflake & L-System
+## Koch Snowflake & L-System, [@dkandalov]
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/dmitry-kotlin.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/dmitry-snowflake.jpg)
@@ -75,10 +76,14 @@
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/tree.jpg)
 
-Thanks to [@leocassarani] and Geckoboard for hosting the meeting and providing beverages and fire, [@tomstuart] for organising the meeting, all those who presented, all those who contributed snacks and to [@charlieegan3] and [@tomstuart] for their photos.
+Thanks to [@leocassarani] and Geckoboard for hosting the meeting and providing beverages and fire, [@tomstuart] for organising the meeting, all those who presented ([@mudge], [@tuzz], [@richardcooper], [@techbelly], [@urbanautomaton] and [@dkandalov]), all those who contributed snacks and to [@charlieegan3] and [@tomstuart] for their photos.
 
   [@tomstuart]: https://github.com/tomstuart
   [@leocassarani]: https://github.com/leocassarani
   [@dkandalov]: https://github.com/dkandalov
   [@tuzz]: https://github.com/tuzz
   [@charlieegan3]: https://github.com/charlieegan3
+  [@mudge]: https://github.com/mudge
+  [@techbelly]: https://github.com/techbelly
+  [@richardcooper]: https://github.com/richardcooper
+  [@urbanautomaton]: https://github.com/urbanautomaton
