@@ -36,6 +36,7 @@
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/rich-plates.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/rich-webgl-snowflake.jpg)
 
+* https://github.com/richardcooper/snowflakes
 * http://psoup.math.wisc.edu/papers/h2l.pdf
 
 ## Software 3D Rendering
