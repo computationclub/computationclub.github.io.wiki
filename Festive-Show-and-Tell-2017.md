@@ -36,6 +36,8 @@
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/rich-plates.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/rich-webgl-snowflake.jpg)
 
+* http://psoup.math.wisc.edu/papers/h2l.pdf
+
 ## Software 3D Rendering
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/ben-panorama.jpg)
@@ -46,6 +48,8 @@
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/ben-3d-rendering.jpg)
 
 * https://github.com/xyzw-club/softwareRenderer
+* https://en.wikipedia.org/wiki/Catmull%E2%80%93Clark_subdivision_surface
+* https://graphics.pixar.com/library/Geri/paper.pdf
 
 ## Boids
 
@@ -54,19 +58,26 @@
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/simon-flying-trees.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/simon-flocking-trees.jpg)
 
+* https://en.wikipedia.org/wiki/Boids
+
 ## Koch Snowflake & L-System
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/dmitry-kotlin.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/dmitry-snowflake.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/dmitry-lsystem.jpg)
 
+* https://en.wikipedia.org/wiki/Koch_snowflake
+* https://en.wikipedia.org/wiki/L-system
+* https://www.contextfreeart.org
+
 ## Thanks
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2017-12-05/tree.jpg)
 
-Thanks to [@leocassarani] and Geckoboard for hosting the meeting and providing beverages and fire, [@tomstuart] for organising the meeting to all those who presented and contributed snacks.
+Thanks to [@leocassarani] and Geckoboard for hosting the meeting and providing beverages and fire, [@tomstuart] for organising the meeting, all those who presented, all those who contributed snacks and to [@charlieegan3] and [@tomstuart] for their photos.
 
   [@tomstuart]: https://github.com/tomstuart
   [@leocassarani]: https://github.com/leocassarani
   [@dkandalov]: https://github.com/dkandalov
   [@tuzz]: https://github.com/tuzz
+  [@charlieegan3]: https://github.com/charlieegan3
