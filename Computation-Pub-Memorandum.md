@@ -3,6 +3,10 @@
 Occasionally, we [meet in a pub](http://london.computation.pub/). This page contains a few links and pictures to
 serve as a reminder for those exuberant occasions.
 
+## 19th July, 2017
+
+It was agreed that no-one would ever speak of this.
+
 ## 5th July, 2016
 
 ![Panorama](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2016-07-06/panorama.jpg)
