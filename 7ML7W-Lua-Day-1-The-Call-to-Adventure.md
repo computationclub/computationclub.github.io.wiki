@@ -128,7 +128,7 @@ Moving on, then.
 
 **EASY**:
 
-define `ends_in_3` - we have SIGNIFICANT trouble deciding what this even means. Last digit 3 in base 10? num to string ends in '3' character? Agreement is not reached.
+define `ends_in_3` - we have SIGNIFICANT trouble deciding what this even means. Last digit 3 in base 10? num to string ends in '3' character? What even is a number anyway? Agreement is not reached.
 
 ```lua
 function ends_in_3(num)
@@ -152,9 +152,32 @@ end
 
 define `first_prime_numbers_ending_in_3(n)` - we have SIGNIFICANT trouble deciding what `n` is before agreeing, gratifyingly, that it's `n`. The implementation follows trivially from this insight.
 
+```lua
+function first_n_prime_numbers_ending_in_3(n)
+  local i = 3
+  local count = 0
+  while count < n do
+    if is_prime(i) and ends_in_3(i) then
+      count = count + 1
+      print(i)
+    end
+    i = i + 1
+  end
+end
+```
+
 **MEDIUM**:
 
 implement `for_loop` using only `while` and `if` - we have SIGNIFICANT trouble working out what `if` is even useful for here. We agree to plough on without it.
+
+```lua
+function for_loop(a, b, f)
+  while a <= b do
+    f(a)
+    a = a + 1
+  end
+end
+```
 
 **HARD**:
 
