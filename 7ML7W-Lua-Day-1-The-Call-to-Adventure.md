@@ -130,7 +130,25 @@ Moving on, then.
 
 define `ends_in_3` - we have SIGNIFICANT trouble deciding what this even means. Last digit 3 in base 10? num to string ends in '3' character? Agreement is not reached.
 
+```lua
+function ends_in_3(num)
+  return string.sub(num, -1) == '3'
+end
+```
+
 define `is_prime(num)` - we have SIGNIFICANT trouble deciding whether 1 is prime. James C argues in favour of maths, others argue in favour of anarchy. Agreement is not reached.
+
+```lua
+function is_prime(num)
+  for i = 2, num - 1 do
+    if num % i == 0 then
+      return false
+    end
+  end
+
+  return true
+end
+```
 
 define `first_prime_numbers_ending_in_3(n)` - we have SIGNIFICANT trouble deciding what `n` is before agreeing, gratifyingly, that it's `n`. The implementation follows trivially from this insight.
 
