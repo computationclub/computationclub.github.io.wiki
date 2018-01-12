@@ -33,6 +33,10 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Parser Combinators]]
 * [[Bletchley Park]]
 
+### 7 More Languages in 7 Weeks
+
+* [[Lua, Day 1: The Call to Adventure|7ML7W Lua Day 1 The Call to Adventure]]
+
 ### Types and Programming Languages
 
 * [[Chapter 1: Introduction|Types and Programming Languages Chapter 1 Introduction]]
