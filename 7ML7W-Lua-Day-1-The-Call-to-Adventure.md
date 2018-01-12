@@ -1,0 +1,247 @@
+We commence with the usual shuffling of feet, dipping of bread, bagsying of chairs and other such social niceties.
+
+Tom does a rubric
+
+# The book then
+
+It's wrong about the REPL behaviour, which is unfortunate. You can now
+type expressions in the REPL as well as statements, so a bunch of the
+examples are wrong.
+
+The CSV example is confusing, and we're not sure why you'd use a full
+language as configuration format. Do people really do this? Is it useful
+e.g. to embed the lua runtime in your game (for example) and just eval
+the config?
+
+Murray: it's embedded in nginx for example
+
+Kushal: it's useful because you can have a single-shot option, e.g.
+unreal engine lets you declare properties about the world, and you can
+specify constraints on resource consumption (?)
+
+We don't really feel that this config example has motivated the tables
+concept but then the book kinda says that - on day 3 we'll be
+enlightened!
+
+A brief discussion of prototypes ensues - which I missed.
+
+Portability - it's mainly used as an embedded system, so strives for
+simplicity internally so it'll compile on many systems
+
+Murray: the syntax is simple too - e.g. more complex operators like +=
+aren't bothered with, presumably in service of this goal
+
+Tom: What's the implementation landscape of Lua? Is there just one
+version, or are there multiple impls?
+
+Apparently there's a LuaJIT out there, but it's recently been abandoned
+at 5.1
+
+James A: it seems a bit MRI - there's a reference impl, there are some
+others but the reference leads the way
+
+[we google for implementations]
+
+omg there's quite a few then http://lua-users.org/wiki/LuaImplementations
+
+Why so many? Simplicity of integrating with different platforms, e.g.
+JVM or other CLR is going to have difficulty talking to C.
+
+There's even a Lua-in-lua impl, LuLu - why?
+
+Tuzz: apart from the fun / learning aspect, it's kind of a language
+milestone to be self-hosting
+
+Kushal: it's register-based which makes it fast - the LuaJIT maintainer
+has lots of blog posts [INSERT LINKS] about how this enables perf
+"because it looks like CPUs"
+
+## onto the repl examples then
+
+Tom: is this `= 1989` just a shorthand for `return`?
+
+Tuzz: yep, if you type this in the repl then press up arrow, it comes
+back as `return 1989` so it's just sugar
+
+Tom: so unlike e.g. ruby this language has separate statements and
+expressions. The REPL might've been tweaked to blur this line, but in a
+program it still seems to hold
+
+Some discussion of whether the REPL needs to know things about the arity
+of functions to operate
+
+## types 'n  stuff
+
+Numbers: really only floats? FINE. No it's fine.
+
+Strings: really no uninterpreted strings? e.g. in both '\thello' and
+"\thello" that `\t` is interpreted as a tab character unless escaped.
+
+Tuzz: it lets you embed quotes in quotes I guess
+
+Kushal: you can even use `[[mystring]]` and use BOTH types of quote in
+the string.
+
+## STRING CONCATENATION
+
+Congratulations, it uses a special string contatenation operator, `..`.
+
+Length of strings with `#'string'`, eugh
+
+James C: bit like bash, isn't it
+
+## Expressions
+
+[a vast wave of ennui engulfs us]
+
+Paul: Interesting that relative comparison is only possible with strings
+and numbers
+
+## Functions
+
+100% vanilla
+
+Tom: you have to put explicit returns, like an animal
+
+Murray: you can do javascripty things like `foo = function(args)` as
+well as `function foo(args)`. Seems like it'd add parser complexity -
+couldn't you just have the first form?
+
+First class functions, can be passed around.
+
+Tom: so if you have `function some_name(f)` is that an expression or a
+statement? Maybe both?
+
+## Tail-call recursion
+
+It does it, it's good. We mostly decide not to delve into this.
+
+Murray: is this something you'd want to specify in a language spec, or
+is it just impl dependent?
+
+James C: I guess it constrains the set of valid programs - with TCO you
+can write an indefinitely-recursive program on any hardware; without it
+you're constrained by memory etc.
+
+## Flexible arguments
+
+Whyyyy. Why would you not want to know if you'd forgotten an argument.
+
+Leo: one legit use of this is callbacks, where you can provide many args
+of decreasing utility to a callback function, and it can opt in to the
+ones it uses
+
+## Variadic functions
+
+Bit of grumbling about the `{...}` syntax but I think it's just because
+we're running short on bread at this point.
+
+## Multiple return values
+
+A pretty unusual feature, not many langs do this
+
+Leo: I expected the example where you assigned a two-value return to a
+single variable to capture all of them in the one variable (c.f. ruby
+where multiple assignment is really just destructuring). But it doesn't!
+
+## Control flow
+
+`if`s are statements, you don't get a return value
+
+The range syntax in `for` is a bit baffling - apparently it has full
+iterators which might emerge later, in light of which the `for` syntax
+makes more sense.
+
+## Variable scope
+
+Default global - none of us understood the [wiki
+justifications](http://lua-users.org/wiki/LocalByDefault) for this
+decision AT ALL.
+
+Moving on, then.
+
+## Mobbing the exercises
+
+EASY:
+
+define `ends_in_3` - we have SIGNIFICANT trouble deciding what
+this even means. Last digit 3 in base 10? num to string ends in '3'
+character? Agreement is not reached.
+
+define `is_prime(num)` - we have SIGNIFICANT trouble deciding
+whether 1 is prime. James C argues in favour of maths, others argue in
+favour of anarchy. Agreement is not reached.
+
+define `first_prime_numbers_ending_in_3(n)` - we have SIGNIFICANT
+trouble deciding what `n` is before agreeing, gratifyingly, that it's
+`n`. The implementation follows trivially from this insight.
+
+MEDIUM:
+
+implement `for_loop` using only `while` and `if` - we have SIGNIFICANT
+trouble working out what `if` is even useful for here. We agree to
+plough on without it.
+
+HARD:
+
+implement `reduce` - we're all on the same page for this one,
+disappointingly, bar a little argument about whether repeatedly
+manipulating the `init` variable is okay. Mortgage-driven development,
+innit.
+
+implement `factorial` using `reduce` - I think emacs autocompleted the
+solution for this, or James was using factorial-mode or something.
+
+## More REPL oddities
+
+[some repling to explore multiple returns and variadic nonsense ensues]
+
+Learnings:
+
+* function arguments are always local
+* numbers aren't passed by reference
+* tables are
+* concatenating `'string'.. 3` coerces the number
+* but doing `'string'.. true` doesn't coerce (errors instead)
+
+## Retrospective (aka Mudgerospective)
+
+Murray: amount of content was fairly light, we extracted quite a lot of
+that - day 2 seems to have more, so let's not overestimate for next
+meeting. Day 1 of Elm is similar, but day 2 is "LET'S WRITE A WEB APP" -
+let's not overestimate what we can get done
+
+Mobbing: do we want to do this next time on the exercises, or consider
+groups? Maybe we can play it by ear - if the next exercises are more
+complex we might need to be more disciplined about the mobbing itself
+(not all shouting at once for example)
+
+Leo: we wanted to encourage extra-curricular stuff, some of the most fun
+is things people doing on their own initiative. We'd like to encourage
+that and leave room for it
+
+Quite a lot of comparisons to javascript - does that say something about
+us given that Lua is the older language? :)
+
+Tom: Bit of a fine line: don't want to get too sucked into talking about
+other languages but OTOH comparative language design is part of the fun
+of this book, so we don't want to completely rule this out - spotting
+similarities and differences is illuminating as long as we don't go down
+rabbit holes.
+
+Mudge: The mission's not to learn Lua, it's to learn about language
+tradeoffs and understand them in some sort of context (and we all bring
+our own contexts)
+
+Kushal: The list of languages, some of them are fairly self-contained,
+but others e.g. Elm assume some front-end knowledge, and Idris is about
+problem-solvers etc. - do we expect to read around these ourselves?
+
+Leo: let's be careful of the book snarking - easy trap to fall into
+
+Next meeting then:
+
+* Let's switch around who's driving the screen - let's have the
+  organiser find a volunteer or drive themselves
+* Let's find a date online, not today
+* Next organiser: RICH! Thanks Rich.
