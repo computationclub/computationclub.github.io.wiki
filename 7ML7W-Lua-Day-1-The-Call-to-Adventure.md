@@ -154,12 +154,12 @@ define `first_prime_numbers_ending_in_3(n)` - we have SIGNIFICANT trouble decidi
 
 ```lua
 function first_n_prime_numbers_ending_in_3(n)
-  local i = 3
   local count = 0
+  local i = 0
   while count < n do
     if is_prime(i) and ends_in_3(i) then
-      count = count + 1
       print(i)
+      count = count + 1
     end
     i = i + 1
   end
@@ -195,10 +195,12 @@ end
 implement `factorial` using `reduce` - I think emacs autocompleted the solution for this, or James A was using factorial-mode or something.
 
 ```lua
-function factorial(n)
-  return reduce(n, 1, function (x, y) return x * y end)
+function factorial(num)
+  return reduce(num, 1, function (a, b) return a * b end)
 end
 ```
+
+You can find our solutions in [our `seven-more-languages` repository](https://github.com/computationclub/seven-more-languages/blob/master/lua/week1.lua).
 
 ## More REPL oddities
 
