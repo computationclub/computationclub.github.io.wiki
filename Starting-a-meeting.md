@@ -1,3 +1,5 @@
+To ensure that meetings run smoothly and reduce the dependency on any one person, please use the following list to kick off a meeting of the club. Please feel free to edit to add or remove anything as you see fit.
+
 * Start the meeting by asking everyone to introduce themselves to break the ice
 * Invite everyone to help themselves to any snacks and beverages
 * Explain where the nearest bathrooms are and what to do in case of any emergencies (dependent on venue)
