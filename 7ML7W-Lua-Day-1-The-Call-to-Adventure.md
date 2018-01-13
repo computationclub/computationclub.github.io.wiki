@@ -183,7 +183,22 @@ end
 
 implement `reduce` - we're all on the same page for this one, disappointingly, bar a little argument about whether repeatedly manipulating the `init` variable is okay. We conclude that it is.
 
+```lua
+function reduce(max, init, f)
+  for i = 1, max do
+    init = f(init, i)
+  end
+  return init
+end
+```
+
 implement `factorial` using `reduce` - I think emacs autocompleted the solution for this, or James A was using factorial-mode or something.
+
+```lua
+function factorial(n)
+  return reduce(n, 1, function (x, y) return x * y end)
+end
+```
 
 ## More REPL oddities
 
