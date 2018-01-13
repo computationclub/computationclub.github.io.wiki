@@ -13,9 +13,6 @@ Here you can find write-ups of our past meetings and propose topics for future o
 
 * [[Starting a meeting]]
 * [[Running a retrospective]]
-* [[Meeting checklist]]
-  * [[Checklist Template: Book Meeting]]
-  * [[Checklist Template: Interstitial Meeting]]
 
 ### Choosing a Topic
 
