@@ -6,9 +6,9 @@ It's wrong about the REPL behaviour, which is unfortunate since it's the first "
 
 The CSV example is confusing; we're not sure
 
-a) why you'd try to represent these things as CSV in the first place
-b) why you'd use a full language as configuration format, and
-c) why Lua (as opposed to literally any other language) is particularly useful here.
+1. why you'd try to represent these things as CSV in the first place
+2. why you'd use a full language as configuration format, and
+3. why Lua (as opposed to literally any other language) is particularly useful here.
 
 Do people really use Lua as a configuration language? Is it useful e.g. to embed the Lua runtime in your game (for example) and just eval the config?
 
