@@ -3,9 +3,6 @@
 * Organisation
   * [[Starting a meeting]]
   * [[Running a retrospective]]
-  * [[Meeting checklist]]
-    * [[Checklist Template: Book Meeting]]
-    * [[Checklist Template: Interstitial Meeting]]
 * Choosing a Topic
   * [[21st November 2017|What Next? From January 2018]]
   * [[17th January 2017|What Next? January 2017]]
