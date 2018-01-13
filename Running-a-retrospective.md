@@ -5,3 +5,4 @@ At the end of every meeting, we should take at least 10 minutes to discuss how t
 * What do we want to change for next time?
 * Are there any changes bigger than an individual meeting we want to make (e.g. meeting formats, book, schedule, etc.)?
 * Who volunteers to organise the next meeting?
+  * Direct the volunteer to assign themselves to the [latest "Organise next meeting" issue on GitHub](https://github.com/computationclub/computationclub.github.io/issues) and follow the checklist described there
