@@ -7,25 +7,25 @@ We debate reading Murray's Burns tribute but decide it would be
 questionable for any of us to effect a Scottish accent, so here it is
 for posterity:
 
-> O my Lua's like a red, red rose,
-> That's newly made perfect:
-> O my Lua's got a prototype,
-> That's us'd by a' the object.
+> O my Lua's like a red, red rose,  
+> That's newly made perfect:  
+> O my Lua's got a prototype,  
+> That's us'd by a' the object.  
 > 
-> As fair are thou, my bonie lang,
-> So deep in tables am I;
-> And I will code thee still, my dear,
-> Till a' the C's gang dry
+> As fair are thou, my bonie lang,  
+> So deep in tables am I;  
+> And I will code thee still, my dear,  
+> Till a' the C's gang dry  
 > 
-> Till a' the C's gang dry, my dear,
-> And the hashes merge wi' the arrays;
-> And I will code thee still, my dear,
-> While the errors o' funcs still raise.
+> Till a' the C's gang dry, my dear,  
+> And the hashes merge wi' the arrays;  
+> And I will code thee still, my dear,  
+> While the errors o' funcs still raise.  
 > 
-> And loop-thee-weel, my only Lua!
-> And loop-thee-weel, a while!
-> And I will code again in Lua,
-> Tho' it tak some time t'compile!
+> And loop-thee-weel, my only Lua!  
+> And loop-thee-weel, a while!  
+> And I will code again in Lua,  
+> Tho' it tak some time t'compile!  
 
 ## Overview
 
