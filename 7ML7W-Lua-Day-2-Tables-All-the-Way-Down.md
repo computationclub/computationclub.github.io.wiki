@@ -128,7 +128,7 @@ happens during coercion?
 Tom: yeah, it seems to go straight to the metatable for behaviour - you
 can't call it directly on a table [we verify this]
 
-Matthias: are they trying to segregate data and behaviour maybe?
+Maciej: are they trying to segregate data and behaviour maybe?
 
 ### The `strict_write` example
 
