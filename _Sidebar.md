@@ -16,6 +16,7 @@
   * [[Parser Combinators]]
 * 7 More Languages in 7 Weeks
   * [[Lua, Day 1: The Call to Adventure|7ML7W Lua Day 1 The Call to Adventure]]
+  * [[Lua, Day 2: Tables All the Way Down|7ML7W Lua Day 2 Tables All the Way Down]]
 * Types and Programming Languages
   * [[Chapter 1: Introduction|Types and Programming Languages Chapter 1 Introduction]]
   * [[Chapter 2: Mathematical Preliminaries|Types and Programming Languages Chapter 2 Mathematical Preliminaries]]
