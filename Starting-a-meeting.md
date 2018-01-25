@@ -8,3 +8,4 @@ To ensure that meetings run smoothly and reduce the dependency on any one person
 * Ask how we want to run the meeting by asking the following questions:
   * "Are there particular aspects of the material we want to discuss in detail (perhaps because it was unclear or confusing)?"
   * "With those issues in mind, what are the major topics we want to cover in this meeting?"
+* Unless there is a better suggestion, suggest going through the chapter together and discussing it as we go
