@@ -33,6 +33,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 ### 7 More Languages in 7 Weeks
 
 * [[Lua, Day 1: The Call to Adventure|7ML7W Lua Day 1 The Call to Adventure]]
+* [[Lua, Day 2: Tables All the Way Down|7ML7W Lua Day 2 Tables All the Way Down]]
 
 ### Types and Programming Languages
 
