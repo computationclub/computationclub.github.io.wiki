@@ -364,3 +364,7 @@ basis.
 
 Conclusion: stick with Thursday for lua, maybe reconsider for the next
 lang? Okeydoke.
+
+Next organiser: Axel volunteers! Thanks Axel!
+
+Thanks also to Rich for organising and driving the screen, Tuzz for opening and closing remarks under almost impossible duress, and everyone else for turning up and saying excellent words in a perceptive order.
