@@ -32,8 +32,8 @@ for posterity:
 Some of the chapter didn't seem amazingly well motivated, but
 fundamentally it's trying to illustrate that with one simple underlying
 idea, you can pretty easily construct something quite powerful like an
-OO system. It's basically the same as when we built our own OO using
-records in TAPL. [INSERT LINK TO MEETING]
+OO system. It's basically the same as when we [built our own OO using
+records in TAPL](https://github.com/computationclub/computationclub.github.io/wiki/Types-and-Programming-Languages-Chapter-18-Case-Study-Imperative-Objects).
 
 ## Tables
 
