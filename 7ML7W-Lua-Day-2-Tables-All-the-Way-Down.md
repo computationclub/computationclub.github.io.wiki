@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-01-25/group.jpg)
+
 Tuzz does a rubric with no small amount of panache, in the face of a
 torrent of interruptions and other varieties of unprofessionalism.
 
@@ -87,6 +89,8 @@ structures for you!
 So this is comparable to the Scottish Language's prototypes, to which
 the book refers so we're allowed to.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-01-25/paul-standing.jpg)
+
 Mudge: presumably there is some underlying metatable that implements the
 default behaviour for all the things the metatable controls; it's a bit
 frustrating that you can't get access to it. What can you do?
@@ -131,6 +135,8 @@ can't call it directly on a table [we verify this]
 Maciej: are they trying to segregate data and behaviour maybe?
 
 ### The `strict_write` example
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-01-25/strict_read.jpg)
 
 Mudge: the reason for the `_private` table here is that you're not
 actually overriding the getter/setter methods, they only get called if
@@ -187,13 +193,19 @@ Next step: we're really baffled by the `self.__index = self` thing. So
 it's like... using itself as a backup lookup target for lookups on...
 itself? What's the point?
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-01-25/villainous-metatable.jpg)
+
 Mudge: [tries some pointing]
 
 Tom: OHH - is it because it's, like, jumping over `obj` and [I got
 wholly lost at this point - @tomstuart please can you write that thing
 wot you said?]
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-01-25/paul-driving.jpg)
+
 Mudge does an excellent live coding and we work it out!
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-01-25/splitscreen.jpg)
 
 So, they've got:
 
@@ -368,3 +380,9 @@ lang? Okeydoke.
 Next organiser: Axel volunteers! Thanks Axel!
 
 Thanks also to Rich for organising and driving the screen, Tuzz for opening and closing remarks under almost impossible duress, and everyone else for turning up and saying excellent words in a perceptive order.
+
+## Post-meeting Bonus Oddity
+
+Elena showed us how loading the _exact same Lua file_ using either `dofile` or `lua -l` reversed the order that the keys and values of a table were printed. We were suitably aghast:
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-01-25/print_table-oddity.jpg)
