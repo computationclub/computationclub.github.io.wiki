@@ -34,6 +34,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 
 * [[Lua, Day 1: The Call to Adventure|7ML7W Lua Day 1 The Call to Adventure]]
 * [[Lua, Day 2: Tables All the Way Down|7ML7W Lua Day 2 Tables All the Way Down]]
+* [[Lua, Day 3|7ML7W-Lua-Day-3]]
 
 ### Types and Programming Languages
 
