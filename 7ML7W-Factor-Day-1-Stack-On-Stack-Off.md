@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-02-20/group.jpg)
+
 Present: a bunch of people, plus one gale howling at the rafters.
 
 **Leo**: We're perfectly safe.
@@ -38,6 +40,8 @@ like tutorials and wotnot.
 
 ## Stack-based programming then
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-02-20/stax.jpg)
+
 Okay, so it's backwards, what's good about that?
 
 **Murray**: I assume the parser for this is like, *really* simple.
@@ -77,6 +81,8 @@ Some discussion of `print` vs `.` ensues. `.` They both pop something
 off the stack and print it - `.` handles non-string values.
 
 ## Sequences
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-02-20/focus.jpg)
 
 **Murray**: It's weird that you get special syntax for lists but not
 maps. Like, aren't maps as important?
@@ -200,6 +206,8 @@ We conclude that the names are bad.
 
 ## The Exercises then
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-02-20/mobbing.jpg)
+
 ### Easy
 
 1) How do you do 3^2 + 4^2?
@@ -304,6 +312,8 @@ IN: scratchpad 12345 number>string [ 1string string>number ] each
 [I'm not sure where `number>string` comes from here, it errors on my
 Listener.]
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-02-20/emoji.jpg)
+
 At this point we start emoji-ing using byte conversions.
 
 [some really deep unicode plane chat censored because c'mon]
@@ -336,6 +346,8 @@ the stack? Maybe?
 
 [IT GETS HIGH-MINDED AGAIN AS WE TRY TO RUN ARBITRARILY-MANY TETRISES
 USING MAP]
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-02-20/tetris_mania.jpg)
 
 [WINDOWS FLY EVERYWHERE, FACTOR CRASHES]
 
