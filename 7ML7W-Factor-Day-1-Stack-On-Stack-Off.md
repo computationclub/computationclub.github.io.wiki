@@ -47,7 +47,7 @@ What about quoting with `[ ... ]` though? Are those functions?
 
 **Murray**: So I thought `]` might be a function, based on some poking I
 did into the documentation syntax, which is a completely separate thing,
-and had some special `call()` (?) function. That's as far as I got
+and had some [special `call(` function](https://docs.factorcode.org/content/word-call(,syntax.html). That's as far as I got
 though.
 
 TODO: investigate this, computation club!
