@@ -1,4 +1,8 @@
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-06/leo-wine.jpg)
+
 Muffled introductions take place, muffled due to the presence of extremely tasty bread being extremely thoroughly consumed. Thanks Charlie!
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-06/group.jpg)
 
 ## What do we want to talk about?
 
@@ -23,6 +27,8 @@ These takes the form
     : word-name stack-effect implementation ;
 
 **Tom:** Why do these things need to declare arity, when quotations don't?  Quotations are pretty much anonymous functions, so what's the deal?
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-06/add-42.jpg)
 
 Our example is adding 42 to the nearest value on the stack
 
@@ -52,6 +58,8 @@ But it is checking arity:
     inferred ( x -- x )
     declared ( x y -- z )
     :errors - show 1 compiler errors
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-06/add-42-help.jpg)
 
 **James A:** in the GUI app at least you can define a word and its documentation from the stack effect is dynamically added to the system's live docs, which is nice
 
@@ -120,6 +128,8 @@ Mumbles of "boo, sellout" (aimed at factor, not Mark, to be clear)
 Some `$FACTOR_ROOTS` discussion. Is it like `$GOPATH` or is it more like the java classpath? It's probably more like the latter, particularly given factor's JVM heritage. James A has already set his up.
 
 **Mudge:** so there's lots of examples, and they're all intentionally broken, hurrah.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-06/greeting.jpg)
 
 We tackle writing a greeter vocabulary - despite our `$FACTOR_ROOTS` we get an error referring to `swap`, because in standalone files we don't get everything loaded for us by default, just a massive unhelpful stacktrace. So we need our program to be:
 
@@ -215,6 +225,8 @@ Googling doesn't help. Is this a totally ungooglable language?
 
 **James A:** So much R stuff comes up. Which is ironic, as R is itself totally ungooglable.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-06/deploy.jpg)
+
 [We work it out - you do it at the repl probably, or in your own build program. I miss the correct incantation.]
 
 [10 minutes pass]
@@ -258,3 +270,7 @@ After ~10 minutes of mobbing the solution to numberguess an actual angry mob tur
 Charlie volunteers to organise the next meeting! Thanks Charlie.
 
 At this we run off because we've run over. Some delayed retrospective action's going on in the book channel on slack, which might get transcribed here later.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-06/tom-rolling.jpg)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-06/fish-eye-cheers.jpg)
