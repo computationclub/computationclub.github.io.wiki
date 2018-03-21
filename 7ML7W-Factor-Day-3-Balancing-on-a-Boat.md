@@ -1,12 +1,12 @@
 After some eleventh hour logistical changes, we all gathered in the [Altmetric](https://www.altmetric.com) office with poorly poured drinks, some topic-appropriate Stax® and more than one loaf of bread per attendee.
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-20/charlie-stax.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-20/tuzz-bread.jpg)
 
 We decided to follow [@h-lame]'s suggested meeting plan and kicked things off by looking at Factor's object system.
 
-## Tuples
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-20/charlie-stax.jpg)
 
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-20/tuzz-bread.jpg)
+## Tuples
 
 ```factor
 TUPLE: cart-item name price quantity ;
