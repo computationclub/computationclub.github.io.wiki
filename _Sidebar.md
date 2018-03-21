@@ -20,6 +20,7 @@
   * [[Lua, Day 3|7ML7W Lua Day 3]]
   * [[Factor, Day 1: Stack On, Stack Off|7ML7W Factor Day 1 Stack On Stack Off]]
   * [[Factor, Day 2: Painting the Fence|7ML7W Factor Day 2 Painting the Fence]]
+  * [[Factor, Day 3: Balancing on a Boat|7ML7W Factor Day 3 Balancing on a Boat]]
 * Types and Programming Languages
   * [[Chapter 1: Introduction|Types and Programming Languages Chapter 1 Introduction]]
   * [[Chapter 2: Mathematical Preliminaries|Types and Programming Languages Chapter 2 Mathematical Preliminaries]]
