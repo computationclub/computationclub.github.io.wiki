@@ -230,8 +230,74 @@ IN: scratchpad 100 [1,b] [ fizzbuzz ] map
 
 Huzzah!
 
-* The book's "concatenative" version with `mult?` and `when-mult`
-* Thoughts on Factor and the book so far
+### The book's implementation
+
+Satisfied that we'd come up a slightly more idiomatic solution together, we decided to review the book's recommended implementation:
+
+```factor
+: mult? ( x/str n -- ? ) over number? [ mod 0 = ] [ 2drop f ] if ;
+
+: when-mult ( x/str n str -- x/str ) pick [ mult? ] 2dip ? ;
+
+: fizz     ( x/str -- x/str )  3 "Fizz"     when-mult ;
+: buzz     ( x/str -- x/str )  5 "Buzz"     when-mult ;
+: fizzbuzz ( x/str -- x/str ) 15 "FizzBuzz" when-mult ;
+
+: fizzbuzz-pipeline ( x -- str ) fizzbuzz fizz buzz present ;
+```
+
+We were pleasantly surprised the separate words for `fizz` and `buzz` but had to stare at the definitions of `mult?` and `when-mult` for a long time to understand what was happening. While `mult?` seemed straightforward enough (returning whether or not the penultimate thing on the stack was a multiple of the last thing on the stack), `when-mult` baffled us at first.
+
+Taking it one step at a time, given a stack with the following:
+
+```factor
+1
+3
+"Fizz"
+```
+
+The call to `pick` copies acts like `over` but copies the _third_ (rather than the _second_) thing on the stack, giving us:
+
+```factor
+1
+3
+"Fizz"
+1
+```
+
+The confusing call to `[ mult? ] 2dip` then effectively stashes the top two things on the stack:
+
+```factor
+1
+3
+```
+
+Then calls `mult?` to see if 1 is a multiple of 3 (it is not):
+
+```factor
+f
+```
+
+It then restores the two stashed values:
+
+```factor
+f
+"Fizz"
+1
+```
+
+And then interprets the whole stack as a ternary expression with `?` (think `f ? "Fizz" : 1`), giving us what we want:
+
+```factor
+1
+```
+
+If the number _had_ been divisible by 3, we would have instead returned `"Fizz"`.
+
+Understanding but still a little wary we skipped the exercises and decided to move on to cover the chapter's discussion of Factor's strengths and weaknesses.
+
+## Factor, then
+
 * Retrospective
 * Thanks
 
