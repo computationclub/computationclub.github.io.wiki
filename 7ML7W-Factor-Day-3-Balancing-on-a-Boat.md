@@ -47,12 +47,104 @@ T{ cart-item f f 5.99 f }
 
 Happy that all of this made sense, we decided to skip the rather involved checkout example in the chapter and get right to the fun bit: implementing [FizzBuzz](http://wiki.c2.com/?FizzBuzzTest) in Factor.
 
-* FizzBuzz
-  * Naïve implementation:
-    * Returning a number directly
-    * Returning "Fizz" with `when`
-    * Returning "Buzz" with `if`
-    * Returning "FizzBuzz" with a nested `if` and `when`
+## FizzBuzz
+
+We decided to uphold the club's longheld tradition of test-driving our first implementation of FizzBuzz and did the required `.factor-roots` shenanigans so that we could write unit tests.
+
+We decided to design our solution as a word `fizzbuzz` which, given a number, returns either "Fizz", "Buzz", "FizzBuzz" or the original number as specified in the original problem.
+
+We began with the simplest test case:
+
+```factor
+USING: tools.test example.fizzbuzz ;
+IN: example.fizzbuzz.tests
+
+{ 1 } [ 1 fizzbuzz ] unit-test
+```
+
+And wrote just enough code to make the test pass:
+
+```factor
+USING: kernel ;
+IN: example.fizzbuzz
+
+: fizzbuzz ( number -- result ) 1 ;
+```
+
+*But lo!* This not work because Factor (correctly) picked us up on the fact that the stack effect of `fizzbuzz` is meant to consume the number on the stack and it does not. Nae bother, we quickly fixed this:
+
+```factor
+USING: kernel ;
+IN: example.fizzbuzz
+: fizzbuzz ( number -- result ) drop 1 ;
+```
+
+*Success!*
+
+Onto the next test case:
+
+```factor
+{ "Fizz" } [ 3 fizzbuzz ] unit-test
+```
+
+To make this work, we introduced our first conditional, a `when`, which would switch based on whether `number` mod 3 is 0 or not:
+
+```factor
+: fizzbuzz ( number -- result ) dup 3 mod 0 = [ drop "Fizz" ] when ;
+```
+
+Note that we have do some stack manipulation here:
+
+1. We need to `dup` the `number` as `mod` will _consume_ it and we need to keep a copy around in case we need to return it;
+2. Because we have the extra copy of `number`, we need to explicitly `drop` it if we're returning `"Fizz"`
+
+Next up: Buzz!
+
+```factor
+{ "Buzz" } [ 5 fizzbuzz ] unit-test
+```
+
+Now we can expand our `when` into an `if` using the same technique:
+
+```factor
+: fizzbuzz ( number -- result )
+  dup 3 mod 0 =
+  [ drop "Fizz" ]
+  [
+    dup 5 mod 0 =
+    [ drop "Buzz" ]
+    when
+  ]
+  if ;
+```
+
+Finally, FizzBuzz!
+
+```factor
+{ "FizzBuzz" } [ 15 fizzbuzz ] unit-test
+```
+
+Heck, let's nest some more conditionals!
+
+```factor
+: fizzbuzz ( number -- result )
+  dup 15 mod 0 =
+  [ drop "FizzBuzz" ]
+  [
+    dup 3 mod 0 =
+    [ drop "Fizz" ]
+    [
+      dup 5 mod 0 =
+      [ drop "Buzz" ]
+      when
+    ]
+    if
+  ]
+  if ;
+```
+
+Success!
+
   * "Concatenative" version aka ChrizzTuzz
     * Defining a pipeline of words that consume a `str` and a `number` and leave a `str`
     * Defining `fizz`
