@@ -8,9 +8,9 @@ We decided to follow [@h-lame]'s suggested meeting plan and kicked things off by
 TUPLE: cart-item name price quantity ;
 ```
 
-Upon our first encounter with tuples, we had a brief discussion of the concept of "tuples" in other languages such as [Python tuples](https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences) where it typically describes a positional data structure: that is, a data structure without named "fields" but with elements identified only by their position. Factor's "tuples" seemed much closer to records like those [we saw in TAPL](https://github.com/computationclub/computationclub.github.io/wiki/Types-and-Programming-Languages-Chapter-11-Simple-Extensions) or [`Struct` in Ruby](http://ruby-doc.org/core-2.2.0/Struct.html). We heard rumour that this was similar to [Common Lisp's Object System](https://en.wikipedia.org/wiki/Common_Lisp_Object_System) but no-one knew if this was true or not.
+Upon our first encounter with tuples, we had a brief discussion of the concept of "tuples" in other languages such as [Python](https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences) where it typically describes a positional data structure: that is, a data structure without named fields but with elements identified only by their position. Factor's "tuples" seemed much closer to records like [those we saw in TAPL](https://github.com/computationclub/computationclub.github.io/wiki/Types-and-Programming-Languages-Chapter-11-Simple-Extensions) or [`Struct`s in Ruby](http://ruby-doc.org/core-2.2.0/Struct.html). We heard rumour that this may be similar to [Common Lisp's Object System](https://en.wikipedia.org/wiki/Common_Lisp_Object_System) but no-one knew for sure whether this was true or not.
 
-Those of us who had attempted to follow along with the code samples in the chapter remarked that the code does not work out of the box and requires some extra shenanigans with vocabularies. In particular, we discussed how the curious accessor syntax for fields (e.g. `>>foo` for writing and `foo>>` for reading) are only available if we `USE` the `accessors` vocabulary. What's more, this hints at vocabularies being able to generate words dynamically: previously, we'd thought of vocabularies as static collections of words much like a module or a library but `accessors` will automatically generate words based on our declared tuple types.
+Those of us who had attempted to follow along with the code samples in the chapter remarked that the code does not work out of the box and requires some extra shenanigans with vocabularies. In particular, we discussed how the curious accessor syntax for fields (e.g. `>>foo` for writing and `foo>>` for reading) are only available if we `USE` the [`accessors` vocabulary](http://docs.factorcode.org:8080/content/vocab-accessors.html). What's more, this hints at vocabularies being able to generate words dynamically: previously, we'd thought of vocabularies as static collections of words much like a module or a library but `accessors` will automatically generate words based on our declared tuple types.
 
 We breezed through the three ways of constructing a tuple:
 
@@ -34,7 +34,7 @@ IN: scratchpad "Alice" 5.99 300 cart-item boa
 T{ cart-item f "Alice" 5.99 300 }
 ```
 
-(We discussed the order of arguments here: `boa` stands for "by order of arguments" so it was curious that `cart-item` is the _last_ on the stack. We convinced ourselves this made sense because the last argument is really the _top_ of the stack but then that means that the other arguments on the stack are in _reverse_ order. We tried not to think about this too much.)
+(We discussed the order of arguments here: `boa` stands for "by order of arguments" so it was curious that `cart-item` is the _last_ on the stack. We convinced ourselves this made sense because the last argument is really the _top_ of the stack but then that means the other arguments on the stack are in _reverse_ order. We tried not to think about this too much.)
 
 * the `T{ }` syntax for initializing tuples with specific, named fields populated (much like [Python's keyword arguments](https://docs.python.org/2/tutorial/controlflow.html#keyword-arguments))
 
@@ -49,11 +49,11 @@ Happy that all of this made sense, we decided to skip the rather involved checko
 
 ## FizzBuzz
 
-We decided to uphold the club's longheld tradition of test-driving everything so we did the required `.factor-roots` shenanigans so that we could attempt our first implementation of FizzBuzz.
+We decided to uphold the club's longheld tradition of test-driving everything so we engaged in [the required `.factor-roots` hijinks](http://docs.factorcode.org:8080/content/article-.factor-roots.html) so we could attempt our first implementation of FizzBuzz.
 
 ### A naïve implementation
 
-We decided to design our solution as a word `fizzbuzz` which, given a number, returns either "Fizz", "Buzz", "FizzBuzz" or the original number as specified in the original problem.
+We decided to design our solution as a word `fizzbuzz` which, given a number, returns either `"Fizz"`, `"Buzz"`, `"FizzBuzz"` or the original number as specified in the original problem.
 
 We began with the simplest test case:
 
@@ -89,13 +89,15 @@ Onto the next test case:
 { "Fizz" } [ 3 fizzbuzz ] unit-test
 ```
 
-To make this work, we introduced our first conditional, a `when`, which would switch based on whether `number` mod 3 is 0 or not:
+To make this work, we introduced our first conditional--a `when`--which would switch based on whether `number` is divisible by 3 or not by using [`mod`](http://docs.factorcode.org:8080/content/word-mod,math.html) and comparing the result with 0:
 
 ```factor
+USE: math
+
 : fizzbuzz ( number -- result ) dup 3 mod 0 = [ drop "Fizz" ] when ;
 ```
 
-Note that we have do some stack manipulation here:
+Note we have do some stack manipulation here:
 
 1. We need to `dup` the `number` as `mod` will _consume_ it and we need to keep a copy around in case we need to return it;
 2. Because we have the extra copy of `number`, we need to explicitly `drop` it if we're returning `"Fizz"`
@@ -158,9 +160,9 @@ IN: scratchpad 100 [1,b] [ fizzbuzz ] map
 
 ### ChrizzTuzz
 
-That's all well and good but didn't seem very idiomatic or, shall we say, _concatenative_. We wondered if there might be a way to re*factor* our code when [@tuzz] suggested that we break our solution up into words that consume a `str` and a `number` on the stack and leave a mutated `str`: this would let us incrementally append either `"Fizz"`, `"Buzz"` or the number itself (meaning we could skip the conditional for 15 altogether). We hereafter referred to this angle of attack as "ChrizzTuzz".
+That was all well and good but didn't seem very idiomatic or, shall we say, _concatenative_. We wondered if there might be a way to re*factor* our code when [@tuzz] suggested that we break our solution up into words that consume a `str` and a `number` on the stack and leave a mutated `str`: this would let us incrementally append either `"Fizz"`, `"Buzz"` or the number itself (meaning we could skip the conditional for 15 altogether). We hereafter referred to this angle of attack as "ChrizzTuzz".
 
-We first modified our tests to check for string values (thereby quelling previous complaints that our `fizzbuzz` returned both numbers and strings):
+We first modified our tests to check for string values (thereby quelling previous complaints from our resident type pedants that our previous implementation could return either a number or a string):
 
 ```factor
 { "1" } [ 1 fizzbuzz ] unit-test
@@ -176,7 +178,7 @@ Then we began by declaring a new word for `fizz`:
 : fizz ( str number -- str ) 3 mod 0 = [ "Fizz" append ] when ;
 ```
 
-This takes a `str` and a `number`, checks if the number is divisible by 3 (thereby consuming `number`) and appends the string `"Fizz"` if so. If not, it doesn't nothing, leaving only the original `str`.
+This takes a `str` and a `number`, checks if the number is divisible by 3 (thereby consuming `number`) and appends the string `"Fizz"` if so. If not, it does nothing, leaving only the original `str`.
 
 Next, `buzz`:
 
@@ -189,6 +191,8 @@ Similar to `fizz`, except checking if `number` is divisible by 5 and appending `
 Then a tricky one, our word for numbers that are neither divisible by 3 nor 5:
 
 ```factor
+USE: math.parser
+
 : neither ( str number -- str )
     swap dup empty? [ drop number>string ] [ nip ] if ;
 ```
@@ -210,14 +214,14 @@ number
 number
 ```
 
-Given that we now have a string `str` and a number `number` we can call our `fizz` word which will consume both and leave the following on the stack:
+Given that we now have a string `str` and a number `number`, we can call our `fizz` word which will consume both and leave the following on the stack:
 
 ```
 number
 str
 ```
 
-We then copy `number` with `over` _again_ and call `buzz`, lather, rinse, repeat with `neither` leaving us with the `number` and final `str`. We simply `nip` the now-redundant `number` off the stack and we have our result!
+We then copy `number` with `over` _again_ and call `buzz`; lather, rinse and repeat with `neither` leaving us with the `number` and final `str`. We simply `nip` the now-redundant `number` off the stack and we have our result!
 
 Does it work?
 
@@ -232,7 +236,7 @@ Huzzah!
 
 ### The book's implementation
 
-Satisfied that we'd come up a slightly more idiomatic solution together, we decided to review the book's recommended implementation:
+Satisfied that we'd come up a slightly more idiomatic solution together, we decided to review the book's implementation:
 
 ```factor
 : mult? ( x/str n -- ? ) over number? [ mod 0 = ] [ 2drop f ] if ;
@@ -246,9 +250,15 @@ Satisfied that we'd come up a slightly more idiomatic solution together, we deci
 : fizzbuzz-pipeline ( x -- str ) fizzbuzz fizz buzz present ;
 ```
 
-We were pleasantly surprised by the separate words for `fizz` and `buzz` but had to stare at the definitions of `mult?` and `when-mult` for a long time to understand what was happening. While `mult?` seemed straightforward enough (returning whether or not the penultimate thing on the stack was a multiple of the last thing on the stack), `when-mult` baffled us at first.
+We were pleasantly surprised to also see separate words for `fizz` and `buzz` but had to stare at the definitions of `mult?` and `when-mult` for a long time to understand what was happening.
 
-Taking it one step at a time, given a stack with the following:
+While `mult?` seemed straightforward enough (returning whether or not the penultimate thing on the stack was a multiple of the last thing on the stack), `when-mult` baffled us at first.
+
+```factor
+: when-mult ( x/str n str -- x/str ) pick [ mult? ] 2dip ? ;
+```
+
+We decided to walk through it one step at a time, starting with the following stack:
 
 ```factor
 1
@@ -256,7 +266,7 @@ Taking it one step at a time, given a stack with the following:
 "Fizz"
 ```
 
-The call to `pick` copies acts like `over` but copies the _third_ (rather than the _second_) thing on the stack, giving us:
+The call to `pick` acts like `over` but copies the _third_ (rather than the _second_) thing on the stack, giving us:
 
 ```factor
 1
@@ -272,13 +282,13 @@ The confusing call to `[ mult? ] 2dip` then effectively stashes the top two thin
 3
 ```
 
-Then calls `mult?` to see if 1 is a multiple of 3 (it is not):
+It then calls `mult?` to see if 1 is a multiple of 3 (it is not):
 
 ```factor
 f
 ```
 
-It then restores the two stashed values:
+It then restores the two previously-stashed values:
 
 ```factor
 f
@@ -286,7 +296,7 @@ f
 1
 ```
 
-And then interprets the whole stack as a ternary expression with `?` (think `f ? "Fizz" : 1`), giving us what we want:
+Then it interprets the whole stack as a ternary expression with `?` (think `f ? "Fizz" : 1`), giving us what we want:
 
 ```factor
 1
@@ -298,7 +308,9 @@ Understanding but still a little wary we skipped the exercises and decided to mo
 
 ## Factor, then
 
-It's fair to say that the reaction to Factor in the club has been... mixed. Channelling [Dan McKinley](http://mcfunley.com/choose-boring-technology) a little, we discussed whether Factor had spent a few too many "innovation tokens" by having so many unfamiliar things in the language. Some of us found the unfamiliar nature of Factor precisely why it was so enjoyable to play with and we wondered whether [Forth](https://en.wikipedia.org/wiki/Forth_(programming_language)) would have been a better introduction to concatenative programming.
+It's fair to say that the reaction to Factor in the club has been... mixed.
+
+Channelling [Dan McKinley](http://mcfunley.com/choose-boring-technology) a little, we discussed whether Factor had spent a few too many "innovation tokens" by having so many unfamiliar things in the language. Some of us found the unfamiliar nature of Factor precisely why it was so enjoyable to play with and we wondered whether [Forth](https://en.wikipedia.org/wiki/Forth_(programming_language)) would have been a better introduction to concatenative programming.
 
 ## Retrospective
 
