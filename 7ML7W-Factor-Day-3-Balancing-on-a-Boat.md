@@ -155,3 +155,5 @@ Success!
 * Thoughts on Factor and the book so far
 * Retrospective
 * Thanks
+
+  [@h-lame]: https://github.com/h-lame
