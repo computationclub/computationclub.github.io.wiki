@@ -298,8 +298,22 @@ Understanding but still a little wary we skipped the exercises and decided to mo
 
 ## Factor, then
 
-* Retrospective
-* Thanks
+It's fair to say that the reaction to Factor in the club has been... mixed. Channelling [Dan McKinley](http://mcfunley.com/choose-boring-technology) a little, we discussed whether Factor had spent a few too many "innovation tokens" by having so many unfamiliar things in the language. Some of us found the unfamiliar nature of Factor precisely why it was so enjoyable to play with and we wondered whether [Forth](https://en.wikipedia.org/wiki/Forth_(programming_language)) would have been a better introduction to concatenative programming.
+
+## Retrospective
+
+With the Factor part of the book done, we reflected on how the book is going so far. 
+
+* We agreed that this meeting went well thanks to [@h-lame]'s suggested plan of skipping large sections of the chapter and all the exercises but focussing mostly on FizzBuzz
+* We were initially dismissive of the checkout example in this chapter but a good point was made that it may have been a gentler introduction into a true, concatenative style of programming which we missed by jumping straight into FizzBuzz
+* We posited that we may have been spoilt by how thoroughly thought-out our previous club texts have been (with so many of them being textbooks and course material) and that we may need to go off-book more in future chapters to get the most out of the topics
+* [@tomstuart] kindly agreed to organise the next meeting including picking a new day for us to meet for the next language: Elm
+
+## Thanks
+
+Huge thanks to [@charlieegan3] for organising the meeting (particularly with the late venue change) and to all those who brought bread, dips and snacks.
 
   [@h-lame]: https://github.com/h-lame
   [@tuzz]: https://github.com/tuzz
+  [@charlieegan3]: https://github.com/charlieegan3
+  [@tomstuart]: https://github.com/tomstuart
