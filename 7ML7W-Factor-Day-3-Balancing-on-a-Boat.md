@@ -49,7 +49,9 @@ Happy that all of this made sense, we decided to skip the rather involved checko
 
 ## FizzBuzz
 
-We decided to uphold the club's longheld tradition of test-driving our first implementation of FizzBuzz and did the required `.factor-roots` shenanigans so that we could write unit tests.
+We decided to uphold the club's longheld tradition of test-driving everything so we did the required `.factor-roots` shenanigans so that we could attempt our first implementation of FizzBuzz.
+
+### A naïve implementation
 
 We decided to design our solution as a word `fizzbuzz` which, given a number, returns either "Fizz", "Buzz", "FizzBuzz" or the original number as specified in the original problem.
 
@@ -153,6 +155,8 @@ IN: scratchpad 100 [1,b] [ fizzbuzz ] map
 ```
 
 🎉
+
+### ChrizzTuzz
 
 That's all well and good but didn't seem very idiomatic or, shall we say, _concatenative_. We wondered if there might be a way to re*factor* our code when [@tuzz] suggested that we break our solution up into words that consume a `str` and a `number` on the stack and leave a mutated `str`: this would let us incrementally append either `"Fizz"`, `"Buzz"` or the number itself (meaning we could skip the conditional for 15 altogether). We hereafter referred to this angle of attack as "ChrizzTuzz".
 
