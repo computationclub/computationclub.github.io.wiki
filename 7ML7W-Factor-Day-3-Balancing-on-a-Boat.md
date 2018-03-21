@@ -246,7 +246,7 @@ Satisfied that we'd come up a slightly more idiomatic solution together, we deci
 : fizzbuzz-pipeline ( x -- str ) fizzbuzz fizz buzz present ;
 ```
 
-We were pleasantly surprised the separate words for `fizz` and `buzz` but had to stare at the definitions of `mult?` and `when-mult` for a long time to understand what was happening. While `mult?` seemed straightforward enough (returning whether or not the penultimate thing on the stack was a multiple of the last thing on the stack), `when-mult` baffled us at first.
+We were pleasantly surprised by the separate words for `fizz` and `buzz` but had to stare at the definitions of `mult?` and `when-mult` for a long time to understand what was happening. While `mult?` seemed straightforward enough (returning whether or not the penultimate thing on the stack was a multiple of the last thing on the stack), `when-mult` baffled us at first.
 
 Taking it one step at a time, given a stack with the following:
 
