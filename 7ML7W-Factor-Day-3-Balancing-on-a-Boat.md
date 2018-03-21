@@ -154,15 +154,82 @@ IN: scratchpad 100 [1,b] [ fizzbuzz ] map
 
 🎉
 
-  * "Concatenative" version aka ChrizzTuzz
-    * Defining a pipeline of words that consume a `str` and a `number` and leave a `str`
-    * Defining `fizz`
-    * Defining `buzz`
-    * Defining `neither`
-    * Pipelining them all together
-  * The book's "concatenative" version with `mult?` and `when-mult`
+That's all well and good but didn't seem very idiomatic or, shall we say, _concatenative_. We wondered if there might be a way to re*factor* our code when [@tuzz] suggested that we break our solution up into words that consume a `str` and a `number` on the stack and leave a mutated `str`: this would let us incrementally append either `"Fizz"`, `"Buzz"` or the number itself (meaning we could skip the conditional for 15 altogether). We hereafter referred to this angle of attack as "ChrizzTuzz".
+
+We first modified our tests to check for string values (thereby quelling previous complaints that our `fizzbuzz` returned both numbers and strings):
+
+```factor
+{ "1" } [ 1 fizzbuzz ] unit-test
+{ "2" } [ 2 fizzbuzz ] unit-test
+{ "Fizz" } [ 3 fizzbuzz ] unit-test
+{ "Buzz" } [ 5 fizzbuzz ] unit-test
+{ "FizzBuzz" } [ 15 fizzbuzz ] unit-test
+```
+
+Then we began by declaring a new word for `fizz`:
+
+```factor
+: fizz ( str number -- str ) 3 mod 0 = [ "Fizz" append ] when ;
+```
+
+This takes a `str` and a `number`, checks if the number is divisible by 3 (thereby consuming `number`) and appends the string `"Fizz"` if so. If not, it doesn't nothing, leaving only the original `str`.
+
+Next, `buzz`:
+
+```factor
+: buzz ( str number -- str ) 5 mod 0 = [ "Buzz" append ] when ;
+```
+
+Similar to `fizz`, except checking if `number` is divisible by 5 and appending `"Buzz"` if so.
+
+Then a tricky one, our word for numbers that are neither divisible by 3 nor 5:
+
+```factor
+: neither ( str number -- str )
+    swap dup empty? [ drop number>string ] [ nip ] if ;
+```
+
+This does some stack shenanigans to first put the `str` on top of the stack, take a copy of it with `dup` and then check if it is `empty?` (consuming the copied string); if so, it drops the original `str` from the top of the stack and converts `number` into a string. If it's not `empty?`, `nip` the number from the stack, leaving only the `str`.
+
+Now we can glue them all together in `fizzbuzz`:
+
+```factor
+: fizzbuzz ( number -- result )
+    "" over fizz over buzz over neither nip ;
+```
+
+This starts us off by pushing an empty string onto the stack in front of the given `number` then copies the `number` with `over` giving us a stack like so:
+
+```
+number
+""
+number
+```
+
+Given that we now have a string `str` and a number `number` we can call our `fizz` word which will consume both and leave the following on the stack:
+
+```
+number
+str
+```
+
+We then copy `number` with `over` _again_ and call `buzz`, lather, rinse, repeat with `neither` leaving us with the `number` and final `str`. We simply `nip` the now-redundant `number` off the stack and we have our result!
+
+Does it work?
+
+```factor
+IN: scratchpad 100 [1,b] [ fizzbuzz ] map
+
+--- Data stack:
+{ "1" "2" "Fizz" "4" "Buzz" "Fizz" "7" "8" "Fizz" "Buzz" "11"...
+```
+
+Huzzah!
+
+* The book's "concatenative" version with `mult?` and `when-mult`
 * Thoughts on Factor and the book so far
 * Retrospective
 * Thanks
 
   [@h-lame]: https://github.com/h-lame
+  [@tuzz]: https://github.com/tuzz
