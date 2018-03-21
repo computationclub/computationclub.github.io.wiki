@@ -1,8 +1,12 @@
 After some eleventh hour logistical changes, we all gathered in the [Altmetric](https://www.altmetric.com) office with poorly poured drinks, some topic-appropriate Stax® and more than one loaf of bread per attendee.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-20/charlie-stax.jpg)
+
 We decided to follow [@h-lame]'s suggested meeting plan and kicked things off by looking at Factor's object system.
 
 ## Tuples
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-20/tuzz-bread.jpg)
 
 ```factor
 TUPLE: cart-item name price quantity ;
@@ -49,9 +53,13 @@ Happy that all of this made sense, we decided to skip the rather involved checko
 
 ## FizzBuzz
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-20/group.jpg)
+
 We decided to uphold the club's longheld tradition of test-driving everything so we engaged in [the required `.factor-roots` hijinks](http://docs.factorcode.org:8080/content/article-.factor-roots.html) so we could attempt our first implementation of FizzBuzz.
 
 ### A naïve implementation
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-03-20/mudge-driving.jpg)
 
 We decided to design our solution as a word `fizzbuzz` which, given a number, returns either `"Fizz"`, `"Buzz"`, `"FizzBuzz"` or the original number as specified in the original problem.
 
