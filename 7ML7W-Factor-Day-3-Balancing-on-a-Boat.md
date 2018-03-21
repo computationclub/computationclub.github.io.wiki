@@ -19,5 +19,6 @@
     * Defining `neither`
     * Pipelining them all together
   * The book's "concatenative" version with `mult?` and `when-mult`
-* Thoughts on Factor
+* Thoughts on Factor and the book so far
 * Retrospective
+* Thanks
