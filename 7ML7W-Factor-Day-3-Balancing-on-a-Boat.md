@@ -71,7 +71,7 @@ IN: example.fizzbuzz
 : fizzbuzz ( number -- result ) 1 ;
 ```
 
-*But lo!* This not work because Factor (correctly) picked us up on the fact that the stack effect of `fizzbuzz` is meant to consume the number on the stack and it does not. Nae bother, we quickly fixed this:
+*But lo!* This did not work because Factor (correctly) picked us up on the fact that the stack effect of `fizzbuzz` is meant to consume the number on the stack and it does not. Nae bother, we quickly fixed this:
 
 ```factor
 USING: kernel ;
