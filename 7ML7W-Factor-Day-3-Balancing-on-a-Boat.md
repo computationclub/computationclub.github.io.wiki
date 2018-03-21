@@ -1,6 +1,6 @@
-After some eleventh hour logistical changes, we all gathered in the Altmetric office with poorly poured drinks, some topic-appropriate Snax® and more than one loaf of bread per attendee.
+After some eleventh hour logistical changes, we all gathered in the [Altmetric](https://www.altmetric.com) office with poorly poured drinks, some topic-appropriate Stax® and more than one loaf of bread per attendee.
 
-We decided to follow [@h-lame]'s suggested meeting plan and kicked off by looking at Factor's object system.
+We decided to follow [@h-lame]'s suggested meeting plan and kicked things off by looking at Factor's object system.
 
 ## Tuples
 
