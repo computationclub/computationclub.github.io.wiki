@@ -143,7 +143,16 @@ Heck, let's nest some more conditionals!
   if ;
 ```
 
-Success!
+Success! Let's see if we can complete the full problem with this implementation:
+
+```factor
+IN: scratchpad 100 [1,b] [ fizzbuzz ] map
+
+--- Data stack:
+{ 1 2 "Fizz" 4 "Buzz" "Fizz" 7 8 "Fizz" "Buzz" 11 "Fizz" 13 14...
+```
+
+🎉
 
   * "Concatenative" version aka ChrizzTuzz
     * Defining a pipeline of words that consume a `str` and a `number` and leave a `str`
