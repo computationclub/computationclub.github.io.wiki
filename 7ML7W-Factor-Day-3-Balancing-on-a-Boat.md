@@ -183,6 +183,8 @@ We first modified our tests to check for string values (thereby quelling previou
 Then we began by declaring a new word for `fizz`:
 
 ```factor
+USE: sequences
+
 : fizz ( str number -- str ) 3 mod 0 = [ "Fizz" append ] when ;
 ```
 
