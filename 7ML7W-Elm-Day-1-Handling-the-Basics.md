@@ -203,7 +203,111 @@ It also works if you replace the names:
 Blancmange 2 (Blancmange 3 (Blancmange 4 Flibbertigibbet)) : Repl.Wibble
 ```
 
+### Maybe Records will calm us down
+
+Skipping over the first paragraph of this section, we encountered Elm's record type, much like the one we'd seen in "Types and Programming Languages":
+
+```elm
+{ color = Black, piece = Queen }
+```
+
+While these were pitched as an alternative to explicitly defining algebraic data types as we'd seen previously, [@mudge] wondered whether we could define our own type using a record:
+
+```elm
+> type ChessPiece = { color: Color, piece: Piece }
+-- SYNTAX PROBLEM -------------------------------------------- repl-temp-000.elm
+
+I ran into something unexpected when parsing your code!
+
+2| type ChessPiece = { color: Color, piece: Piece }
+                     ^
+I am looking for one of the following things:
+
+    a constructor for a union type
+    whitespace
+```
+
+Alas, we could not (after the meeting, [@marksweston] discovered that you _can_ do this with [type aliases](http://elm-lang.org/docs/records#record-types)).
+
+We then discussed how to read the fields of a record:
+
+```elm
+> blackQueen = { color = Black, piece = Queen }
+{ color = Black, piece = Queen } : { color : Repl.Color, piece : Repl.Piece }
+> blackQueen.color
+Black : Repl.Color
+```
+
+This was explained as syntactic sugar for the following:
+
+```elm
+> .color blackQueen
+Black : Repl.Color
+```
+
+We were intrigued to see the definition of this scope-level `.color` function:
+
+```elm
+> .color
+<function> : { b | color : a } -> a
+```
+
+We touched on how Haskell has similar behaviour and how that leads to complications when you have multiple records with the same field names but potentially different types of values. This doesn't seem to be an issue in Elm however:
+
+```elm
+> pieceOfString = { length = "as long as you want" }
+{ length = "as long as you want" } : { length : String }
+> yearInDays = { length = 365 }
+{ length = 365 } : { length : number }
+> pieceOfString.length
+"as long as you want" : String
+> yearInDays.length
+365 : number
+```
+
+### Functions
+
+```elm
+> add x y = x + y
+<function> : number -> number -> number
+```
+
+We enjoyed how simple Elm's function declarations are, chortled at a supposedly anonymous function named `anonymousInc` and [@jcoglan] (now driving a REPL on his laptop) demonstrated how the above `add` can be defined in several different but equivalent ways:
+
+```
+> add x = \y -> x + y
+<function> : number -> number -> number
+> add = \x y -> x + y
+<function> : number -> number -> number
+```
+
+We marvelled at Elm's Elixir-like pipe operator:
+
+```elm
+> inc = add 1
+<function> : number -> number
+> 5 |> inc
+6 : number
+```
+
+[@mudge] noted the similarity to [Clojure's threading macros, e.g. `->`](https://clojure.org/guides/threading_macros) and we justified their existence as a more readable way to express heavily nested function calls.
+
+e.g.
+
+```elm
+42 |> a |> b |> c |> d |> e
+```
+
+vs.
+
+```elm
+e(d(c(b(a(42)))))
+```
+
 [@tuzz]: https://github.com/tuzz
 [@tomstuart]: https://github.com/tomstuart
 [@lazyatom]: https://github.com/lazyatom
 [@wjlroe]: https://github.com/wjlroe
+[@mudge]: https://github.com/mudge
+[@marksweston]: https://github.com/marksweston
+[@jcoglan]: https://github.com/jcoglan
