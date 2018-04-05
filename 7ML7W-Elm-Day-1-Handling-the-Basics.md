@@ -52,20 +52,20 @@ e.g. in JavaScript:
 And in Elm:
 
 ```elm
-> 4 + "4"
+> 4 ++ "4"
 -- TYPE MISMATCH --------------------------------------------- repl-temp-000.elm
 
-The right side of (+) is causing a type mismatch.
+The left argument of (++) is causing a type mismatch.
 
-3|   4 + "4"
-         ^^^
-(+) is expecting the right side to be a:
+3|   4 ++ "4"
+     ^
+(++) is expecting the left argument to be a:
+
+    appendable
+
+But the left argument is:
 
     number
-
-But the right side is:
-
-    String
 ```
 
 We discussed the quality of Elm's error messages and how it was an early proponent of good, human-readable error messages (with an obligatory mention of [Rust's](https://blog.rust-lang.org/2016/08/10/Shape-of-errors-to-come.html)).
