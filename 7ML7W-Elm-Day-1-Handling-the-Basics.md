@@ -1,14 +1,24 @@
+* [The way forward](#the-way-forward)
+* [The chapter](#the-chapter)
+  * ["Simple" expressions](#simple-expressions)
+  * [Conditionals](#conditionals)
+  * [In which we get very cross about algebraic data types](#in-which-we-get-very-cross-about-algebraic-data-types)
+  * [Maybe Records will calm us down](#maybe-records-will-calm-us-down)
+  * [Functions](#functions)
+* [Retrospective](#retrospective)
+* [Thanks](#thanks)
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-04-03/bread-slicing.jpg)
 
 After a brief moment of panic involving our traditional club bread knife going missing, we kicked off our first meeting on the third language of our current book: Elm.
 
-### The way forward
+## The way forward
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-04-03/twiglets.jpg)
 
 While tucking into topic-appropriate Twiglets, we began by discussing how we wanted to run the meeting given that we'd had success [previously](https://github.com/computationclub/computationclub.github.io/wiki/7ML7W-Factor-Day-3-Balancing-on-a-Boat) by concentrating on a particular aspect of the chapter rather than going through the whole thing. As we had no particular area on which to concentrate this time around (and as the first day of each language tends to be a more generic "let's get started"), we decided to go through the chapter collectively led by [@tuzz]. Though he wasn't able to attend we kept [@h-lame's notes](https://github.com/h-lame/computationclub/blob/gh-pages/7ml7w/elm/day_1/notes.md) on the chapter close to hand for discussion.
 
-### The chapter
+## The chapter
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-04-03/group.jpg)
 
