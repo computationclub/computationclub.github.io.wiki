@@ -348,6 +348,35 @@ And
 3
 ```
 
+The final topic we covered was the [record subtyping](https://github.com/computationclub/computationclub.github.io/wiki/Types-and-Programming-Languages-Chapter-15-Subtyping-%E2%80%93-Part-1#subtyping-records) used by Elm when inferring types passed to functions:
+
+```elm
+> somePoint = { x = 5, y = 4 }
+{ x = 5, y = 4 } : { x : number, y : number1 }
+> xDist point = abs point.x
+<function> : { a | x : number } -> number
+> xDist somePoint
+5 : number
+> xDist { x = 5, z = 100 }
+5 : number
+> xDist { y = 4 }
+-- TYPE MISMATCH --------------------------------------------- repl-temp-000.elm
+
+The argument to function `xDist` is causing a mismatch.
+
+10|   xDist { y = 4 }
+            ^^^^^^^^^
+Function `xDist` is expecting the argument to be:
+
+    { a | x : ... }
+
+But it is:
+
+    { y : ... }
+```
+
+And with that, we were done!
+
 [@tuzz]: https://github.com/tuzz
 [@tomstuart]: https://github.com/tomstuart
 [@lazyatom]: https://github.com/lazyatom
