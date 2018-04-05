@@ -409,14 +409,14 @@ But it is:
 
 And with that, we were done!
 
-## Retrospective
+## Retrospective
 
 * As may be clear from this write-up, we spent a lot of the time in the meeting being confused and frustrated by the examples given in the book and we wondered whether we should use other source material in future meetings to avoid this;
 * One concern with going off-book more was the increased burden on attendees to prepare whereas we currently rely only on the given chapter;
 * It was agreed that the meeting improved as soon as [@jcoglan] started trying things out in a REPL halfway through the meeting: we should ensure that someone can do this in future meetings from the beginning;
 * We were thankful to [@tomstuart] for having organised the meeting and [@marksweston] kindly volunteered to organise the next.
 
-## Thanks
+## Thanks
 
 Thank you to [@leocassarani] and [Geckoboard](https://www.geckoboard.com/) for hosting the meeting and providing beverages, thanks to [@tomstuart] for organising the meeting, thanks to [@tuzz] for "all the bread" and for leading us through the chapter, to all those who contributed snacks and to [@jcoglan] for driving the REPL.
 
