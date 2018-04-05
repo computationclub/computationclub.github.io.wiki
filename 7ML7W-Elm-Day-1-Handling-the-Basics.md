@@ -12,7 +12,7 @@ While tucking into topic-appropriate Twiglets, we began by discussing how we wan
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-04-03/group.jpg)
 
-The chapter begins by describing Elm as "strongly influenced by the [ML language](https://en.wikipedia.org/wiki/ML_(programming_language)) family" and we wondered what that actually meant: what are the defining characteristics of an ML language? We looked to resident ML-enthusiast [@tomstuart] and contrasted Elm with languages such as Ruby, Perl and even JavaScript which have a more [C-like](https://en.wikipedia.org/wiki/C_(programming_language)) background. We discussed whether characteristics might include a strong type system and abstract data types or whether the focus on preventing run-time errors was somehow key but there was no clear consensus. Anecdotally, we heard about Elm evangelists being particularly proud of having no run-time errors in their production systems.
+The chapter begins by describing Elm as "strongly influenced by the [ML language](https://en.wikipedia.org/wiki/ML_(programming_language)) family" and we wondered what that actually meant: what are the defining characteristics of an ML language? We looked to resident ML-enthusiast [@tomstuart] and contrasted Elm with languages such as Ruby, Perl and even JavaScript which have a more [C-like](https://en.wikipedia.org/wiki/C_(programming_language)) background. We discussed whether characteristics might include algebraic data types and pattern matching or whether the focus on preventing run-time errors was somehow key but there was no clear consensus. Anecdotally, we heard about Elm evangelists being particularly proud of having no run-time errors in their production systems.
 
 We took a brief moment to discuss a problem a lot of us had run into: the book uses Elm 0.15 but the current version of Elm is 0.18. What's worse is that Elm 0.16 introduced some [major changes to the language](https://github.com/elm-lang/elm-platform/blob/master/upgrade-docs/0.16.md) including features covered in detail by the book itself. We decided to stick with the book's use of 0.15 for now but acknowledged this may be problematic in future.
 
@@ -21,6 +21,8 @@ We took a brief moment to discuss a problem a lot of us had run into: the book u
 As we didn't have someone driving a laptop at first, we attempted to use [Try Elm](http://elm-lang.org/try) and [Ellie](https://ellie-app.com/new) as an Elm REPL but, alas, both use a newer version of Elm and don't offer a way to switch versions.
 
 Undetered, we ploughed on with the chapter.
+
+### "Simple" expressions
 
 Our first introduction to Elm is through its REPL and the venerable number 4. The book told us to expect the following:
 
@@ -70,7 +72,136 @@ But the left argument is:
 
 We discussed the quality of Elm's error messages and how it was an early proponent of good, human-readable error messages (with an obligatory mention of [Rust's](https://blog.rust-lang.org/2016/08/10/Shape-of-errors-to-come.html)).
 
+While discussing concatenation, we were introduced to Elm's concept of "type classes" such as `appendable`. We read that concatenation with `++` work on `appendable` data types but this was a little confusing as _different_ `appendable`s cannot be mixed:
+
+```elm
+> "Foo" ++ "bar"
+"Foobar" : String
+
+> [1, 2] ++ [3, 4]
+[1,2,3,4] : List number
+
+> "Foo" ++ [3, 4]
+-- TYPE MISMATCH --------------------------------------------- repl-temp-000.elm
+
+The right side of (++) is causing a type mismatch.
+
+3|   "Foo" ++ [3, 4]
+              ^^^^^^
+(++) is expecting the right side to be a:
+
+    String
+
+But the right side is:
+
+    List number
+```
+
+After getting into quite a mess trying to understand the following code and its utterly baffling type signature (noting that it doesn't work in the REPL), we decided to skip onto Conditionals:
+
+```elm
+> a = [1, 2, 3, 4]
+> a[1] = 2
+<function> : List number -> number'
+```
+
+### Conditionals
+
+```elm
+if | x < 0 -> "too small" \
+   | x > 0 -> "too big" \
+   | otherwise -> "just right"
+```
+
+We met our first `if` statement in Elm and discuss the use of `|` characters for breaking up clauses and whether or not whitespace is significant. [@lazyatom] noted that new lines are _not_ required in an if statement and therefore the above example also works like so:
+
+```elm
+if | x < 0 -> "too small" | x > 0 -> "too big" | otherwise -> "just right"
+```
+
+Which isn't too shabby at all.
+
+We discussed the significant of `otherwise` and it was noted that [`otherwise` is simply an alias for `True` in Haskell](http://learnyouahaskell.com/syntax-in-functions) much like the [usage of the truthy `:else` in Clojure's `cond` function](https://clojuredocs.org/clojure.core/cond).
+
+The book also gives an example of a simpler `if`:
+
+```elm
+if x < 0 then "too small" else "ok"
+```
+
+However, we heard that `if` statements have been somewhat revamped in more recent versions of Elm to make these two forms more consistent.
+
+We then saw our first bit of pattern matching:
+
+```elm
+case list of \
+  head::tail -> tail \
+  [] -> []
+```
+
+We went down a bit of a rabbit hole discussing how `head::tail` might work but, in the end, were content to note that the left-hand side of each case is some sort of pattern (e.g. like a regular expression) to both match and destructure any input. In this case, we're taking a `list` and splitting off its `head` and `tail` and returning only its `tail`.
+
+As `list` might have neither a `head` nor `tail`, we have to also provide the empty list `[]` as a case for our pattern match.
+
+### In which we get very cross about algebraic data types
+
+The next part of the chapter caused the most consternation as we saw how to construct our own algebraic data types:
+
+```elm
+type Color = Black | White
+type Piece = Pawn | Knight | Bishop | Rook | Queen | King
+type ChessPiece = CP Color Piece
+```
+
+Our immediate question was why the definition of `ChessPiece` used `CP` and what on earth is `Color` or `Black` anyway?
+
+We broke this down a bit to discover that the things on the right-hand of the type definition described _type constructors_. That is, `CP` is the type constructor for the type `ChessPiece` and takes two arguments, a value of type `Color` and a value of type `Piece`. Knowing this, we saw that `Black`, `White`, `Queen`, etc. were all nullary type constructors: that is, type constructors that take _no_ arguments.
+
+Still, some of us were angry: could the type constructor for `ChessPiece` be called... `ChessPiece`?
+
+```elm
+> type ChessPiece = ChessPiece Color Piece
+> ChessPiece Black Knight
+ChessPiece Black Knight : Repl.ChessPiece
+```
+
+Yes, it can! In general, it was hard to keep track of whether we were in the language of _types_ or the language of _values_.
+
+Then came the most confusing example in the chapter:
+
+```elm
+type List = Nil | Cons Int List
+```
+
+The explanation for this line of code was as follows:
+
+> We define a type of `List` as either:
+> * The type `Nil`, or
+> * A list constructed with a head of type `Int` and a tail of type `List`
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-04-03/the-type-nil.jpg)
+
+This immediately enraged several attendees (particularly those fond of Haskell) as, well, is `Nil` a _type_?
+
+> WRONG.
+
+We slowly realised that the explanation was extremely confusing as there is nothing inherently list-specific about any of the types in the given definition of `List`: there is _no_ special meaning to `Nil` and no special meaning to `Cons`.
+
+In fact, while this seems very list like:
+
+```elm
+> type List = Nil | Cons Int List
+> Cons 1 (Cons 2 (Cons 3 Nil))
+Cons 1 (Cons 2 (Cons 3 Nil)) : Repl.List
+```
+
+It also works if you replace the names:
+
+```elm
+> type Wibble = Flibbertigibbet | Blancmange Int Wibble
+> Blancmange 2 (Blancmange 3 (Blancmange 4 Flibbertigibbet))
+Blancmange 2 (Blancmange 3 (Blancmange 4 Flibbertigibbet)) : Repl.Wibble
+```
 
 [@tuzz]: https://github.com/tuzz
 [@tomstuart]: https://github.com/tomstuart
