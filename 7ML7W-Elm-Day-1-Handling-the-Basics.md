@@ -12,7 +12,9 @@ While tucking into topic-appropriate Twiglets, we began by discussing how we wan
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-04-03/group.jpg)
 
-The chapter begins by describing Elm as "strongly influenced by the [ML language](https://en.wikipedia.org/wiki/ML_(programming_language)) family" and we wondered what that actually meant: what are the defining characteristics of an ML language? We looked to resident ML-enthusiast [@tomstuart] and contrasted Elm with languages such as Ruby, Perl and even JavaScript which have a more [C-like](https://en.wikipedia.org/wiki/C_(programming_language)) background. We discussed whether characteristics might include algebraic data types and pattern matching or whether the focus on preventing run-time errors was somehow key but there was no clear consensus. Anecdotally, we heard about Elm evangelists being particularly proud of having no run-time errors in their production systems.
+The chapter begins by describing Elm as "strongly influenced by the [ML language](https://en.wikipedia.org/wiki/ML_(programming_language)) family" and we wondered what that actually meant: what are the defining characteristics of an ML language?
+
+We looked to resident ML-enthusiast [@tomstuart] and contrasted Elm with languages such as Ruby, Perl and even JavaScript which have a more [C-like](https://en.wikipedia.org/wiki/C_(programming_language)) background. We discussed whether characteristics might include algebraic data types and pattern matching or whether the focus on preventing run-time errors was somehow key but there was no clear consensus. Anecdotally, we heard about Elm evangelists being particularly proud of having no run-time errors in their production systems.
 
 We took a brief moment to discuss a problem a lot of us had run into: the book uses Elm 0.15 but the current version of Elm is 0.18. What's worse is that Elm 0.16 introduced some [major changes to the language](https://github.com/elm-lang/elm-platform/blob/master/upgrade-docs/0.16.md) including features covered in detail by the book itself. We decided to stick with the book's use of 0.15 for now but acknowledged this may be problematic in future.
 
@@ -20,7 +22,7 @@ We took a brief moment to discuss a problem a lot of us had run into: the book u
 
 As we didn't have someone driving a laptop at first, we attempted to use [Try Elm](http://elm-lang.org/try) and [Ellie](https://ellie-app.com/new) as an Elm REPL but, alas, both use a newer version of Elm and don't offer a way to switch versions.
 
-Undetered, we ploughed on with the chapter.
+Undetered, we plowed on with the chapter.
 
 ### "Simple" expressions
 
