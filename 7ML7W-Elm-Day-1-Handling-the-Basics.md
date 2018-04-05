@@ -6,7 +6,7 @@ After a brief moment of panic involving our traditional club bread knife going m
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-04-03/twiglets.jpg)
 
-While tucking into topic-appropriate Twiglets, we began by discussing how we wanted to run the meeting given that we'd had success [previously](https://github.com/computationclub/computationclub.github.io/wiki/7ML7W-Factor-Day-3-Balancing-on-a-Boat) by concentrating on a particular aspect of the chapter rather than going through the whole thing. As we had no particular area on which to concentrate this time around (and as the first day of each language tends to be a more generic "let's get started"), we decided to go through the chapter collectively. Though he wasn't able to attend we kept [@h-lame's notes](https://github.com/h-lame/computationclub/blob/gh-pages/7ml7w/elm/day_1/notes.md) on the chapter close to hand for discussion.
+While tucking into topic-appropriate Twiglets, we began by discussing how we wanted to run the meeting given that we'd had success [previously](https://github.com/computationclub/computationclub.github.io/wiki/7ML7W-Factor-Day-3-Balancing-on-a-Boat) by concentrating on a particular aspect of the chapter rather than going through the whole thing. As we had no particular area on which to concentrate this time around (and as the first day of each language tends to be a more generic "let's get started"), we decided to go through the chapter collectively led by [@tuzz]. Though he wasn't able to attend we kept [@h-lame's notes](https://github.com/h-lame/computationclub/blob/gh-pages/7ml7w/elm/day_1/notes.md) on the chapter close to hand for discussion.
 
 ### The chapter
 
@@ -399,6 +399,17 @@ But it is:
 
 And with that, we were done!
 
+## Retrospective
+
+* As may be clear from this write-up, we spent a lot of the time in the meeting being confused and frustrated by the examples given in the book and we wondered whether we should use other source material in future meetings to avoid this;
+* One concern with going off-book more was the increased burden on attendees to prepare whereas we currently rely only on the given chapter;
+* It was agreed that the meeting improved as soon as [@jcoglan] started trying things out in a REPL halfway through the meeting: we should ensure that someone can do this in future meetings from the beginning;
+* We were thankful to [@tomstuart] for having organised the meeting and [@marksweston] kindly volunteered to organise the next.
+
+## Thanks
+
+Thank you to [@leocassarani] and [Geckoboard](https://www.geckoboard.com/) for hosting the meeting and providing beverages, thanks to [@tomstuart] for organising the meeting, thanks to [@tuzz] for "all the bread" and for leading us through the chapter, to all those who contributed snacks and to [@jcoglan] for driving the REPL.
+
 [@tuzz]: https://github.com/tuzz
 [@tomstuart]: https://github.com/tomstuart
 [@lazyatom]: https://github.com/lazyatom
@@ -406,3 +417,4 @@ And with that, we were done!
 [@mudge]: https://github.com/mudge
 [@marksweston]: https://github.com/marksweston
 [@jcoglan]: https://github.com/jcoglan
+[@leocassarani]: https://github.com/leocassarani
