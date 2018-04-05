@@ -304,6 +304,50 @@ vs.
 e(d(c(b(a(42)))))
 ```
 
+We dug into the concept of [currying](https://en.wikipedia.org/wiki/Currying) (or, if you prefer, [Schönfinkel](https://en.wikipedia.org/wiki/Moses_Sch%C3%B6nfinkel)ing) and its distinction from "partial application". In brief, functions in Elm take no more than one argument (ala the Lambda calculus we've seen in previous books); the way functions appear to take multiple arguments is by returning successive functions, again only taking one argument. For example:
+
+```elm
+add x y = x + y
+```
+
+Is effectively equivalent to the following in JavaScript:
+
+```javascript
+function add(x) {
+    return function (y) {
+        return x + y;
+    };
+}
+```
+
+In Elm, we can pass either all arguments or just some of them:
+
+```elm
+> add 1
+<function> : number -> number
+```
+
+In JavaScript:
+
+```javascript
+> add(1)
+[Function]
+```
+
+It's only when we pass both arguments that we get a result:
+
+```elm
+> add 1 2
+3 : number
+```
+
+And
+
+```javascript
+> add(1)(2)
+3
+```
+
 [@tuzz]: https://github.com/tuzz
 [@tomstuart]: https://github.com/tomstuart
 [@lazyatom]: https://github.com/lazyatom
