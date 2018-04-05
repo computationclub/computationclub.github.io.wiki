@@ -1,5 +1,5 @@
 ## Table of contents
-* [The way forward](#the-way-forward)
+* [Preamble](#preamble)
 * [The chapter](#the-chapter)
   * ["Simple" expressions](#simple-expressions)
   * [Conditionals](#conditionals)
@@ -9,11 +9,11 @@
 * [Retrospective](#retrospective)
 * [Thanks](#thanks)
 
+## Preamble
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-04-03/bread-slicing.jpg)
 
 After a brief moment of panic involving our traditional club bread knife going missing, we kicked off our first meeting on the third language of our current book: Elm.
-
-## The way forward
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-04-03/twiglets.jpg)
 
