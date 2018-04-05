@@ -22,7 +22,57 @@ As we didn't have someone driving a laptop at first, we attempted to use [Try El
 
 Undetered, we ploughed on with the chapter.
 
+Our first introduction to Elm is through its REPL and the venerable number 4. The book told us to expect the following:
+
+```elm
+> 4
+4 : number
+```
+
+However, it didn't mention that there is a good 30 second pause between entering the number `4` and it responding. [@lazyatom] mentioned that, as he runs [Little Snitch](https://www.obdev.at/products/littlesnitch/index.html) on his laptop, he noticed Elm making a large number of network requests when he tried this himself. This fit with [@wjlroe]'s suggestion on Slack that Elm lazily downloads core libraries in the REPL as needed.
+
+> Thank goodness we didn't try `5`!
+
+After noting that using the string `"String"` as an example of a string might have been needlessly confusing...
+
+```elm
+> "String"
+"String" : String
+```
+
+We discussed Elm's notion of "strong typing" with the example of concatenation, particularly in contrast to the typical behaviour in JavaScript.
+
+e.g. in JavaScript:
+
+```javascript
+> 4 + "4"
+'44'
+```
+
+And in Elm:
+
+```elm
+> 4 + "4"
+-- TYPE MISMATCH --------------------------------------------- repl-temp-000.elm
+
+The right side of (+) is causing a type mismatch.
+
+3|   4 + "4"
+         ^^^
+(+) is expecting the right side to be a:
+
+    number
+
+But the right side is:
+
+    String
+```
+
+We discussed the quality of Elm's error messages and how it was an early proponent of good, human-readable error messages (with an obligatory mention of [Rust's](https://blog.rust-lang.org/2016/08/10/Shape-of-errors-to-come.html)).
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-04-03/the-type-nil.jpg)
 
 [@tuzz]: https://github.com/tuzz
 [@tomstuart]: https://github.com/tomstuart
+[@lazyatom]: https://github.com/lazyatom
+[@wjlroe]: https://github.com/wjlroe
