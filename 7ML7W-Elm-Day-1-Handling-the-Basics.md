@@ -23,7 +23,7 @@ While tucking into topic-appropriate Twiglets, we began by discussing how we wan
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-04-03/group.jpg)
 
-The chapter begins by describing Elm as "strongly influenced by the [ML language](https://en.wikipedia.org/wiki/ML_(programming_language)) family" and we wondered what that actually meant: what are the defining characteristics of an ML language?
+The chapter began by describing Elm as "strongly influenced by the [ML language](https://en.wikipedia.org/wiki/ML_(programming_language)) family" and we wondered what that actually meant: what are the defining characteristics of an ML language?
 
 We looked to resident ML-enthusiast [@tomstuart] and contrasted Elm with languages such as Ruby, Perl and even JavaScript which have a more [C-like](https://en.wikipedia.org/wiki/C_(programming_language)) background. We discussed whether characteristics might include algebraic data types and pattern matching or whether the focus on preventing run-time errors was somehow key but there was no clear consensus. Anecdotally, we heard about Elm evangelists being particularly proud of having no run-time errors in their production systems.
 
