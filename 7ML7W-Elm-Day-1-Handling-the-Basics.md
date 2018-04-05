@@ -205,6 +205,19 @@ It also works if you replace the names:
 Blancmange 2 (Blancmange 3 (Blancmange 4 Flibbertigibbet)) : Repl.Wibble
 ```
 
+Sick of having ~`Wibble`s~ `List`s of only `Int`s? Fret not, we also saw a unary type constructor for new types of `List`s:
+
+```elm
+type List a = Nil | Cons a (List a)
+```
+
+This allows us to create `List`s containing values of any type we specify:
+
+```elm
+> Cons "Foo" (Cons "Bar" Nil)
+Cons "Foo" (Cons "Bar" Nil) : Repl.List String
+```
+
 ### Maybe Records will calm us down
 
 Skipping over the first paragraph of this section, we encountered Elm's record type, much like the one we'd seen in "Types and Programming Languages":
@@ -265,6 +278,13 @@ We touched on how Haskell has similar behaviour and how that leads to complicati
 "as long as you want" : String
 > yearInDays.length
 365 : number
+```
+
+What's more, it seems that any name preceded by a full stop desugars to a function to project a field out of a record, e.g. with no records in scope at all:
+
+```elm
+> .iwonder
+<function> : { b | iwonder : a } -> a
 ```
 
 ### Functions
