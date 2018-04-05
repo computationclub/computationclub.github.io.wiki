@@ -155,9 +155,9 @@ type ChessPiece = CP Color Piece
 
 Our immediate question was why the definition of `ChessPiece` used `CP` and what on earth is `Color` or `Black` anyway?
 
-We broke this down a bit to discover that the things on the right-hand of the type definition described _type constructors_. That is, `CP` is the type constructor for the type `ChessPiece` and takes two arguments, a value of type `Color` and a value of type `Piece`. Knowing this, we saw that `Black`, `White`, `Queen`, etc. were all nullary type constructors: that is, type constructors that take _no_ arguments.
+We broke this down a bit to discover that `Black` is a data constructor for values of the type `Color` and that `CP` constructs `ChessPiece`s but takes two arguments: a value of type `Color` and a value of type `Piece`.
 
-Still, some of us were angry: could the type constructor for `ChessPiece` be called... `ChessPiece`?
+Still, some of us were angry: could the constructor for `ChessPiece` be called... `ChessPiece`?
 
 ```elm
 > type ChessPiece = ChessPiece Color Piece
@@ -165,7 +165,7 @@ Still, some of us were angry: could the type constructor for `ChessPiece` be cal
 ChessPiece Black Knight : Repl.ChessPiece
 ```
 
-Yes, it can! In general, it was hard to keep track of whether we were in the language of _types_ or the language of _values_.
+Yes, it can! In general, it was very hard to keep track of whether we were in the language of _types_ or the language of _values_.
 
 Then came the most confusing example in the chapter:
 
