@@ -1,3 +1,4 @@
+## Table of contents
 * [The way forward](#the-way-forward)
 * [The chapter](#the-chapter)
   * ["Simple" expressions](#simple-expressions)
