@@ -126,7 +126,7 @@ if | x < 0 -> "too small" \
    | otherwise -> "just right"
 ```
 
-We met our first `if` statement in Elm and discuss the use of `|` characters for breaking up clauses and whether or not whitespace is significant. [@lazyatom] noted that new lines are _not_ required in an if statement and therefore the above example also works like so:
+We met our first `if` statement in Elm and discussed the use of `|` characters for breaking up clauses and whether or not whitespace is significant. [@lazyatom] noted that new lines are _not_ required in an `if` statement and therefore the above example also works like so:
 
 ```elm
 if | x < 0 -> "too small" | x > 0 -> "too big" | otherwise -> "just right"
@@ -134,7 +134,7 @@ if | x < 0 -> "too small" | x > 0 -> "too big" | otherwise -> "just right"
 
 Which isn't too shabby at all.
 
-We discussed the significant of `otherwise` and it was noted that [`otherwise` is simply an alias for `True` in Haskell](http://learnyouahaskell.com/syntax-in-functions) much like the [usage of the truthy `:else` in Clojure's `cond` function](https://clojuredocs.org/clojure.core/cond).
+We discussed the significance of `otherwise` and it was noted that [`otherwise` is simply an alias for `True` in Haskell](http://learnyouahaskell.com/syntax-in-functions) much like the [usage of the truthy `:else` in Clojure's `cond` function](https://clojuredocs.org/clojure.core/cond).
 
 The book also gives an example of a simpler `if`:
 
