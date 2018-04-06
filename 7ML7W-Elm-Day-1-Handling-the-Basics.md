@@ -414,6 +414,7 @@ And with that, we were done!
 
 * As may be clear from this write-up, we spent a lot of the time in the meeting being confused and frustrated by the examples given in the book and we wondered whether we should use other source material in future meetings to avoid this;
 * One concern with going off-book more was the increased burden on attendees to prepare whereas we currently rely only on the given chapter;
+* We were also concerned that the next two chapters cover the concept of functional reactive programming (FRP) using "signals" in Elm and this has been totally revamped in newer versions (replaced with the notion of "subscriptions")
 * It was agreed that the meeting improved as soon as [@jcoglan] started trying things out in a REPL halfway through the meeting: we should ensure that someone can do this in future meetings from the beginning;
 * We were thankful to [@tomstuart] for having organised the meeting and [@marksweston] kindly volunteered to organise the next.
 
