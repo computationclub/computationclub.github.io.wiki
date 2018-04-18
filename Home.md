@@ -39,6 +39,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Factor, Day 2: Painting the Fence|7ML7W Factor Day 2 Painting the Fence]]
 * [[Factor, Day 3: Balancing on a Boat|7ML7W Factor Day 3 Balancing on a Boat]]
 * [[Elm, Day 1: Handling the Basics|7ML7W Elm Day 1 Handling the Basics]]
+* [[Elm, Day 2: The Elm Architecture|7ML7W Elm Day 2 The Elm Architecture]]
 
 ### Types and Programming Languages
 
