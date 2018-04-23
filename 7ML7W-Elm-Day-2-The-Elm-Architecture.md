@@ -108,13 +108,20 @@ you can match in the function signature.
 
 i.e.
 
-``` update : Msg -> Model -> Model update msg model = case msg of Change
-newContent -> { model | content = newContent } ```
+```
+update : Msg -> Model -> Model
+update msg model =
+  case msg of Change
+    newContent -> { model | content = newContent }
+```
 
 Is the same as
 
-``` update : Msg -> Model -> Model update (Change newContent) model = {
-model | content = newContent } ```
+```
+update : Msg -> Model -> Model
+update (Change newContent) model =
+  { model | content = newContent }
+```
 
 **Paul:** They are  probably using the case version in the example
 because this is a template to follow for more complex updates.
