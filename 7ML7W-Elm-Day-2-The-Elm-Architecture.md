@@ -212,8 +212,8 @@ Tuzz kindly offered to organise the next meeting
 
 ## Postscript (whilst milling around about to leave)
 
-In which there innovation at Geckoboard is explored and paper is heated
-in specific patterns to to form rudimentary words.
+In which innovation at Geckoboard is explored, with many 'ooh's and 'ah's
+and paper is heated to form rudimentary words.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-04-17/gecko-innovation.jpg)
 
