@@ -128,7 +128,7 @@ because this is a template to follow for more complex updates.
 
 We also noted that unlike Haskell you could only have one definition of
 a function (and so you if you wanted to use multiple pattern matches
-then you needed the `case` syntaz.
+then you needed the `case` syntax.
 
 Discussion of why reverse in view or in model. We updated the code to
 showe it works both ways and so it just depends on use case.
