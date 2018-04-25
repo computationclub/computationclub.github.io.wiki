@@ -1,0 +1,35 @@
+#!/usr/bin/env ruby
+#
+# This script resizes images to fit GitHub wikis. At time of writing, these
+# images are rendered at 1400 pixels wide. Images can be any height, so we limit
+# this to the equivalent size if the photo was taken in portrait mode on a 4x3
+# aspect ratio camera (e.g. the iPhone). A backup/ is written before resizing.
+
+require "fileutils"
+
+WIDTH = 1400
+HEIGHT = (WIDTH.to_f / 3 * 4).ceil
+
+system("which magick || brew install imagemagick")
+images = Dir["images/**/*.jpg"]
+
+images.each.with_index do |path, index|
+  width = `identify -ping -format %w #{path}`.to_i
+  height = `identify -ping -format %h #{path}`.to_i
+
+  next if width <= WIDTH && height <= HEIGHT
+
+  print "#{index + 1}/#{images.size}: #{path} #{width}x#{height} ... backing up"
+
+  FileUtils.mkdir_p(File.dirname("backup/#{path}"))
+  FileUtils.cp(path, "backup/#{path}")
+
+  print " ... resizing"
+  system("magick mogrify -resize #{WIDTH}x#{HEIGHT} -strip #{path}")
+  puts " ... done"
+end
+
+print "finished resizing ... gzipping backup"
+system("tar cz backup > backup.tar.gz && rm -rf backup")
+
+puts "... done\nAll done. Please send backup.tar.gz to tuzz for safekeeping."
