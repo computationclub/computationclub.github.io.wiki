@@ -1,3 +1,5 @@
+[Shepherd notes for this meeting](https://github.com/computationclub/computationclub.github.io/wiki/notes/np-completeness.pdf)
+
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-06-14/everyone.jpg)
 
 ![](https://github.com/computationclub/computationclub.github.io/wiki/images/2016-06-14/chris.jpg)
