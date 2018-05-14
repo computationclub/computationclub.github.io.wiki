@@ -120,7 +120,7 @@ done later.
 **Joel:** I don't think so because you don't appear to have access to
 how functions are wired up to the Elm runtime.
 
-**Dimitri:** Can you call arbitrary Javascript?
+**Dmitry:** Can you call arbitrary Javascript?
 
 **Ali**: Yes, but since arbitrary Javascript is not purely functional
 this has to be via the Elm runtime (make Cmd)
