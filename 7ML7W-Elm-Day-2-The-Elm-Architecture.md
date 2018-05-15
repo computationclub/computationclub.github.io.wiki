@@ -135,7 +135,7 @@ showe it works both ways and so it just depends on use case.
 
 ## Form example ##
 
-[Code](http://localhost:8000/examples/03-form.elm)
+[Code](https://github.com/evancz/elm-architecture-tutorial/blob/master/examples/03-form.elm)
 
 The wew thing in this example was using the `let` `in` syntax to define
 local variables.
