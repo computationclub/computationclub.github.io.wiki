@@ -28,7 +28,7 @@ The `do:` looks like a hash map, e.g.
 if(5 > 4, { do: IO.puts "You wanted the truth!" })
 ```
 
-But then it's clearly not evaluated at that point, what is the evaluations strategy here?
+But then it's clearly not evaluated at that point, what is the evaluation strategy here?
 
 Pattern matching/destructuring seems fair enough.
 
