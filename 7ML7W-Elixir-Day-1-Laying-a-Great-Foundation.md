@@ -12,7 +12,7 @@ Selling Elixir as a mix of:
 
 Immediately the "Ruby-ish" examples raise questions:
 
-* `IO.puts` vs `puts`, what does this mean there is no `Kernel` equivalent? (But then where is `is_tuple` defined?)
+* [`IO.puts`](https://hexdocs.pm/elixir/IO.html#puts/2) vs [`puts`](http://ruby-doc.org/core-2.5.1/Kernel.html#method-i-puts), what does this mean there is no implicit [`Kernel`](http://ruby-doc.org/core-2.5.1/Kernel.html) equivalent? (But then where is [`is_tuple`](https://hexdocs.pm/elixir/Kernel.html#is_tuple/1) defined? Looks like there _is_ a `Kernel` but `puts` is not in it)
 * `and` rather than `&&`? (seems like both work in the console)
 * `Enum.at [], 0`, does this mean everything is not an object (e.g. why isn't `at` on `[]`?)
 
@@ -28,7 +28,7 @@ The `do:` looks like a hash map, e.g.
 if(5 > 4, { do: IO.puts "You wanted the truth!" })
 ```
 
-But then it's clearly not evaluated at that point, what are the calling semantics here?
+But then it's clearly not evaluated at that point, what is the evaluations strategy here?
 
 Pattern matching/destructuring seems fair enough.
 
@@ -50,7 +50,7 @@ user=> (#(+ % 1) 2)
 
 The pipe/threading syntax might have been better introduced _after_ named functions?
 
-The syntax of `put_in` is pretty interesting compared to Clojure's `assoc-in`:
+The syntax of [`put_in`](https://hexdocs.pm/elixir/Kernel.html#put_in/2) is pretty interesting compared to Clojure's `assoc-in`:
 
 ```elixir
 iex(1)> book = %{title: "Programming Elixir", author: %{first: "David", last: "Thomas"}}
@@ -66,7 +66,7 @@ user=> (assoc-in book [:author :first] "Dave")
 {:title "Programming Elixir", :author {:first "Dave", :last "Thomas"}}
 ```
 
-It seems that `put_in` with two arguments is a macro version of a three argument version which is basically identical to Clojure:
+It seems that `put_in` with two arguments is a macro version of [a three argument version which is basically identical to Clojure](https://hexdocs.pm/elixir/Kernel.html#put_in/3):
 
 ```elixir
 iex(5)> put_in book, [:author, :first], "Dave"
@@ -114,3 +114,13 @@ user=> (for [x [1 2] y [3 4] z [5] :when (< (+ x y) 5)] [x y z])
 * `String`: https://hexdocs.pm/elixir/String.html#content
 * Elixir forum (replaced the mailing list): https://elixirforum.com/
 * Calling Erlang functions from Elixir: https://elixir-lang.org/crash-course.html#calling-functions
+
+Calculating the hypotenuse of a triangle requires not only a sprinkling of Pythagorus but also knowing how to use Erlang's `math` module from inside Elixir:
+
+```elixir
+defmodule Triangle do
+  def hypotenuse({opposite, adjacent}) do
+    :math.sqrt(:math.pow(opposite, 2) + :math.pow(adjacent, 2))
+  end
+end
+```
