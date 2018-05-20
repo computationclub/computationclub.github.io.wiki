@@ -41,6 +41,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Elm, Day 1: Handling the Basics|7ML7W Elm Day 1 Handling the Basics]]
 * [[Elm, Day 2: The Elm Architecture|7ML7W Elm Day 2 The Elm Architecture]]
 * [[Elm, Day 3: The Elm Architecture|7ML7W Elm Day 3 The Elm Architecture]]
+* [[Elixir, Day 1: Laying a Great Foundation|7ML7W Elixir Day 1 Laying a Great Foundation]]
 
 ### Types and Programming Languages
 
