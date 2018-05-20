@@ -103,3 +103,14 @@ user=> (for [x [1 2] y [3 4] z [5]] [x y z])
 user=> (for [x [1 2] y [3 4] z [5] :when (< (+ x y) 5)] [x y z])
 ([1 3 5])
 ```
+
+## Exercises
+
+* Elixir language home page: https://elixir-lang.org/
+* Elixir's build tool, Mix: https://elixir-lang.org/getting-started/mix-otp/introduction-to-mix.html
+* Elixir project on GitHub: https://github.com/elixir-lang/elixir
+* `Enum`: https://hexdocs.pm/elixir/Enum.html#content
+* `List`: https://hexdocs.pm/elixir/List.html#content
+* `String`: https://hexdocs.pm/elixir/String.html#content
+* Elixir forum (replaced the mailing list): https://elixirforum.com/
+* Calling Erlang functions from Elixir: https://elixir-lang.org/crash-course.html#calling-functions
