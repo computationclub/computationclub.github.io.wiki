@@ -66,7 +66,7 @@ user=> (assoc-in book [:author :first] "Dave")
 {:title "Programming Elixir", :author {:first "Dave", :last "Thomas"}}
 ```
 
-It seems that `put_in` with two arguments is macro version of a three argument version which is basically identical to Clojure:
+It seems that `put_in` with two arguments is a macro version of a three argument version which is basically identical to Clojure:
 
 ```elixir
 iex(5)> put_in book, [:author, :first], "Dave"
