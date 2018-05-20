@@ -1,0 +1,105 @@
+# Pre-meeting notes
+
+## Chapter 4: Elixir
+
+Selling Elixir as a mix of:
+
+* Functional programming
+* Distributed programming
+* "Sugar"
+
+### Day 1: Laying a Great Foundation
+
+Immediately the "Ruby-ish" examples raise questions:
+
+* `IO.puts` vs `puts`, what does this mean there is no `Kernel` equivalent? (But then where is `is_tuple` defined?)
+* `and` rather than `&&`? (seems like both work in the console)
+* `Enum.at [], 0`, does this mean everything is not an object (e.g. why isn't `at` on `[]`?)
+
+The single-line `if` statement is odd:
+
+```elixir
+if 5 > 4, do: IO.puts "You wanted the truth!"
+```
+
+The `do:` looks like a hash map, e.g.
+
+```elixir
+if(5 > 4, { do: IO.puts "You wanted the truth!" })
+```
+
+But then it's clearly not evaluated at that point, what are the calling semantics here?
+
+Pattern matching/destructuring seems fair enough.
+
+Shorthand anonymous function syntax seems very similar to Clojure:
+
+```elixir
+iex(3)> &(&1 + 1)
+#Function<6.99386804/1 in :erl_eval.expr/5>
+iex(5)> (&(&1 + 1)).(2)
+3
+```
+
+```clojure
+user=> #(+ % 1)
+#object[user$eval1775$fn__1776 0x60d2c344 "user$eval1775$fn__1776@60d2c344"]
+user=> (#(+ % 1) 2)
+3
+```
+
+The pipe/threading syntax might have been better introduced _after_ named functions?
+
+The syntax of `put_in` is pretty interesting compared to Clojure's `assoc-in`:
+
+```elixir
+iex(1)> book = %{title: "Programming Elixir", author: %{first: "David", last: "Thomas"}}
+%{author: %{first: "David", last: "Thomas"}, title: "Programming Elixir"}
+iex(4)> put_in book.author.first, "Dave"
+%{author: %{first: "Dave", last: "Thomas"}, title: "Programming Elixir"}
+```
+
+```clojure
+user=> (def book {:title "Programming Elixir" :author {:first "David" :last "Thomas"}})
+#'user/book
+user=> (assoc-in book [:author :first] "Dave")
+{:title "Programming Elixir", :author {:first "Dave", :last "Thomas"}}
+```
+
+It seems that `put_in` with two arguments is macro version of a three argument version which is basically identical to Clojure:
+
+```elixir
+iex(5)> put_in book, [:author, :first], "Dave"
+%{author: %{first: "Dave", last: "Thomas"}, title: "Programming Elixir"}
+```
+
+Odd that Elixir's lists are linked lists and don't steal one of Clojure's most powerful data structures: the vector (which are really Hash-Array Mapped Tries) which gives you better complexity for random access (log32N).
+
+It looks like using `|` to construct lists requires a list on the right-hand side (e.g. `[0 | [1]]`) but trying to construct one with a single element also returns something:
+
+```elixir
+iex(12)> [0 | 1]
+[0 | 1]
+```
+
+What is this?
+
+`for` comprehensions seem identical to Clojure's:
+
+```elixir
+iex(13)> for x <- [1, 2, 3], do: x
+[1, 2, 3]
+iex(14)> for x <- [1, 2], y <- [3, 4], z <- [5], do: {x, y, z}
+[{1, 3, 5}, {1, 4, 5}, {2, 3, 5}, {2, 4, 5}]
+iex(15)> for x <- [1, 2], y <- [3, 4], z <- [5], x + y < 5, do: {x, y, z}
+[{1, 3, 5}]
+```
+
+```clojure
+user=> (for [x [1 2 3]] x)
+(1 2 3)
+user=> (for [x [1 2] y [3 4] z [5]] [x y z])
+([1 3 5] [1 4 5] [2 3 5] [2 4 5])
+user=> (for [x [1 2] y [3 4] z [5] :when (< (+ x y) 5)] [x y z])
+([1 3 5])
+```
