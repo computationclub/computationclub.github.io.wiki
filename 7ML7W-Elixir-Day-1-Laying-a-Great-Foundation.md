@@ -124,3 +124,21 @@ defmodule Triangle do
   end
 end
 ```
+
+Recursively measuring the length of a list:
+
+```elixir
+defmodule RecursiveList do
+  def length(list) do
+    length(list, 0)
+  end
+
+  def length([], n) do
+    n
+  end
+
+  def length([_ | tail], n) do
+    length(tail, n + 1)
+  end
+end
+```
