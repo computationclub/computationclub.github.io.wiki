@@ -1,3 +1,8 @@
+# Table of Contents
+
+* [Pre-meeting notes](#pre-meeting-notes)
+* [The meeting](#the-meeting)
+
 # Pre-meeting notes
 
 ## Chapter 4: Elixir
@@ -129,6 +134,20 @@ Recursively measuring the length of a list:
 
 ```elixir
 defmodule RecursiveList do
+  def length([]) do
+    0
+  end
+
+  def length([_ | tail]) do
+    1 + RecursiveList.length(tail)
+  end
+end
+```
+
+And a tail-recursive version:
+
+```elixir
+defmodule TailRecursiveList do
   def length(list) do
     length(list, 0)
   end
@@ -142,3 +161,84 @@ defmodule RecursiveList do
   end
 end
 ```
+
+# The meeting
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-05-22/bread.jpg)
+
+After a bread-less meeting was narrowly avoided due to the heroic efforts of [@tuzz] and [@charlieegan3], [@tomstuart] kicked off the meeting in our new surroundings of the [Unboxed](https://unboxed.co/) office.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-05-22/group.jpg)
+
+We began by running through the initial "Ruby++" examples given in the book:
+
+```elixir
+IO.puts "It's B-29s, bub."
+```
+
+[@tomstuart] was hoping this would also work in Ruby but, alas:
+
+```ruby
+> IO.puts "It's B-29s, bub."
+NoMethodError: private method `puts' called for IO:Class
+from (pry):1:in `__pry__'
+```
+
+A little cheating produced what we had hoped for:
+
+```ruby
+> IO.send :puts, "It's B-29s, bub."
+It's B-29s, bub.
+```
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-05-22/zoom.jpg)
+
+We took the example of `Enum.at [], 0` as an opportunity to flag the fact that Elixir is a functional language and, unlike Ruby, functions are typically defined in top-level modules rather than as methods on objects directly (that is, the example is not `[].at(0)`).
+
+We glossed over the one-line `if` statement syntax (`if 1 < 2, do: IO.puts "Woo"`) and what it means for the evaluation strategy of Elixir, contenting ourselves that our adventures with macros in the next chapter might reveal all.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-05-22/panorama.jpg)
+
+It was time for adventures in pattern matching.
+
+* Are pipes macros? Is `10 |> inc.() |> dec.()` literally rewritten as `dec.(inc.(10))` by a macro?
+* Using pattern matching instead of guards for the `Square.area/2` example, e.g. `def area({w, w})`
+* Pattern matching maps
+* The `put_in` macro
+* The symmetry of list construction and destructuring with `[x, y, z | tail]`
+* Keyword lists and Ruby's `assoc` and `rassoc` methods on arrays
+* Default arguments
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-05-22/lists.jpg)
+
+Recursively finding the maximum of a list:
+
+```elixir
+defmodule MyFunctions do
+  def maximum([head]) do
+    head
+  end
+
+  def maximum([head | tail]) do
+    maximum_of_tail = maximum(tail)
+
+    if head > maximum_of_tail do
+      head
+    else
+      maximum_of_tail
+    end
+  end
+end
+```
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-05-22/cheers.jpg)
+
+# Thanks
+
+Thanks to [@elenatanasoiu] and [Unboxed](https://unboxed.co/) for hosting and providing beverages, to [@tuzz], [@charliegan3] and [@dkandalov] for bread, dips and snacks and to [@tomstuart] for driving and REPL shenanigans.
+
+[@tuzz]: https://github.com/tuzz
+[@charlieegan3]: https://github.com/charlieegan3
+[@tomstuart]: https://github.com/tomstuart
+[@elenatanasoiu]: https://github.com/elenatanasoiu
+[@dkandalov]: https://github.com/dkandalov
