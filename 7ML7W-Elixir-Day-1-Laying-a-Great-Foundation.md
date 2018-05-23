@@ -202,7 +202,7 @@ We glossed over the one-line `if` statement syntax (`if 1 < 2, do: IO.puts "Woo"
 It was time for adventures in pattern matching.
 
 * Are pipes macros? Is `10 |> inc.() |> dec.()` literally rewritten as `dec.(inc.(10))` by a macro?
- > [Yes!](https://github.com/elixir-lang/elixir/blob/v1.6.5/lib/elixir/lib/kernel.ex#L3142). The pipe is also an infix operator, there are a limited number of them that you can define for yourself.
+ > [Yes it is a macro](https://github.com/elixir-lang/elixir/blob/v1.6.5/lib/elixir/lib/kernel.ex#L3142), but it's not just rewriting quite like that, because it works on non anonymous functions. The pipe is also an infix operator, there are a limited number of them that you can define for yourself.
 * Using pattern matching instead of guards for the `Square.area/2` example, e.g. `def area({w, w})`
 * Pattern matching maps
 * The `put_in` macro
