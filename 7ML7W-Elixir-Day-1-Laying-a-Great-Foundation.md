@@ -235,7 +235,7 @@ end
 
 # Thanks
 
-Thanks to [@elenatanasoiu] and [Unboxed](https://unboxed.co/) for hosting and providing beverages, to [@tuzz], [@charliegan3] and [@dkandalov] for bread, dips and snacks and to [@tomstuart] for driving and REPL shenanigans.
+Thanks to [@elenatanasoiu] and [Unboxed](https://unboxed.co/) for hosting and providing beverages, to [@tuzz], [@charlieegan3] and [@dkandalov] for bread, dips and snacks and to [@tomstuart] for driving and REPL shenanigans.
 
 [@tuzz]: https://github.com/tuzz
 [@charlieegan3]: https://github.com/charlieegan3
