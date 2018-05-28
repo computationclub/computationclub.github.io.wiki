@@ -265,6 +265,13 @@ iex(35)> rest
 [3]
 ```
 
+[@tomstuart] then dazzled us with his knowledge of ASCII as it turns out that `Char`s in Elixir are considered lists:
+
+```elixir
+iex(24)> [104 | 'ello'] 
+'hello'
+```
+
 Fun with lists over, we briefly marvelled at Elixir's `for` comprehensions which are extremely similar to Clojure's:
 
 ```elixir
@@ -287,7 +294,7 @@ user=> (for [x [1 2] y [3 4] z [5] :when (< (+ x y) 5)] [x y z])
 
 There were general murmurs of approvals and we reasoned these were very similar to nested `for` loops in other C-based languages.
 
-We then encountered our last data structure of the chapter: keyword lists. Very similar to maps, the book seemed to push these as being somewhat deprecate in newer versions of Elixir. The interesting part is that the curious one-line `do` syntax we'd seen with `if` statements and function declarations actually _does_ desugar to a keyword list as we wondered earlier:
+We then encountered our last data structure of the chapter: keyword lists. Very similar to maps, the book seemed to push these as being somewhat deprecated in newer versions of Elixir. The interesting part is that the curious one-line `do` syntax we'd seen with `if` statements and function declarations actually _does_ desugar to a keyword list as we wondered earlier:
 
 ```elixir
 iex(36)> if(1 < 2, [do: IO.puts "Woo"])
@@ -306,7 +313,7 @@ Woo
 => [:name, "Alice"]
 ```
 
-Finally, we stared quizically at the syntax for default arguments (and had a brief debate why you would need default arguments at all if we can specify multiple versions of a method):
+Finally, we stared quizzically at the syntax for default arguments (and had a brief debate why you would need default arguments at all if we can specify multiple versions of a method):
 
 ```elixir
 def foo(x \\ 0), do: x
