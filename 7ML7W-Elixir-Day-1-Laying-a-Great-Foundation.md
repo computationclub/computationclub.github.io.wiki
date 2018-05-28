@@ -37,7 +37,7 @@ We glossed over the one-line `if` statement syntax (`if 1 < 2, do: IO.puts "Woo"
 if(1 < 2, [ do: IO.puts "Woo" ])
 ```
 
-However, this immediate raises questions about the evaluation strategy of Elixir (e.g. why doesn't that immediately print `Woo` to the screen?). We contented ourselves that our adventures with macros in the next chapter might reveal all so we needn't dwell yet.
+However, this immediately raises questions about the evaluation strategy of Elixir (e.g. why doesn't that immediately print `Woo` to the screen?). We contented ourselves that our adventures with macros in the next chapter might reveal all so we needn't dwell yet.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-05-22/panorama.jpg)
 
@@ -64,7 +64,7 @@ iex(7)> {city, :usa} = {:london, :uk}
 ** (MatchError) no match of right hand side value: {:london, :uk}
 ```
 
-We also discussed whether the use of the underscore `_` was somehow _special_ in pattern match or just another arbitrary identifier. We suspected that, like in other languages, it _was_ handled especially so that duplicates are permitted. Typically, using the same unbound variable multiple times on the left-hand side of a match places a constraint on those variables all having the same value, e.g.
+We also discussed whether the use of the underscore `_` was somehow _special_ in a pattern match or just another arbitrary identifier. We suspected that, like in other languages, it _was_ handled especially so that duplicates are permitted. Typically, using the same unbound variable multiple times on the left-hand side of a match places a constraint on those variables all having the same value, e.g.
 
 ```elixir
 iex(9)> {clothing, fruit, fruit} = {:hat, :apple, :banana}
@@ -174,14 +174,145 @@ iex(15)> author
 %{first: "David", last: "Thomas"}
 ```
 
-* The `put_in` macro
-* The symmetry of list construction and destructuring with `[x, y, z | tail]`
-* Keyword lists and Ruby's `assoc` and `rassoc` methods on arrays
-* Default arguments
+As we might expect from a functional language, it seems Elixir's data structures prefer to be immutable so rather than updating a map in-place, we prefer to return a _new_ map with our changes. In Clojure, this is typically done with [`assoc`](https://clojuredocs.org/clojure.core/assoc) or [`assoc-in`](https://clojuredocs.org/clojure.core/assoc-in) but Elixir has the very nifty-looking [`put_in`](https://clojuredocs.org/clojure.core/assoc-in):
+
+```elixir
+iex(1)> book = %{title: "Programming Elixir", author: %{first: "David", last: "Thomas"}}
+%{author: %{first: "David", last: "Thomas"}, title: "Programming Elixir"}
+iex(4)> put_in book.author.first, "Dave"
+%{author: %{first: "Dave", last: "Thomas"}, title: "Programming Elixir"}
+```
+
+This was surprising as the first argument seems to be an expression returning the value in the map and we don't even pass the map at all!
+
+A little digging revealed that this may be yet more macro shenanigans as there is [a three-argument version of `put_in`](https://clojuredocs.org/clojure.core/assoc-in) which is slightly less magical:
+
+```elixir
+iex(5)> put_in book, [:author, :first], "Dave"
+%{author: %{first: "Dave", last: "Thomas"}, title: "Programming Elixir"}
+```
+
+This matches Clojure's `assoc-in` exactly:
+
+```clojure
+user=> (def book {:title "Programming Elixir" :author {:first "David" :last "Thomas"}})
+#'user/book
+user=> (assoc-in book [:author :first] "Dave")
+{:title "Programming Elixir", :author {:first "Dave", :last "Thomas"}}
+```
+
+We wondered what the limits of the two-argument `put_in` might be: would it work with `book[:author][:first]`?
+
+```elixir
+iex(16)> put_in book[:author][:first], "Dave"
+%{author: %{first: "Dave", last: "Thomas"}, title: "Programming Elixir"}
+```
+
+We suspected that this is the limit: that it would not work with arbitrary expressions but, again, we'll wait until we get to macros proper to explore further.
+
+Following maps, it was time to meet our old friend: the list!
+
+Elixir has a list type that is basically a linked list (think Lisp [cons cells](https://en.wikipedia.org/wiki/Cons)) optimised for head-first traversal and construction. Note these are _not_ like Clojure's "vectors" which are really Hash-Array Mapped Tries and so make insertion at random locations efficient.
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-05-22/lists.jpg)
 
-Recursively finding the maximum of a list:
+We had fun constructing and destructuring lists using the `|` operator:
+
+```elixir
+iex(19)> [0 | [1, 2]]
+[0, 1, 2]
+```
+
+It seemed like the proper way to construct a list was to pass a single head value on the left and then another _list_ on the right. However, it _did_ seem to work even when passing something that isn't a list on the right:
+
+```elixir
+iex(25)> [0 | 1]
+[0 | 1]
+```
+
+[@tomstuart] explained that this was still a cons cell: we're used to storing other cons cells (e.g. lists) in the right hand side but that doesn't need to be the case.
+
+```elixir
+iex(26)> [head | tail] = [0 | 1]
+[0 | 1]
+iex(27)> head
+0
+iex(28)> tail
+1
+```
+
+We pondered the syntax for constructing lists with more than one element in the "head" section and deduced it was sugar for the longer form way of specifying this with nested lists:
+
+```elixir
+iex(29)> [0, 1, 2 | [3]]
+[0, 1, 2, 3]
+iex(30)> [0 | [1 | [2 | [3]]]]
+[0, 1, 2, 3]
+```
+
+One clear win by allowing this syntax is its use in pattern matching:
+
+```elixir
+iex(31)> [first, second, third | rest] = [0, 1, 2, 3]
+[0, 1, 2, 3]
+iex(32)> first
+0
+iex(33)> second
+1
+iex(34)> third
+2
+iex(35)> rest
+[3]
+```
+
+Fun with lists over, we briefly marvelled at Elixir's `for` comprehensions which are extremely similar to Clojure's:
+
+```elixir
+iex(13)> for x <- [1, 2, 3], do: x
+[1, 2, 3]
+iex(14)> for x <- [1, 2], y <- [3, 4], z <- [5], do: {x, y, z}
+[{1, 3, 5}, {1, 4, 5}, {2, 3, 5}, {2, 4, 5}]
+iex(15)> for x <- [1, 2], y <- [3, 4], z <- [5], x + y < 5, do: {x, y, z}
+[{1, 3, 5}]
+```
+
+```clojure
+user=> (for [x [1 2 3]] x)
+(1 2 3)
+user=> (for [x [1 2] y [3 4] z [5]] [x y z])
+([1 3 5] [1 4 5] [2 3 5] [2 4 5])
+user=> (for [x [1 2] y [3 4] z [5] :when (< (+ x y) 5)] [x y z])
+([1 3 5])
+```
+
+There were general murmurs of approvals and we reasoned these were very similar to nested `for` loops in other C-based languages.
+
+We then encountered our last data structure of the chapter: keyword lists. Very similar to maps, the book seemed to push these as being somewhat deprecate in newer versions of Elixir. The interesting part is that the curious one-line `do` syntax we'd seen with `if` statements and function declarations actually _does_ desugar to a keyword list as we wondered earlier:
+
+```elixir
+iex(36)> if(1 < 2, [do: IO.puts "Woo"])
+Woo
+:ok
+```
+
+[@tomstuart] showed us a Ruby equivalent to keyword lists: using `assoc` and `rassoc` on arrays:
+
+```ruby
+[3] pry(main)> [[:name, 'Alice'], [:age, 42]]
+=> [[:name, "Alice"], [:age, 42]]
+[4] pry(main)> [[:name, 'Alice'], [:age, 42]].assoc(:name)
+=> [:name, "Alice"]
+[5] pry(main)> [[:name, 'Alice'], [:age, 42]].rassoc('Alice')
+=> [:name, "Alice"]
+```
+
+Finally, we stared quizically at the syntax for default arguments (and had a brief debate why you would need default arguments at all if we can specify multiple versions of a method):
+
+```elixir
+def foo(x \\ 0), do: x
+```
+
+We had just enough time to do one of the exercises together so we decidedly to recursively find the maximum of a list:
 
 ```elixir
 defmodule MyFunctions do
