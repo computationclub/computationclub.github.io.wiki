@@ -208,7 +208,7 @@ iex(16)> put_in book[:author][:first], "Dave"
 %{author: %{first: "Dave", last: "Thomas"}, title: "Programming Elixir"}
 ```
 
-We suspected that this is the limit: that it would not work with arbitrary expressions but, again, we'll wait until we get to macros proper to explore further.
+We suspected that this is the limit: that it would not work with arbitrary expressions but, again, we'll wait until we get to macros proper to explore further. We were particularly interested to explore the fact that one form of `put_in` is a macro and the other is a more typical function and what effect that might have on the programmer: in contrast, [Rust macros](https://doc.rust-lang.org/book/second-edition/appendix-04-macros.html) always end in an exclamation mark (e.g. `println!` and `vec!`) to distinguish them from function calls.
 
 Following maps, it was time to meet our old friend: the list!
 
