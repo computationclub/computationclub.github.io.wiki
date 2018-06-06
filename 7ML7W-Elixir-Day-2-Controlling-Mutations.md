@@ -690,7 +690,10 @@ We leave, laden down with excess bread.
 
 # Thanks
 
-Thanks to [@elenatanasoiu], [@h-lame] and [Unboxed](https://unboxed.co/) for hosting and providing beverages, to [@h-lame], [@charlieegan3] and [@dkandalov] for bread, dips and snacks and to [@adzz] for shepherding as our resident elixir expert.
+Thanks to [@elenatanasoiu] and [@h-lame] from [Unboxed](https://unboxed.co/) for
+hosting and providing beverages, to [@h-lame], [@charlieegan3] and [@dkandalov]
+for bread, dips and snacks and to [@adzz] for shepherding as our resident elixir
+expert.
 
 [@tuzz]: https://github.com/tuzz
 [@charlieegan3]: https://github.com/charlieegan3
