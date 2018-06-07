@@ -92,9 +92,6 @@ us do more robust pattern matching and type-checking, and to automatically
 destructure the args in the method signature.  For example:
 
 ```elixir
-def thing(a, b) do
-end
-
 def thing({a: a, b: b}) do
 end
 
@@ -102,6 +99,9 @@ def thing(%Test{a: a, b: b}) do
 end
 
 def thing(arg = %Test{}) do
+end
+
+def thing(a, b) do
 end
 ```
 
