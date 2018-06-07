@@ -656,7 +656,7 @@ with {:ok, foo} <- bar(arg),
      {:ok, baz} <- quz(foo),
     do: success(baz)
 else
-  {:error, badthing}
+  {:error, badthing} -> IO.inpsect(badthing)
 end
 ```
 
