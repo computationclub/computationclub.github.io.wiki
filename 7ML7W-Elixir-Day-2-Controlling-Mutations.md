@@ -368,9 +368,10 @@ briefly and let us use named variables, not numbered ones, which would clear
 things up.  We wonder if the book chose this syntax just to show how concise the
 language can be.
 
-[@richarcoooper] is `calls` always one?  Is this just chaining all the possible
-  functions in `calls` together?  It'd be clearer if it was `call` and we only
-  had to call a single function.
+[@richardcooper] is `calls` always length one?  This is just chaining all the possible
+functions in `calls` together. There's only one call in the code we've seen so far, so
+it'd be clearer if it was `call` and we only had to call a single function, without
+needing the reduce.
 
 **All**: ahhhhh
 
