@@ -404,7 +404,7 @@ can use functions from other modules in Elixir.
       could `alias StateMachine.Behaviour` and then we can call `fire` via
       `Behaviour.fire` instead of `StateMachine.Behaviour.fire`
 
-In general though, idiomatic elixir seems to be to only import when we have to
+In general though, idiomatic elixir seems to be to only import when we have to (e.g. to use a macro)
 as fully qualified functions are clearer.
 
 ---
