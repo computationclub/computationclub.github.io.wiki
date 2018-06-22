@@ -19,7 +19,7 @@ And protocols are never mentioned again*.
 
 The book jumps right in to `gen_server` without much explanation of what they are, so we decide to start the meeting by diving in to the basic units of concurrency in Elixir, and a look at how they relate to `gen_server`s.
 
-### Dr. GenServer, or: How I Learned To Stop Worrying and Love the Process.
+## Dr. GenServer, or: How I Learned To Stop Worrying and Love the Process.
 
 Elixir uses the [actor model](https://www.brianstorti.com/the-actor-model/) as its model for concurrency. This is nice because having actors that receive messages is not a million miles away from having objects that receive messages (like we may be used to in OOP).
 
