@@ -228,9 +228,14 @@ The good news is, someone already did, and they called it...
 
 a...
 
-`gen_server`.
+`gen_server` 🎉
 
 Think of it as being short for generic_server, with the server being the process, and the client being us sending messages to it, and waiting for responses.
+
+
+
+[ BREAD INTERMISSION ]
+
 
 
 If we refactor slightly we can make it more obvious how we might be able to achieve a nice abstraction for this.
@@ -268,6 +273,8 @@ defmodule SimpleLog do
 end
 ```
 
-From this angle, all we are trying to do is add implementations of `process_message`
+From this angle, all we need is a way to add a starting state, a way to add implementations of `process_message` and a way to send the messages we want to pattern match on.
+
+
 
 
