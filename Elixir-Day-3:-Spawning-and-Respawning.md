@@ -1,6 +1,6 @@
 # The Meeting
 
-We opened the meeting with much bread and dip, as has become tradition, [@adzz](https://github.com/Adzz) agrees to drive, [@Tom](https://github.com/tomstuart) reads us [our rights](), and we're off!
+We opened the meeting with much bread and dip, as has become tradition, [@adzz](https://github.com/Adzz) agrees to drive, [@Tom](https://github.com/tomstuart) reads us [our rights](https://github.com/computationclub/computationclub.github.io/wiki/Starting-a-meeting), and we're off!
 
 ## The Chapter - Spwaning and Respawning
 
@@ -12,14 +12,14 @@ The chapter opens with an interview with Jose Valim (creator of elixir) that we 
 
 And protocols are never mentioned again*.
 
-*(If you _do_ want to know more, [introduction](https://tech.nested.com/shape-up-with-elixir-protocols-fc78482ec4fc), [documentation](https://elixir-lang.org/getting-started/protocols.html) [further reading](https://tech.nested.com/solving-the-expression-problem-with-elixir-916bb9b5dd74))
+*(If you _do_ want to know more, [introduction](https://tech.nested.com/shape-up-with-elixir-protocols-fc78482ec4fc), [documentation](https://elixir-lang.org/getting-started/protocols.html), [further reading](https://tech.nested.com/solving-the-expression-problem-with-elixir-916bb9b5dd74))
 
 
 ### Gen Servers
 
 The book jumps right in to `gen_server` without much explanation of what they are, so we decide to start the meeting by diving in to the basic units of concurrency in Elixir, and a look at how they relate to `gen_server`s.
 
-### Dr. GenServer, or: How I Learned To Stop Worrying and Love the Process
+### Dr. GenServer, or: How I Learned To Stop Worrying and Love the Process.
 
 Elixir uses the [actor model](https://www.brianstorti.com/the-actor-model/) as its model for concurrency. This is nice because having actors that receive messages is not a million miles away from having objects that receive messages (like we may be used to in OOP).
 
@@ -181,4 +181,93 @@ Calculator.start(0) |> Calculator.add(20) |> Calculator.equals() #=> 20
 ```
 
 (the `|>` operator takes the result of the function on the left of it and passes it as the first argument to the function on the right.)
+
+Wow! We leave it to the reader to implement other calculator functions, and instead try to link all this back to `gen_server`s
+
+So far we can spawn a process, send it messages, and receive messages back. Now lets imagine we wanted to do the same thing somewhere else. For example, we implement a `SimpleLog` module like so:
+
+```elixir
+
+defmodule SimpleLog do
+  def start(initial_value) do
+    spawn(fn -> loop(initial_value) end)
+  end
+
+  def read(pid) do
+    send(pid, {:read, self()})
+
+    receive do
+      value -> value
+    end
+  end
+
+  def add(pid, value) do
+    send(pid, {:add, value})
+    pid
+  end
+
+  defp loop(current_log) do
+    new_value =
+      receive do
+        {:add, value} -> current_log <> " " <> value
+        {:read, caller_pid} -> send(caller_pid, current_log)
+      end
+
+    loop(new_value)
+  end
+end
+
+SimpleLog.start("hello") |> SimpleLog.add("world") |> SimpleLog.read() #=> "hello world"
+```
+
+If we squint we can see a lot of duplication between the `Calculator` and the `SimpleLog` modules. They both have this loop function, and they both want a way to interpret different messages, and do stuff based on them. 
+
+Imagine if we were to abstract this duplication! Oh the possibilities!
+
+The good news is, someone already did, and they called it...
+
+a...
+
+`gen_server`.
+
+Think of it as being short for generic_server, with the server being the process, and the client being us sending messages to it, and waiting for responses.
+
+
+If we refactor slightly we can make it more obvious how we might be able to achieve a nice abstraction for this.
+
+```elixir
+defmodule SimpleLog do
+  def start(initial_value) do
+    spawn(fn -> loop(initial_value) end)
+  end
+
+  def read(pid) do
+    send(pid, {:read, self()})
+
+    receive do
+      value -> value
+    end
+  end
+
+  def add(pid, value) do
+    send(pid, {:add, value})
+    pid
+  end
+
+  defp loop(current_value) do
+    new_value =
+      receive do
+        message -> process_message(message, current_value)
+      end
+
+    loop(new_value)
+  end
+
+  def process_message({:add, value}, current_value), do: current_value <> " " <> value
+  def process_message({:read, caller_pid}, current_value), do: send(caller_pid, current_value)
+end
+```
+
+From this angle, all we are trying to do is add implementations of `process_message`
+
 
