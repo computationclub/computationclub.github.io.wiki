@@ -273,8 +273,6 @@ defmodule SimpleLog do
 end
 ```
 
-From this angle, all we need is a way to add a starting state, a way to add implementations of `process_message` and a way to send the messages we want to pattern match on.
-
-
+From this angle, all we need is a way to add a starting state, a way to add implementations of `process_message` and a way to send the messages we want to pattern match on in the loop.
 
 
