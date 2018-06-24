@@ -275,4 +275,11 @@ end
 
 From this angle, all we need is a way to add a starting state, a way to add implementations of `process_message` and a way to send the messages we want to pattern match on in the loop.
 
+These are the kinds of abstractions that a `gen_server` provides!
+
+[INTERMISSION]
+
+We then decide to try and write our own gen_server, backwards engineering the example in the book. We choose fizz_buzz, the full repo can be found here [https://github.com/Adzz/fizz-bex](https://github.com/Adzz/fizz-bex)
+
+
 
