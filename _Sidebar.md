@@ -26,7 +26,7 @@
   * [[Elm, Day 3: The Elm Architecture|7ML7W Elm Day 3 The Elm Architecture]]
   * [[Elixir, Day 1: Laying a Great Foundation|7ML7W Elixir Day 1 Laying a Great Foundation]]
   * [[Elixir, Day 2: Controlling Mutations|7ML7W Elixir Day 2 Controlling Mutations]]
-  * [[Elixir-Day-3:-Spawning-and-Respawning]]
+  * [[Elixir, Day 3: Spawning and Respawning|7ML7W Elixir Day 3 Spawning and Respawning]]
 * Types and Programming Languages
   * [[Chapter 1: Introduction|Types and Programming Languages Chapter 1 Introduction]]
   * [[Chapter 2: Mathematical Preliminaries|Types and Programming Languages Chapter 2 Mathematical Preliminaries]]
