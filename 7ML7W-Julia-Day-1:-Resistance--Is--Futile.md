@@ -32,7 +32,7 @@ julia> typeof(Dict())
 Dict{Any,Any}
 ```
 
-The 'explicit' `[:key => "value"]` syntax now also seems to construct arrays:
+The 'explicit' `[:key => "value"]` syntax now also seems to construct arrays now - not Dicts:
 
 ```
 julia> typeof([:key => "value"])
@@ -122,8 +122,6 @@ Stacktrace:
 We then came across an unusual new syntax for multi dimensional arrays:
 
 ```
-DataType
-
 julia> [1 2 3; 4 5 6]
 2×3 Array{Int64,2}:
  1  2  3
