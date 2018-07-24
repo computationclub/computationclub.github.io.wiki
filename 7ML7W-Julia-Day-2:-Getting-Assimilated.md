@@ -1,4 +1,9 @@
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-07-24/murray.jpg)
+
 Where is everyone?
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-07-24/cheers.jpg)
+_Here they are!_
 
 We started talking about the fact that it is summer and that the book might not
 be living up to expectations. Is this book as good as the original 7 langs in 7
@@ -46,6 +51,9 @@ It seems this is only for for loops? e.g. the following _doesn't_ work:
 ```
 
 Computer Scientist Chris Patuzzo: "it's interesting but it's just syntax". Moving on...
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-07-24/equals.jpg)
+_Equals_
 
 ### User Defined Types and Functions
 
@@ -256,7 +264,11 @@ end
 
 Tom: "That is literally the best thing we have done, ever."
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-07-24/step.jpg)
+_Negative step_
+
 ### Retro
+
 Good:
 - Good snax, we like red hummus. Lots of bread.
 - We learned about multiple dispatch
@@ -291,3 +303,6 @@ we still getting the same value out of the book?
 Perhaps we've swapped deeper content for dip-in-ability.
 
 Can we perhaps do a language per meeting for the final two languages?
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-07-24/all.jpg)
+_Thank you unboxed_
