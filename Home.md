@@ -46,6 +46,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Elixir, Day 3: Spawning and Respawning|7ML7W Elixir Day 3 Spawning and Respawning]]
 * [[Julia, Day 1: Resistance  Is  Futile|7ML7W Julia Day 1: Resistance  Is  Futile]]
 * [[Julia, Day 2: Getting Assimilated|7ML7W Julia Day 2: Getting Assimilated]]
+* [[Julia, Day 3: Become One With Julia|7ML7W Julia Day 3: Become One With Julia]]
 
 ### Types and Programming Languages
 
