@@ -1,5 +1,7 @@
 What day? What page? What _PDF_ page?...
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-07/how-to-start.jpg)
+
 There will be no fans at this meeting - they have been 'removed'.
 
 The chapter is pretty short.
@@ -41,6 +43,8 @@ similarities with mathematical syntax.
 
 ## Transforming Code, Instead of data
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-07/expr.jpg)
+
 [repl] Investigation into what the Types of things like `:(println("Hello!"))`
 actually are. Can we annotate their types?
 
@@ -71,6 +75,8 @@ julia> macro ...
 **Tom:** `macro` is a special type of function that returns some code. When using
 it, we call the function, get the code back from it and run that code with the
 arguments we have.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-07/macro-expand.jpg)
 
 **Murray:** it's an important feature that the code isn't eagerly evaluated.
 
@@ -194,8 +200,11 @@ julia> pixels1[1:8,1:8] - pixels2
 [grid of very small differences that we've removed in pixels2]
 ```
 
-[time parsing the code in the book, we see that it's removing the information
-but still using the same amount of space to store it...]
+[We see that it's removing the information but still using the same amount of
+space to store it...]
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-07/nof.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-07/data-eyes.jpg)
 
 [I'm missing some notes as I struggle to understand this and eat some more bread
 - feel free to expand this section]
@@ -208,8 +217,12 @@ but still using the same amount of space to store it...]
 
 some time later...
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-07/mask.jpg)
+
 Murray shows the resulting image with clear JPEG-like artefacts. Then proceeds
 to clean the TV with his cursor alone.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-07/jpegy.jpg)
 
 ### Exercises & Wrapping Up Discussion
 
@@ -242,6 +255,8 @@ Julia con is happening as we speak!
 install based on the current operating system. E.g. it'll use apt when it's
 available, or homebrew etc etc.
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-07/pkg-mgmt.jpg)
+
 ### What next?
 
 There are people, not naming any names, that would like a meeting on the
@@ -258,3 +273,8 @@ We can likely do our usual thing but if someone did do some more leg work that'd
 be excellent.
 
 **Tom:** Why is Benedict Cumberbatch in the bath?
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-07/unicorn.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-07/unimpressed.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-07/raw-strength.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-07/cycleclub.jpg)
