@@ -27,9 +27,9 @@
   * [[Elixir, Day 1: Laying a Great Foundation|7ML7W Elixir Day 1 Laying a Great Foundation]]
   * [[Elixir, Day 2: Controlling Mutations|7ML7W Elixir Day 2 Controlling Mutations]]
   * [[Elixir, Day 3: Spawning and Respawning|7ML7W Elixir Day 3 Spawning and Respawning]]
-  * [[Julia, Day 1:  Resistance  Is  Futile|7ML7W Julia Day 1: Resistance  Is  Futile]]
-  * [[Julia, Day 2:  Getting Assimilated|7ML7W Julia Day 2: Getting Assimilated]]
-  * [[Julia, Day 3:  Getting Assimilated|7ML7W Julia Day 3: Become One With Julia]]
+  * [[Julia, Day 1: Resistance  Is  Futile|7ML7W Julia Day 1: Resistance  Is  Futile]]
+  * [[Julia, Day 2: Getting Assimilated|7ML7W Julia Day 2: Getting Assimilated]]
+  * [[Julia, Day 3: Become One With Julia|7ML7W Julia Day 3: Become One With Julia]]
 * Types and Programming Languages
   * [[Chapter 1: Introduction|Types and Programming Languages Chapter 1 Introduction]]
   * [[Chapter 2: Mathematical Preliminaries|Types and Programming Languages Chapter 2 Mathematical Preliminaries]]
