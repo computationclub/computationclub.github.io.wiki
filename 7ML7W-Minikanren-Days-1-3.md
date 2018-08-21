@@ -4,7 +4,7 @@ It's like kanren, but smaller.
 
 ## Hello there
 
-We introduce ourselves in what we'll charitable call some sort of order,
+We introduce ourselves in what we'll charitably call some sort of order,
 and then we're off. A rubric is rubred.
 
 ## What are we doing then
