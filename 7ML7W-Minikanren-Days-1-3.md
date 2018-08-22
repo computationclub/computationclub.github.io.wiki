@@ -60,7 +60,7 @@ Q: What does it exactly mean by "backwards"? It's not brilliantly motivated.
 
 **Murray**: What's with this `-o` then? We don't really know *why* it's that, but at least it helps denote relations; it's nice to know what kind of thing you're dealing with.
 
-Rumours abound that it's supposed to look like the "top of a question mark", particularly if you have a superscript "o". Presumably this was decided by someone who'd had question marks described to them once, but had not actually seen one.
+Rumours abound that it's [supposed to look like the "top of a question mark"](https://youtu.be/fHK-uS-Iedc?t=6m38s), particularly if you have a superscript "o". Presumably this was decided by someone who'd had question marks described to them once, but had not actually seen one.
 
 **Tom**: That's worse than no explanation. (╯°□°）╯︵ ┻━┻
 
