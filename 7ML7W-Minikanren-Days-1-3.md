@@ -12,7 +12,7 @@ There's a lot in here, and we're not completely sure it's a single meeting - let
 
 Mooted that we could maybe have a play with core.logic based on the chapter as the first meeting, but then perhaps explore how it actually works (which the book doesn't cover at all) as an optional second meeting, if we feel like it.
 
-Mudge: let's implement microkanren in php
+Mudge: let's implement [microkanren in php](https://github.com/mudge/php-microkanren)
 
 All: [awkward silence]
 
