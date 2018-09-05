@@ -20,6 +20,38 @@ Following our [last meeting about Minikanren](https://github.com/computationclub
 > 
 > The question to be answered is: Who keeps fish?
 
+We started by reading the problem in more detail and immediately noted the potential complexity of relating houses as being to the "left" or "next to" one another and that the ultimate question asks about a pet that _doesn't exist in any of the given facts_.
+
+Without a clear idea of how to proceed, we decided to try to solve a smaller problem (hereby refered to as Tuzz's Problem):
+
+* There are three houses of different colours.
+* The first house is red.
+* The house next to the red house is blue.
+
+*Question:* which house is green?
+
+We wondered how best to state the above facts and how to represent houses, their relative positions and their colours. We started by defining our very own relation, `coloro`, for the first house:
+
+```clojure
+(defn coloro [house color]
+  (conde
+    [(== house :first) (== color :red)]))
+```
+
+We could then use `run` to find the position of the red house:
+
+```clojure
+(run* [q] (coloro q :red))
+;=> (:first)
+```
+
+And double-check the colour of the first house:
+
+```clojure
+(run* [q] (coloro :first q))
+;=> (:red)
+```
+
 ```clojure
 (ns einstein.core
   (:refer-clojure :exclude [==])
