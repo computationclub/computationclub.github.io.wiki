@@ -213,6 +213,6 @@ Contented, we pored through the [full puzzle solutions implemented in various ot
 * https://github.com/swannodette/logic-tutorial
 * https://rosettacode.org/wiki/Zebra_puzzle
 
-## Thanks
+## Thanks
 
 Thanks to Elena and Unboxed for hosting the meeting and procuring large quantities of bread, thanks to Tom for bringing babas ganoush and various hummices and thanks to Simon for organising the meeting.
