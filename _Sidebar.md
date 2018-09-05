@@ -31,6 +31,7 @@
   * [[Julia, Day 2: Getting Assimilated|7ML7W Julia Day 2: Getting Assimilated]]
   * [[Julia, Day 3: Become One With Julia|7ML7W Julia Day 3: Become One With Julia]]
   * [[Minikanren, Days 1-3|7ML7W Minikanren Days 1-3]]
+  * [[Minikanren, Einstein's Puzzle|7ML7W Minikanren Einsteins Puzzle]]
 * Types and Programming Languages
   * [[Chapter 1: Introduction|Types and Programming Languages Chapter 1 Introduction]]
   * [[Chapter 2: Mathematical Preliminaries|Types and Programming Languages Chapter 2 Mathematical Preliminaries]]
