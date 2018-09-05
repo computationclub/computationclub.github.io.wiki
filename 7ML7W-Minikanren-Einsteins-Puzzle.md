@@ -1,3 +1,5 @@
+Following our [last meeting about Minikanren](https://github.com/computationclub/computationclub.github.io/wiki/7ML7W-Minikanren-Days-1-3), we decided we wanted to explore it some more through a more practical meeting. We decided to mob program a solution to [Einstein's Puzzle](https://web.stanford.edu/~laurik/fsmbook/examples/Einstein%27sPuzzle.html) (sometimes called the [Zebra Puzzle](https://en.wikipedia.org/wiki/Zebra_Puzzle)) together:
+
 > Let us assume that there are five houses of different colors next to each other on the same road. In each house lives a man of a different nationality. Every man has his favorite drink, his favorite brand of cigarettes, and keeps pets of a particular kind.
 > 
 > * The Englishman lives in the red house.
