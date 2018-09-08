@@ -107,11 +107,9 @@ Finally, we need to say what the colour of our `house` must be if the house to o
 Using our `facts`, let's answer some more questions:
 
 ```clojure
-(with-db facts (run 1 [q] (coloro :second
-q)))
+(with-db facts (run 1 [q] (coloro :second q)))
 ;=> (:blue)
-(with-db facts (run 1 [q] (coloro q :blue)
-))
+(with-db facts (run 1 [q] (coloro q :blue)))
 ;=> (:second)
 ```
 
