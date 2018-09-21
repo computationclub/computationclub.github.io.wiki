@@ -49,6 +49,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Julia, Day 3: Become One With Julia|7ML7W Julia Day 3: Become One With Julia]]
 * [[Minikanren, Days 1-3|7ML7W Minikanren Days 1-3]]
 * [[Minikanren, Einstein's Puzzle|7ML7W Minikanren Einsteins Puzzle]]
+* [[Idris Days 1-2|7ML7W Idris Days 1-2]]
 
 ### Types and Programming Languages
 
