@@ -1,3 +1,5 @@
+_We no longer use this rubric but please feel free to use if it helps facilitate better meetings._
+
 To ensure that meetings run smoothly and reduce the dependency on any one person, please use the following list to kick off a meeting of the club. Please feel free to edit to add or remove anything as you see fit.
 
 * Start the meeting by asking everyone to introduce themselves to break the ice
