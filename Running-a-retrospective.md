@@ -1,3 +1,5 @@
+_We no longer use this rubric but please feel free to use if it helps facilitate better meetings._
+
 At the end of every meeting, we should take at least 10 minutes to discuss how the meeting went so we can improve the club.
 
 * What went well during this meeting?
