@@ -1,5 +1,7 @@
 # A meeting about Minikanren then
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-21/group.jpg)
+
 It's like kanren, but smaller.
 
 ## Hello there
@@ -99,6 +101,8 @@ Later we'll see things that modify the search tree as goals succeed (e.g. `conda
 
 ### Some core things
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-21/murray.jpg)
+
 We look at `conde` and check out getting multiple answers. What does `(run 1 [q] & goals)` return? The first result is basically implementation-dependent - it's whatever the underlying execution scheme happens to succeed at first.
 
 **Mudge**: it's interesting that `conso` has more arguments than we'd expect - 3 vs 2.
@@ -167,6 +171,8 @@ We decide to have a go at the Day 2 exercises. These have a dependency on the th
 
 [INSERT CODE HERE]
 
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-21/simon.jpg)
+
 Okay, we got a bit into the weeds here. We tried to do a straight `conde` version (no `matche`, no `defne`), and after a few false starts actually doing the recursive definition, arrive at:
 
 ```clojure
@@ -196,6 +202,8 @@ Via some looking at a `defne` solution we realise we can reorder the `conso` cal
 ```
 
 While we naturally wrote it last because it feels like the final "step" of the solution, in fact the constraint it applies is vital to constrain the recursive case and stop it looping infinitely.
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-08-21/extendo.jpg)
 
 ## Mudgerospective
 
