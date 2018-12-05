@@ -20,6 +20,11 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[17th January 2017|What Next? January 2017]]
 * [[8th September 2015|Things to read or do next]]
 
+### Shows & Tells
+
+* [[Festive Show & Tell 2018|Festive Show and Tell 2018]]
+* [[Festive Show & Tell 2017|Festive Show and Tell 2017]]
+
 ### Miscellaneous
 
 * [[Sentient Beta Launch]]
@@ -29,6 +34,8 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[The Shunting-Yard Algorithm]]
 * [[Parser Combinators]]
 * [[Bletchley Park]]
+* [[Coroutines explained]]
+* [[HyperLogLog in 15 minutes]]
 
 ### 7 More Languages in 7 Weeks
 
@@ -72,7 +79,6 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 16: Implementation|Types and Programming Languages Chapter 16 (Implementation Edition)]]
 * [[Chapter 18: Case Study: Imperative Objects|Types and Programming Languages Chapter 18 Case Study Imperative Objects]]
 * [[Chapter 19: Case Study: Featherweight Java|Types and Programming Languages Chapter 19 Case Study Featherweight Java]]
-* [[Festive Show & Tell|Festive Show and Tell 2017]]
 
 ### The New Turing Omnibus
 
