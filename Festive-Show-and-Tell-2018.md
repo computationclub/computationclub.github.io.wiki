@@ -14,7 +14,7 @@
 * [Fibonacci Heap](https://github.com/mudge/fibonacci_heap)
 * [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra's_algorithm)
 
-## James
+## James
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-12-04/james-jit-remote.jpg)
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-12-04/james-live-demo.jpg)
