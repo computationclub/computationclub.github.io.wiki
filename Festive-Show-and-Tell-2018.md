@@ -39,7 +39,7 @@
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-12-04/dmitry-test.jpg)
 
 * [Dmitry's IntelliJ plugin "Limited WIP"](https://github.com/dkandalov/limited-wip)
-* ["test && commit ||revert"](https://medium.com/@kentbeck_7670/test-commit-revert-870bbd756864)
+* ["test && commit || revert"](https://medium.com/@kentbeck_7670/test-commit-revert-870bbd756864)
 
 ## Chris P
 
