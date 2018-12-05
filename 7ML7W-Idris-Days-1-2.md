@@ -1,4 +1,4 @@
-TODO
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2018-09-17/group.jpg)
 
 ```idris
 -- A function which takes a value and a list, and returns a
