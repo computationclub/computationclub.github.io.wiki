@@ -4,7 +4,7 @@ We began our meeting in our new home: the Yellowstone meeting room of [Future Le
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2019-05-21/tuzz.jpg)
 
-## Show & Tell
+## Show & Tell
 
 After some obligatory faffing with HDMI cables and USB-C dongles, we began to review what the club had been up to both inside and outside of our recent meetings on raytracing, initially based on [Matt Pharr, Wenzel Jakob and Greg Humphreys' "Physically Based Rendering: From Theory To Implementation"](http://www.pbr-book.org) (PBRT).
 
