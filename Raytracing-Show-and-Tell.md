@@ -37,7 +37,7 @@ He then moved on to build another ray tracer based on the [Entity component syst
 
 Still not done with raytracing, [@tuzz] then switched to building tooling around the book's `pbrt` program and wrote a [Ruby gem called `pbrt`](https://github.com/tuzz/pbrt) to write [`pbrt` input files](https://pbrt.org/fileformat-v3.html) using a Ruby DSL.
 
-Finally, [@tuzz] discussed his experimental Ruby framework "[Vivid](https://github.com/tuzz/vivid)" which wraps `pbrt` and allows users to describe animated 3D scenes in Ruby and render them into videos, e.g. [Triforce](https://twitter.com/chrispatuzzo/status/1104167121469272069) and [sphere fly-by](https://twitter.com/chrispatuzzo/status/1105588326281682946).
+Finally, [@tuzz] discussed his experimental Ruby framework "[Vivid](https://github.com/tuzz/vivid)" which wraps `pbrt` and allows users to describe animated 3D scenes in Ruby and render them into videos, e.g. [Triforce](https://twitter.com/chrispatuzzo/status/1104167121469272069) and [sphere fly-by](https://twitter.com/chrispatuzzo/status/1105588326281682946). He then wowed us with [a special animation for the club based on the Game of Life set to some techno music](https://twitter.com/chrispatuzzo/status/1131122774041419776); needless to say, we were stunned.
 
 [@urbanautomaton] then showed us his [ray tracer in Rust, "raygrass"](https://github.com/urbanautomaton/raygrass) and how he'd taken the club's mobbed implementation and added anti-aliasing to reduce the Moiré effect in reflections.
 
