@@ -4,7 +4,9 @@ We began our meeting in our new home: the Yellowstone meeting room of [Future Le
 
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2019-05-21/tuzz.jpg)
 
-After some obligatory faffing with HDMI cables and USB-C dongles, we began to review what the club had been up to both inside and outside of our recent meetings on raytracing, initially based on [Matt Pharr, Wenzel Jakob and Greg Humphreys' "Physically Based Rendering: From Theory To Implementation"](http://www.pbr-book.org).
+## Show & Tell
+
+After some obligatory faffing with HDMI cables and USB-C dongles, we began to review what the club had been up to both inside and outside of our recent meetings on raytracing, initially based on [Matt Pharr, Wenzel Jakob and Greg Humphreys' "Physically Based Rendering: From Theory To Implementation"](http://www.pbr-book.org) (PBRT).
 
 In [@leocassarani]'s absence, [@tomstuart] showed us the club's first attempt at a raytracer: [Raymond](https://leocassarani.github.io/raymond/) and [Tom's fork of it with a minimap](https://tomstuart.github.io/raymond/). We recapped that this was based on our reading of the [introduction from the book](http://www.pbr-book.org/3ed-2018/Introduction.html) and featured a few fundamental concepts:
 
@@ -37,11 +39,51 @@ Still not done with raytracing, [@tuzz] then switched to building tooling around
 
 Finally, [@tuzz] discussed his experimental Ruby framework "[Vivid](https://github.com/tuzz/vivid)" which wraps `pbrt` and allows users to describe animated 3D scenes in Ruby and render them into videos, e.g. [Triforce](https://twitter.com/chrispatuzzo/status/1104167121469272069) and [sphere fly-by](https://twitter.com/chrispatuzzo/status/1105588326281682946).
 
+[@urbanautomaton] then showed us his [ray tracer in Rust, "raygrass"](https://github.com/urbanautomaton/raygrass) and how he'd taken the club's mobbed implementation and added anti-aliasing to reduce the Moiré effect in reflections.
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2019-05-21/simon.jpg)
+
+He said that he had based his implementation of reflections on [Peter Shirley's "Ray Tracing in One Weekend"](https://github.com/petershirley/raytracinginoneweekend) but that this seemed incompatible with the approach taken by PBRT.
+
+## Deciding What's Next
+
+With raytracing fresh in our minds, we then suggested potential new topics for the club to tackle together:
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2019-05-21/voting.jpg)
+
+* [Hillel Wayne's "Practical TLA+"](https://www.hillelwayne.com/post/practical-tla/)
+* [Leslie Lamport's "The TLA+ Video Course"](http://lamport.azurewebsites.net/video/videos.html)
+* [Jamis Buck's "The Ray Tracer Challenge"](https://pragprog.com/book/jbtracer/the-ray-tracer-challenge)
+* [Jeremy Kun's "A Programmer's Introduction to Mathematics"](https://pimbook.org)
+* [Steve Klabnik and Carol Nichols' "The Rust Programming Language"](https://doc.rust-lang.org/book/)
+* [Joel Grus' "Data Science from Scratch"](https://www.oreilly.com/library/view/data-science-from/9781492041122/)
+* [The ADUni Video Lectures](https://www.youtube.com/playlist?list=PL7HjUNIdk93ThXvz2Oa_g30Jt3Owwm4HZ)
+* [Patricio Gonzalez Vivo and Jen Lowe's "The Book of Shaders"](https://thebookofshaders.com)
+* Something to do with [SIMD](https://en.wikipedia.org/wiki/SIMD) (due to [Mison](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/05/mison-vldb17.pdf))
+* [Michael Fogus' "10 Technical Papers Every Programmer Should Read (At Least Twice)"](http://blog.fogus.me/2011/09/08/10-technical-papers-every-programmer-should-read-at-least-twice/)
+* [James Coglan's "Building Git"](https://shop.jcoglan.com/building-git/)
+
+After sharing reservations about learning a programming language together after not enjoying "7 More Languages in 7 Weeks" and that choosing [@jcoglan]'s "Building Git" might make it awkward for him to attend the club, we voted!
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2019-05-21/board.jpg)
+
+The winner was [Michael Fogus' "10 Technical Papers Every Programmer Should Read (At Least Twice)"](http://blog.fogus.me/2011/09/08/10-technical-papers-every-programmer-should-read-at-least-twice/) with 8 votes with [the ADUni Video Lectures](https://www.youtube.com/playlist?list=PL7HjUNIdk93ThXvz2Oa_g30Jt3Owwm4HZ) in close second place with 7 votes.
+
+We decided it would be best if [@tuzz] and [@mudge] went away and picked an ideal ADUni lecture and one of Fogus' recommended papers respectively for the club to start with and we would decide which to go with on Slack.
+
+And with that (and some hasty tidying away of breadcrumbs), we were done!
+
+## Pub
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2019-05-21/pub.jpg)
+
+## Thanks
+
+Thanks to [@tomstuart], [@urbanautomaton] and Future Learn for hosting the meeting and providing drinks and bread; thanks to all who brought dips and snacks and thanks to [@tomstuart], [@tuzz] and [@urbanautomaton] for demoing their work.
 
 [@tomstuart]: https://github.com/tomstuart
 [@tuzz]: https://github.com/tuzz
 [@leocassarani]: https://github.com/leocassarani
+[@urbanautomaton]: https://github.com/urbanautomaton
+[@jcoglan]: https://github.com/jcoglan
+[@mudge]: https://github.com/mudge
