@@ -1,4 +1,4 @@
-We began our meeting in our new home: the Yellowstone meeting room of [Future Learn](https://www.futurelearn.com). We were greeted by [@tomstuart], two loaves of bread, a rather blunt bread knife, a selection of beverages and a strange waiting room with a towel in it.
+We began our meeting in our new home: the Yellowstone meeting room of [FutureLearn](https://www.futurelearn.com). We were greeted by [@tomstuart], two loaves of bread, a rather blunt bread knife, a selection of beverages and a strange waiting room with a towel in it.
 
 [@tuzz] kicked things off by composing a Computation Club theme song on the spot:
 
@@ -79,7 +79,7 @@ And with that (and some hasty tidying away of breadcrumbs), we were done!
 
 ## Thanks
 
-Thanks to [@tomstuart], [@urbanautomaton] and Future Learn for hosting the meeting and providing drinks and bread; thanks to all who brought dips and snacks and thanks to [@tomstuart], [@tuzz] and [@urbanautomaton] for demoing their work.
+Thanks to [@tomstuart], [@urbanautomaton] and FutureLearn for hosting the meeting and providing drinks and bread; thanks to all who brought dips and snacks and thanks to [@tomstuart], [@tuzz] and [@urbanautomaton] for demoing their work.
 
 [@tomstuart]: https://github.com/tomstuart
 [@tuzz]: https://github.com/tuzz
