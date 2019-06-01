@@ -29,7 +29,7 @@ left = right
 * Not just a pointer
 * 2.3 Definitions
 
-## References
+## References
 
 * http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.332.3161&rep=rep1&type=pdf
 * https://paperswelove.org/2015/video/john-myles-white-on-fundamental-concepts-in-programming-languages/
