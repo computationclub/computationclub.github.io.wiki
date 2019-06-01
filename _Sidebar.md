@@ -21,6 +21,8 @@
   * [[Parser Combinators]]
   * [[Coroutines explained]]
   * [[HyperLogLog in 15 minutes]]
+* 10 Technical Papers Every Programmer Should Read (At Least Twice)
+  * [[Christopher Strachey's "Fundamental Concepts in Programming Languages"|10TPEPSR Fundamental Concepts in Programming Languages]]
 * 7 More Languages in 7 Weeks
   * [[Lua, Day 1: The Call to Adventure|7ML7W Lua Day 1 The Call to Adventure]]
   * [[Lua, Day 2: Tables All the Way Down|7ML7W Lua Day 2 Tables All the Way Down]]
