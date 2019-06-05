@@ -1,3 +1,10 @@
+## The meeting
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2019-06-04/group.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2019-06-04/finkel.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2019-06-04/static-variables.jpg)
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2019-06-04/mathematicians-vs-business.jpg)
+
 ## Pre-meeting notes
 
 * Notes for a lecture series given in 1967, one person's _opinions_ on programming language theory at the time
@@ -197,3 +204,7 @@ a = 10
 * http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.332.3161&rep=rep1&type=pdf
 * https://paperswelove.org/2015/video/john-myles-white-on-fundamental-concepts-in-programming-languages/
 * https://www.youtube.com/watch?v=cO41uoi5cZs
+
+## Thanks
+
+Thanks to [@tomstuart], [@urbanautomaton] and FutureLearn for hosting the meeting and providing drinks and bread and thanks to all who brought dips and snacks.
