@@ -41,6 +41,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 
 ### 10 Technical Papers Every Programmer Should Read (At Least Twice)
 
+* [[C. A. R. Hoare's "An axiomatic basis for computer programming"|10TPEPSR An axiomatic basis for computer programming]]
 * [[Christopher Strachey's "Fundamental Concepts in Programming Languages"|10TPEPSR Fundamental Concepts in Programming Languages]]
 
 ### 7 More Languages in 7 Weeks
