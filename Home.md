@@ -13,6 +13,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 
 * [[Starting a meeting]]
 * [[Running a retrospective]]
+* [[Updating the map with a new location]]
 
 ### Choosing a Topic
 
