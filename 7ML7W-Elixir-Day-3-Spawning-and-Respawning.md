@@ -2,7 +2,7 @@
 
 We opened the meeting with much bread and dip, as has become tradition, [@adzz](https://github.com/Adzz) agrees to drive, [@Tom](https://github.com/tomstuart) reads us [our rights](https://github.com/computationclub/computationclub.github.io/wiki/Starting-a-meeting), and we're off!
 
-## The Chapter - Spwaning and Respawning
+## The Chapter - Spawning and Respawning
 
 The chapter opens with an interview with Jose Valim (creator of elixir) that we largely skip over. One notable quote is this exchange:
 
@@ -33,7 +33,7 @@ spawn(fn -> "Hello" end)
 
 The spawn function takes a 0 arity function, the body of which is what the process will do before it dies. `spawn` returns a PID, or a process identifier. These are super important because identify the process so that you can send messages to them.
 
-The work inside of `spwan` is non blocking, meaning you can carry on executing while it works:
+The work inside of `spawn` is non blocking, meaning you can carry on executing while it works:
 
 ```elixir
 pid = spawn(fn -> :timer.sleep(900); IO.inspect("done") end); IO.inspect("Starting")
