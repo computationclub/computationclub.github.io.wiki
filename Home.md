@@ -17,6 +17,7 @@ Here you can find write-ups of our past meetings and propose topics for future o
 
 ### Choosing a Topic
 
+* [[21st January 2020]]
 * [[21st May 2019|Raytracing Show and Tell]]
 * [[21st November 2017 - What to do from Jan 2018?|What Next? From January 2018]]
 * [[17th January 2017|What Next? January 2017]]
