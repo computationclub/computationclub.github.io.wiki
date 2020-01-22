@@ -4,6 +4,7 @@
   * [[Starting a meeting]]
   * [[Running a retrospective]]
 * Choosing a Topic
+  * [[21st January 2020|What Next? From January 2020]]
   * [[21st May 2019|Raytracing Show and Tell]]
   * [[21st November 2017|What Next? From January 2018]]
   * [[17th January 2017|What Next? January 2017]]
