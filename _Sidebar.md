@@ -1,1 +1,1 @@
-* [[Index|Home]]
+[[Index|Home]]
