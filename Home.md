@@ -1,21 +1,18 @@
 Welcome to the [London Computation Club](http://london.computation.club) wiki!
 
-Here you can find write-ups of our past meetings and propose topics for future ones.
+Here you can find write-ups of our past meetings and some notes about how the club works.
 
-* [[Home]]
-* [[Call for Proposals]]
-* [[Computation Pub Memorandum]]
-* [[Hosting a conference]]
-
-## Meetings
-
-### Organisation
+## Organisation
 
 * [[Starting a meeting]]
 * [[Running a retrospective]]
 * [[Updating the map with a new location]]
 
-### Choosing a Topic
+## Meetings
+
+### What Next Meetings
+
+Meetings where we have chosen a new topic for the club.
 
 * [[21st January 2020]]
 * [[21st May 2019|Raytracing Show and Tell]]
@@ -25,11 +22,15 @@ Here you can find write-ups of our past meetings and propose topics for future o
 
 ### Shows & Tells
 
+Meetings there people bring projects (perhaps related to a theme) and share them with the club.
+
 * [[Raytracing Show and Tell]]
 * [[Festive Show & Tell 2018|Festive Show and Tell 2018]]
 * [[Festive Show & Tell 2017|Festive Show and Tell 2017]]
 
 ### Miscellaneous
+
+Other meetings that happened out of the usual flow of a book or topic.
 
 * [[Sentient Beta Launch]]
 * [[Computer Music Workshop]]
@@ -142,3 +143,8 @@ Here you can find write-ups of our past meetings and propose topics for future o
 * [[Chapter 11c|Elements of Computing Systems Chapter 11c]]
 * [[Chapter 12: Operating System|Elements of Computing Systems Chapter 12]]
 * [[Retrospective|Elements of Computing Systems Retrospective]]
+
+## 'Archived' Pages
+* [[Call for Proposals]] (we no longer use this method for selecting new topics but rather tend to have a dedicated meeting to decide on one as a group of current attendees)
+* [[Hosting a conference]] (this topic hasn't come up for some time...)
+* [[Computation Pub Memorandum]]
