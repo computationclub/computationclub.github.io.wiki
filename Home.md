@@ -4,8 +4,9 @@ Here you can find write-ups of our past meetings and some notes about how the cl
 
 ## Organisation
 
-* [[Starting a meeting]]
-* [[Running a retrospective]]
+## Documentation
+
+* [[Tools we use]]
 * [[Updating the map with a new location]]
 
 ## Meetings
@@ -148,3 +149,5 @@ Other meetings that happened out of the usual flow of a book or topic.
 * [[Call for Proposals]] (we no longer use this method for selecting new topics but rather tend to have a dedicated meeting to decide on one as a group of current attendees)
 * [[Hosting a conference]] (this topic hasn't come up for some time...)
 * [[Computation Pub Memorandum]]
+* [[Starting a meeting]]
+* [[Running a retrospective]]
