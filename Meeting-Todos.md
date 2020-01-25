@@ -1,0 +1,14 @@
+Copy into the GitHub issue if useful
+
+```
+Before the meeting:
+
+- [ ] Announce the meeting on Buffer the Friday before if at least 4 are attending
+- [ ] Fill out the template above
+- [ ] Share the meeting on slack
+
+After the meeting:
+
+- [ ] Write up the meeting on the wiki (add a link on the homepage)
+- [ ] Add the meeting to the website meetings.yml (and the link to the wiki)
+```
