@@ -10,7 +10,7 @@ Before the meeting:
 
 During the meeting:
 
-- [ ] Start exactly 7 into the 2 hour slot
+- [ ] Start exactly 7 mins into the 2 hour slot
 
 After the meeting:
 
