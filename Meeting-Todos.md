@@ -4,6 +4,7 @@ Copy into the GitHub issue if useful
 Before the meeting:
 
 - [ ] Announce the meeting on Buffer the Friday before if at least 4 are attending
+- [ ] Add meeting to website 
 - [ ] Fill out the template above
 - [ ] Share the meeting on slack
 
