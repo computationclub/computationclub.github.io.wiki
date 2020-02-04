@@ -7,6 +7,10 @@ Before the meeting:
 - [ ] Fill out the template above
 - [ ] Share the meeting on slack
 
+During the meeting:
+
+- [ ] Start exactly 7 into the 2 hour slot
+
 After the meeting:
 
 - [ ] Write up the meeting on the wiki (add a link on the homepage)
