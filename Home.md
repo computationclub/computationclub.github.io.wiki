@@ -47,6 +47,7 @@ Other meetings that happened out of the usual flow of a book or topic.
 
 ### Reinforcement Learning: An Introduction
 
+* [Meeting 2 (2.4-3.3)](https://github.com/computationclub/computationclub.github.io/wiki/Reinforcement-Learning:-An-Introduction-%5BMeeting-2%5D)
 * [Meeting 1 (2.1-2.3)](https://github.com/computationclub/computationclub.github.io/wiki/Reinforcement-Learning:-An-Introduction-%5BMeeting-1%5D)
 
 ### 10 Technical Papers Every Programmer Should Read (At Least Twice)
