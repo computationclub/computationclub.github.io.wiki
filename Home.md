@@ -11,6 +11,10 @@ Here you can find write-ups of our past meetings and some notes about how the cl
 * [[Tools we use]]
 * [[Updating the map with a new location]]
 
+## Side Projects
+
+* [[iCE2Tetris: NAND to Tetris on the iCEBreaker FPGA|iCE2Tetris]]
+
 ## Meetings
 
 ### What Next Meetings
