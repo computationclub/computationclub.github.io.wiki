@@ -16,6 +16,8 @@
 
 -- [Leo Cassarani, 13:24, Wednesday, 14th October 2020](https://computationclub.slack.com/archives/C099DPD3L/p1602678295025600)
 
+## Projects
+
 * [NAND to Tetris on the iCEBreaker FPGA](https://github.com/leocassarani/ice2tetris)
 * [The ultimate conclusion to NAND to Tetris](https://github.com/leocassarani/Tetris.jack)
 * [A simple, end-to-end compiler for the Jack programming language](https://github.com/leocassarani/jackc)
