@@ -1,5 +1,3 @@
-![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2020-10-14/tetris.gif)
-
 > Afternoon! Some of you will remember the heady days of 2014 when this club got together to work through the [NAND to Tetris course](https://github.com/computationclub/computationclub.github.io/wiki#elements-of-computing-systems). I still think it was one of my favourite club activities we ever did and I have a lot of fond memories of working through the book in the old Geckoboard office.
 >
 > Late last year I decided to dip my toes into the FPGA world and bought myself an "iCEBreaker" board, which is a fairly cheap, entry-level FPGA that has the advantage of being entirely built on an open source toolchain, which means not having to deal with massive horrible IDEs from FPGA vendors, which had always put me off. I basically had zero experience with electronics but I'd been fascinated by FPGAs and wanted to learn more.
@@ -17,6 +15,8 @@
 > Finally, when you're spending weeks working on a large project in Jack, it can get very frustrating to be editing these programs without help from your editor, so naturally I ended up writing a syntax highlighting plugin for Vim: https://github.com/leocassarani/jack.vim
 
 -- [Leo Cassarani](https://github.com/leocassarani), [13:24, Wednesday, 14th October 2020](https://computationclub.slack.com/archives/C099DPD3L/p1602678295025600)
+
+![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2020-10-14/tetris.gif)
 
 ## Projects
 
