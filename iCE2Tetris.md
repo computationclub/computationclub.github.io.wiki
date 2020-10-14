@@ -14,7 +14,7 @@
 >
 > Finally, when you're spending weeks working on a large project in Jack, it can get very frustrating to be editing these programs without help from your editor, so naturally I ended up writing a syntax highlighting plugin for Vim: https://github.com/leocassarani/jack.vim
 
--- [Leo Cassarani, 13:24, Wednesday, 14th October 2020](https://computationclub.slack.com/archives/C099DPD3L/p1602678295025600)
+-- [Leo Cassarani](https://github.com/leocassarani), [13:24, Wednesday, 14th October 2020](https://computationclub.slack.com/archives/C099DPD3L/p1602678295025600)
 
 ## Projects
 
