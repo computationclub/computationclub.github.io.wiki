@@ -16,7 +16,54 @@
 
 -- [Leo Cassarani](https://github.com/leocassarani), [13:24, Wednesday, 14th October 2020](https://computationclub.slack.com/archives/C099DPD3L/p1602678295025600)
 
+## Tetris
+
 ![](https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2020-10-14/tetris.gif)
+
+> That gif was taken while running in my the simulator (the code in the sim directory of the ice2tetris repo) which means that, as I said, my key presses were being reinterpreted as PS/2 signals, the VGA output from the simulated hardware was being interpreted by my SDL implementation, and the ROM (the Tetris compiled binary) was being fed to the CPU by a simulated flash chip (over an SPI interface, which I'd never heard about until I started this). (edited) 
+>
+> That part was really fun too but I wish I'd known about simulating a Verilog design before spending three months doing it all "by hand" on real hardware, which is notoriously hard to debug
+>
+> It did help me find a bunch of bugs though and when I later went to add some more optimisations to the CPU, it was good to be able to test them in the simulator first
+>
+> There's a whole other thing where if you pass a certain flag into the simulator you can get a (huge) trace file showing the value (1 or 0) of each signal inside the computer at any one time, really useful for debugging
+
+-- [Leo Cassarani](https://github.com/leocassarani), [16:38, Wednesday, 14th October 2020](https://computationclub.slack.com/archives/C099DPD3L/p1602689922036400)
+
+## `asm!`
+
+> Fans of [#rust](https://computationclub.slack.com/archives/C010WEF81EU) may be interested in how I was able to define an `asm!` macro (not to be confused with the [one by the same name that ships with Rust](https://doc.rust-lang.org/beta/unstable-book/library-features/asm.html)) so I could have an easier way to generate snippets of Hack assembly code. For example, this is the code that is inserted into any program that uses equality comparison (==): https://github.com/leocassarani/jackc/blob/30a98b6e5439d30b5b1dd9d7ba3434a165a5d1c8/src/vm/translator.rs#L294-L315
+>
+> ```rust
+> fn eq() -> Vec<Instruction> {
+>     vec![
+>         asm!(("EQ")),
+>         asm!(@"R14"),
+>         asm!(M = D),
+>         asm!(@"SP"),
+>         asm!(AM = M - 1),
+>         asm!(D = M),
+>         asm!(A = A - 1),
+>         asm!(D = M - D),
+>         asm!(M = 0),
+>         asm!(@"END_EQ"),
+>         asm!(D;JNE),
+>         asm!(@"SP"),
+>         asm!(A = M - 1),
+>         asm!(M = -1),
+>         asm!(("END_EQ")),
+>         asm!(@"R14"),
+>         asm!(A = M),
+>         asm!(0;JMP),
+>     ]
+> }
+> ```
+>
+> It's really impressive how much that looks like Hack assembly (if anyone remembers what that was like). For example defining a new label is done with `(LABEL)` and in my macro, you can just do `asm!(("LABEL"))`. A and C instructions (`@42` and `M = D` or `0;JMP` respectively) can also be represented in exactly the same format.
+>
+> The macro definition is here if anyone's curious: https://github.com/leocassarani/jackc/blob/30a98b6e5439d30b5b1dd9d7ba3434a165a5d1c8/src/asm/instruction.rs#L4-L26
+
+-- [Leo Cassarani](https://github.com/leocassarani), [18:34, Wednesday, 14th October 2020](https://computationclub.slack.com/archives/C099DPD3L/p1602696863048400)
 
 ## Projects
 
