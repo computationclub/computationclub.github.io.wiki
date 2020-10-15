@@ -93,6 +93,13 @@
 
 <a href="https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/videos/mandeljack.mp4"><img src="https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2020-10-14/mandeljack.png" alt></a>
 
+> Hmmm
+>
+> Do we remember it looking like the mandelbrot set at all?
+
+> ha!
+> that .. that might be it
+
 ## Projects
 
 * [NAND to Tetris on the iCEBreaker FPGA](https://github.com/leocassarani/ice2tetris)
