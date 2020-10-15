@@ -62,8 +62,36 @@
 > It's really impressive how much that looks like Hack assembly (if anyone remembers what that was like). For example defining a new label is done with `(LABEL)` and in my macro, you can just do `asm!(("LABEL"))`. A and C instructions (`@42` and `M = D` or `0;JMP` respectively) can also be represented in exactly the same format.
 >
 > The macro definition is here if anyone's curious: https://github.com/leocassarani/jackc/blob/30a98b6e5439d30b5b1dd9d7ba3434a165a5d1c8/src/asm/instruction.rs#L4-L26
+>
+> (When we did it in Ruby we just did it all with string interpolation: https://github.com/computationclub/vm-translator/blob/9198f319d6d2557856aa52c18092f10f371f768c/lib/code_writer.rb#L47-L66)
+> ```ruby
+> output.puts <<-EOF
+>   @SP
+>   // SP--
+>   MD=M-1
+>   // Load M[SP]
+>   A=M
+>   D=M
+>   // Load M[SP-1]
+>   A=A-1
+>   // Subtract M[SP-1] from M[SP]
+>   D=M-D
+>   // If the result satisfies command then jump to (TRUE)
+>   @#{true_label}
+>   D;J#{command.upcase}
+>   // Load M[SP]
+>   @SP
+>   A=M-1
+>   // M[SP-1] = 0
+>   M=0
+> EOF
+> ```
 
 -- [Leo Cassarani](https://github.com/leocassarani), [18:34, Wednesday, 14th October 2020](https://computationclub.slack.com/archives/C099DPD3L/p1602696863048400)
+
+## Mandel.jack
+
+<a href="https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/videos/mandeljack.mp4"><img src="https://raw.githubusercontent.com/wiki/computationclub/computationclub.github.io/images/2020-10-14/mandeljack.png" alt></a>
 
 ## Projects
 
