@@ -22,7 +22,7 @@ Meetings where we have chosen a new topic for the club.
 
 ### Shows & Tells
 
-Meetings there people bring projects (perhaps related to a theme) and share them with the club.
+Meetings where people bring projects (perhaps related to a theme) and share them with the club.
 
 * [[iCE2Tetris: NAND to Tetris on the iCEBreaker FPGA|iCE2Tetris]]
 * [[Raytracing Show and Tell]]
