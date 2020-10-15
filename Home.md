@@ -2,22 +2,15 @@ Welcome to the [London Computation Club](http://london.computation.club) wiki!
 
 Here you can find write-ups of our past meetings and some notes about how the club works.
 
-## Organisation
-
-[[Meeting Todos]]
-
 ## Documentation
 
+* [[Meeting Todos]]
 * [[Tools we use]]
 * [[Updating the map with a new location]]
 
-## Side Projects
-
-* [[iCE2Tetris: NAND to Tetris on the iCEBreaker FPGA|iCE2Tetris]]
-
 ## Meetings
 
-### What Next Meetings
+### Choosing a Topic
 
 Meetings where we have chosen a new topic for the club.
 
@@ -31,6 +24,7 @@ Meetings where we have chosen a new topic for the club.
 
 Meetings there people bring projects (perhaps related to a theme) and share them with the club.
 
+* [[iCE2Tetris: NAND to Tetris on the iCEBreaker FPGA|iCE2Tetris]]
 * [[Raytracing Show and Tell]]
 * [[Festive Show & Tell 2018|Festive Show and Tell 2018]]
 * [[Festive Show & Tell 2017|Festive Show and Tell 2017]]
@@ -156,7 +150,7 @@ Other meetings that happened out of the usual flow of a book or topic.
 * [[Chapter 12: Operating System|Elements of Computing Systems Chapter 12]]
 * [[Retrospective|Elements of Computing Systems Retrospective]]
 
-## 'Archived' Pages
+## Archived Pages
 * [[Call for Proposals]] (we no longer use this method for selecting new topics but rather tend to have a dedicated meeting to decide on one as a group of current attendees)
 * [[Hosting a conference]] (this topic hasn't come up for some time...)
 * [[Computation Pub Memorandum]]
