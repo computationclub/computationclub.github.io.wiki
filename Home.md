@@ -14,7 +14,7 @@ Here you can find write-ups of our past meetings and some notes about how the cl
 
 Meetings where we have chosen a new topic for the club.
 
-* [[9th May 2023]|What Next? May 2023]
+* [[9th May 2023|What Next? May 2023]]
 * [[21st January 2020]]
 * [[21st May 2019|Raytracing Show and Tell]]
 * [[21st November 2017 - What to do from Jan 2018?|What Next? From January 2018]]
