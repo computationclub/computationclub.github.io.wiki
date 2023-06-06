@@ -44,6 +44,10 @@ Other meetings that happened out of the usual flow of a book or topic.
 * [[Coroutines explained]]
 * [[HyperLogLog in 15 minutes]]
 
+### Opt Art: From Mathematical Optimization to Visual Design
+
+* [Chapters 1 and 2: Flexible Truchet Tiles](https://github.com/computationclub/computationclub.github.io/wiki/Opt-Art-1-and-2)
+
 ### Reinforcement Learning: An Introduction
 
 * [Meeting 2 (2.4-3.3)](https://github.com/computationclub/computationclub.github.io/wiki/Reinforcement-Learning:-An-Introduction-%5BMeeting-2%5D)
