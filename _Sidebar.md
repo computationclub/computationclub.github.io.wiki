@@ -24,6 +24,8 @@
   * [[Parser Combinators]]
   * [[Coroutines explained]]
   * [[HyperLogLog in 15 minutes]]
+* Opt Art
+  * [Chapters 1 and 2: Flexible Truchet Tiles](https://github.com/computationclub/computationclub.github.io/wiki/Opt-Art-1-and-2)
 * Reinforcement Learning: An Introduction
   * [Meeting 2 (2.4-3.3)](https://github.com/computationclub/computationclub.github.io/wiki/Reinforcement-Learning:-An-Introduction-%5BMeeting-2%5D)
   * [Meeting 1 (2.1-2.3)](https://github.com/computationclub/computationclub.github.io/wiki/Reinforcement-Learning:-An-Introduction-%5BMeeting-1%5D)
